@@ -9,6 +9,8 @@ const pages = [
 	'/writing/',
 	'/writing/agentic-force-creation/',
 	'/writing/capacity-to-absorb-change/',
+	'/courses/',
+	'/courses/proposals-101/',
 	'/speaking/',
 	'/profile/',
 	'/capabilities/',
