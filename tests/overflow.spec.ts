@@ -8,6 +8,8 @@ const paths = [
 	'/writing/',
 	'/writing/agentic-force-creation/',
 	'/writing/acp-ra/',
+	'/courses/',
+	'/courses/proposals-101/',
 	'/capabilities/defense-technology-strategy/',
 	'/events/',
 	'/opportunities/',

@@ -15,6 +15,8 @@ export const GET: APIRoute = () => {
 		'## High-value pages',
 		`- ${absoluteUrl('/strategic-work/')}`,
 		`- ${absoluteUrl('/writing/')}`,
+		`- ${absoluteUrl('/courses/')}`,
+		`- ${absoluteUrl('/courses/proposals-101/')}`,
 		`- ${absoluteUrl('/profile/')}`,
 		`- ${absoluteUrl('/capabilities/')}`,
 		`- ${absoluteUrl('/tools/defense-budget-intelligence/')}`,
@@ -33,6 +35,7 @@ export const GET: APIRoute = () => {
 		'',
 		'## Notes',
 		'- Primary authored content is under /writing/.',
+		'- Free instructional courses and companion field tools are under /courses/.',
 		'- Some operational pages may be noindex by design while still publicly accessible.',
 	].join('\n');
 

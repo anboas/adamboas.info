@@ -1,0 +1,330 @@
+---
+import SiteLayout from '../../../layouts/SiteLayout.astro';
+import { absoluteUrl } from '../../../config/site';
+import { withBase } from '../../../utils/withBase';
+
+const courseUrl = absoluteUrl('/courses/proposals-101/');
+const videoPath = withBase('/media/courses/proposals-101/proposals-101-competitive.mp4');
+const captionsPath = withBase('/media/courses/proposals-101/proposals-101-competitive.vtt');
+const posterPath = withBase('/media/courses/proposals-101/proposals-101-poster.png');
+const workbookPath = withBase('/files/courses/proposals-101/Proposals-101-Competitive-Job-Aids.pdf');
+const editablePath = withBase('/files/courses/proposals-101/Proposals-101-Competitive-Job-Aids-Editable.html');
+const sourceNotesPath = withBase('/files/courses/proposals-101/Proposals-101-Competitive-Source-Notes.md');
+
+const modules = [
+	{
+		time: 0,
+		stamp: '00:00',
+		title: 'Foundation',
+		detail: 'What makes an offer easy to evaluate and credible enough to select.',
+	},
+	{
+		time: 164,
+		stamp: '02:44',
+		title: 'Qualify and capture',
+		detail: 'PWin, customer buying behavior, competitive strategy, and price-to-win.',
+	},
+	{
+		time: 545,
+		stamp: '09:05',
+		title: 'Plan and write for scoring',
+		detail: 'Crosswalks, section plans, themes, proof, visuals, and evaluable prose.',
+	},
+	{
+		time: 850,
+		stamp: '14:10',
+		title: 'Review, recover, and learn',
+		detail: 'Color teams, evaluator scoring, verified recovery, submission, and feedback.',
+	},
+	{
+		time: 1174,
+		stamp: '19:34',
+		title: 'Applied capstone',
+		detail: 'Build and score the winning logic for a maintenance-transition section.',
+	},
+];
+
+const fieldRules = [
+	'No executive narrative without operational truth.',
+	'Capture is the discipline of making the strongest true claim.',
+	'A rising PWin without new evidence is wishful thinking.',
+	'Delivery evidence should feed future capture.',
+	'A learning system changes the next pursuit before it starts.',
+];
+
+const fieldNotes = [
+	{
+		title: 'The PWin That Only Moved in PowerPoint',
+		body: 'The percentage climbed at every gate while customer evidence, competitive position, and price confidence stayed flat. The number was confidence theater. Every increase needs a new fact and an accountable owner.',
+	},
+	{
+		title: 'Technically Right, Evaluator Invisible',
+		body: 'The engineering was sound, but the answer buried compliance and proof in dense prose. Rebuilding it around the evaluator question, an informative heading, and visible evidence made the same solution scoreable.',
+	},
+	{
+		title: 'Closed in the Tracker, Open in the Artifact',
+		body: 'A finding is not recovered because someone wrote a response beside it. The proposal must change, the evidence must be visible, and a second person must verify the repair in the artifact.',
+	},
+];
+---
+
+<SiteLayout
+	title="Proposals 101: Competitive Edition | Adam Boas"
+	description="A practical course on qualifying pursuits, shaping win strategy, planning evaluator-focused responses, writing with proof, and recovering proposal risk."
+	image="/media/courses/proposals-101/proposals-101-poster.png"
+>
+	<script
+		type="application/ld+json"
+		set:html={JSON.stringify({
+			'@context': 'https://schema.org',
+			'@type': 'Course',
+			name: 'Proposals 101: Competitive Edition',
+			description:
+				'A practical course on qualification, PWin, win strategy, evaluator-focused planning, proposal writing, review recovery, and post-submission learning.',
+			provider: { '@type': 'Person', name: 'Adam Boas', url: absoluteUrl('/') },
+			url: courseUrl,
+			isAccessibleForFree: true,
+			inLanguage: 'en-US',
+		})}
+	/>
+
+	<header class="course-hero card mt-2 p-6 sm:p-8">
+		<a class="text-sm font-semibold text-slate-400 hover:text-slate-100" href={withBase('/courses/')}>← Courses</a>
+		<p class="course-kicker mt-6">Independent course · Competitive proposals</p>
+		<h1 class="mt-3 max-w-5xl text-3xl font-semibold tracking-tight text-slate-50 sm:text-5xl">
+			Proposals 101: Competitive Edition
+		</h1>
+		<p class="mt-4 max-w-4xl text-lg leading-relaxed text-slate-200">
+			Plan for the evaluator. Write the evidence. Recover the risk.
+		</p>
+		<p class="mt-3 max-w-4xl text-sm leading-relaxed text-slate-400">
+			This course connects public Shipley concepts to a practical defense-growth operating model: qualify with evidence,
+			shape a defensible comparison, make the proposal easy to score, and turn delivery and debrief evidence into a
+			stronger next pursuit.
+		</p>
+		<div class="mt-6 flex flex-wrap gap-2 text-xs font-semibold text-slate-200">
+			<span class="course-chip">22:46</span>
+			<span class="course-chip">33 narrated scenes</span>
+			<span class="course-chip">5 chapters</span>
+			<span class="course-chip">Applied capstone</span>
+			<span class="course-chip">6-page workbook</span>
+		</div>
+	</header>
+
+	<section class="mt-5 card overflow-hidden p-3 sm:p-4" aria-labelledby="course-video-title">
+		<h2 id="course-video-title" class="sr-only">Course video</h2>
+		<video
+			id="proposals-course-video"
+			class="aspect-video w-full bg-slate-950"
+			controls
+			preload="metadata"
+			poster={posterPath}
+		>
+			<source src={videoPath} type="video/mp4" />
+			<track kind="captions" src={captionsPath} srclang="en" label="English" default />
+			Your browser does not support embedded video. <a href={videoPath}>Download the MP4</a>.
+		</video>
+		<div class="mt-3 flex flex-wrap justify-end gap-2 text-xs font-semibold">
+			<a class="text-cyan-300 hover:text-cyan-200" href={videoPath} download>Download course video</a>
+			<span class="text-slate-700" aria-hidden="true">·</span>
+			<a class="text-cyan-300 hover:text-cyan-200" href={captionsPath} download>Download English captions</a>
+		</div>
+	</section>
+
+	<section class="mt-5 grid gap-5 xl:grid-cols-[minmax(0,1.25fr)_minmax(19rem,.75fr)]">
+		<div class="card p-6">
+			<div class="flex flex-col gap-2 sm:flex-row sm:items-baseline sm:justify-between">
+				<div>
+					<p class="course-kicker">Chapter navigation</p>
+					<h2 class="mt-2 text-2xl font-semibold text-slate-50">Work the Course in Five Passes</h2>
+				</div>
+				<p class="text-xs text-slate-500">Select a chapter to jump in the video.</p>
+			</div>
+			<ol class="mt-5 grid gap-3 md:grid-cols-2">
+				{
+					modules.map((module, index) => (
+						<li>
+							<button
+								type="button"
+								class="course-module w-full text-left"
+								data-course-time={module.time}
+								aria-label={`Play chapter ${index + 1}: ${module.title} at ${module.stamp}`}
+							>
+								<span class="course-module-number">{String(index + 1).padStart(2, '0')}</span>
+								<span>
+									<span class="block text-sm font-semibold text-slate-50">{module.title}</span>
+									<span class="mt-1 block text-xs leading-relaxed text-slate-400">{module.detail}</span>
+								</span>
+								<span class="course-time">{module.stamp}</span>
+							</button>
+						</li>
+					))
+				}
+			</ol>
+		</div>
+
+		<aside class="card p-6">
+			<p class="course-kicker">Download and apply</p>
+			<h2 class="mt-2 text-xl font-semibold text-slate-50">Companion Field Tools</h2>
+			<p class="mt-3 text-sm leading-relaxed text-slate-400">
+				Use the workbook during a pursuit, then tailor it to the request, evaluation method, authorities, security
+				requirements, and estimating practices that actually govern the work.
+			</p>
+			<div class="mt-5 grid gap-2">
+				<a
+					class="ui-link-btn ui-link-btn-primary justify-center px-4 text-sm font-semibold"
+					href={workbookPath}
+					download>Download workbook PDF</a
+				>
+				<a class="ui-link-btn justify-center px-4 text-sm font-semibold" href={editablePath} download
+					>Editable HTML workbook</a
+				>
+				<a class="ui-link-btn ui-link-btn-muted justify-center px-4 text-sm font-semibold" href={sourceNotesPath}
+					>Grounding and source notes</a
+				>
+			</div>
+		</aside>
+	</section>
+
+	<section class="mt-5 card p-6" aria-labelledby="field-rules-title">
+		<p class="course-kicker">AdamBoas.com field rules</p>
+		<h2 id="field-rules-title" class="mt-2 text-2xl font-semibold text-slate-50">The House Point of View</h2>
+		<p class="mt-3 max-w-4xl text-sm leading-relaxed text-slate-400">
+			These rules come from recurring patterns in defense capture and the published essay
+			<a
+				class="font-semibold text-cyan-300 hover:text-cyan-200"
+				href={withBase('/writing/2026-07-30-missing-operating-system-defense-growth/')}
+				>The Missing Operating System for Defense Growth</a
+			>. They connect proposal mechanics to the larger learning system.
+		</p>
+		<ol class="mt-5 grid gap-3 md:grid-cols-2 xl:grid-cols-5">
+			{
+				fieldRules.map((rule, index) => (
+					<li class="field-rule">
+						<span class="field-rule-number">{String(index + 1).padStart(2, '0')}</span>
+						<p class="mt-3 text-sm font-semibold leading-relaxed text-slate-100">{rule}</p>
+					</li>
+				))
+			}
+		</ol>
+	</section>
+
+	<section class="mt-5 card p-6" aria-labelledby="field-notes-title">
+		<p class="course-kicker">Composite field notes</p>
+		<h2 id="field-notes-title" class="mt-2 text-2xl font-semibold text-slate-50">Three Patterns Worth Remembering</h2>
+		<p class="mt-3 max-w-4xl text-sm leading-relaxed text-slate-400">
+			These are anonymized composites of recurring proposal failure modes, included for instruction rather than as
+			accounts of a specific employer, customer, or procurement.
+		</p>
+		<ol class="mt-5 grid gap-3 lg:grid-cols-3">
+			{
+				fieldNotes.map((note, index) => (
+					<li class="field-note">
+						<span class="field-rule-number">{String(index + 1).padStart(2, '0')}</span>
+						<h3 class="mt-3 text-base font-semibold text-slate-50">{note.title}</h3>
+						<p class="mt-3 text-sm leading-relaxed text-slate-400">{note.body}</p>
+					</li>
+				))
+			}
+		</ol>
+	</section>
+
+	<section class="mt-5 grid gap-5 lg:grid-cols-2">
+		<div class="card p-6">
+			<p class="course-kicker">What the course uses</p>
+			<h2 class="mt-2 text-xl font-semibold text-slate-50">Public Doctrine and a Fictional Case</h2>
+			<p class="mt-3 text-sm leading-relaxed text-slate-400">
+				The course adapts publicly available Shipley proposal-development concepts and uses a fictional maintenance
+				transition to practice the logic. It does not reproduce licensed Shipley courseware, employer training, customer
+				information, or a real procurement.
+			</p>
+		</div>
+		<div class="card p-6">
+			<p class="course-kicker">What proficiency means</p>
+			<h2 class="mt-2 text-xl font-semibold text-slate-50">Produce an Evaluable Answer</h2>
+			<p class="mt-3 text-sm leading-relaxed text-slate-400">
+				The capstone asks the learner to identify the hot button and evaluator question, build a crosswalk row, state a
+				supported discriminator, draft a heading and theme, and choose a selling visual. Passing requires 80 points plus
+				mandatory compliance and proof gates.
+			</p>
+		</div>
+	</section>
+
+	<script is:inline>
+		(() => {
+			const video = document.getElementById('proposals-course-video');
+			if (!(video instanceof HTMLVideoElement)) return;
+			document.querySelectorAll('[data-course-time]').forEach((button) => {
+				button.addEventListener('click', () => {
+					const time = Number(button.getAttribute('data-course-time') || 0);
+					video.currentTime = Number.isFinite(time) ? time : 0;
+					video.play().catch(() => {});
+					video.scrollIntoView({ behavior: 'smooth', block: 'center' });
+				});
+			});
+		})();
+	</script>
+</SiteLayout>
+
+<style>
+	.course-hero {
+		border-top: 3px solid rgb(34 211 238 / 0.9);
+		background: rgb(2 6 23 / 0.82);
+	}
+	.course-kicker {
+		font-size: 0.68rem;
+		font-weight: 850;
+		letter-spacing: 0.14em;
+		text-transform: uppercase;
+		color: rgb(103 232 249);
+	}
+	.course-chip {
+		border: 1px solid rgb(51 65 85);
+		background: rgb(2 6 23 / 0.7);
+		padding: 0.35rem 0.55rem;
+	}
+	.course-module {
+		display: grid;
+		grid-template-columns: 2.25rem minmax(0, 1fr) auto;
+		gap: 0.75rem;
+		align-items: start;
+		min-height: 6rem;
+		border: 1px solid rgb(51 65 85);
+		background: rgb(2 6 23 / 0.62);
+		padding: 0.9rem;
+		transition:
+			border-color 150ms ease,
+			background-color 150ms ease;
+	}
+	.course-module:hover,
+	.course-module:focus-visible {
+		border-color: rgb(34 211 238 / 0.82);
+		background: rgb(15 23 42 / 0.9);
+		outline: none;
+	}
+	.course-module-number,
+	.field-rule-number {
+		font-size: 0.8rem;
+		font-weight: 900;
+		letter-spacing: 0.08em;
+		color: rgb(103 232 249);
+	}
+	.course-time {
+		font-size: 0.72rem;
+		font-weight: 750;
+		color: rgb(148 163 184);
+	}
+	.field-rule {
+		min-height: 9rem;
+		border: 1px solid rgb(51 65 85);
+		border-left: 3px solid rgb(34 211 238 / 0.82);
+		background: rgb(2 6 23 / 0.62);
+		padding: 1rem;
+	}
+	.field-note {
+		min-height: 12rem;
+		border: 1px solid rgb(51 65 85);
+		background: rgb(2 6 23 / 0.62);
+		padding: 1rem;
+	}
+</style>
