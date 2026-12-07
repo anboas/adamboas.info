@@ -1,20 +1,20 @@
 {
   "site": "https://www.adamboas.com/",
-  "release_version": "v2.5.6",
-  "generated_at": "2026-12-07T20:40:00.000Z",
+  "release_version": "v2.5.7",
+  "generated_at": "2026-12-07T21:05:00.000Z",
   "highlights": [
+    "Corrected the Proposals 201 opening course-family label and re-certified the deployed video, poster, splice continuity, audio loudness, and file size",
     "Published five standardized professional courses with captions, structured transcripts, source notes, course manifests, schemas, and per-course agent endpoints",
     "Repositioned the public site around defense technology strategy, mission systems, modernization, selected strategic work, and executive capability evidence",
     "Added dedicated opportunities lineage endpoint and schema for deterministic cache/replay decisions",
-    "Added lightweight opportunities freshness endpoint for poll-first agent workflows",
-    "Added SAM core export profile, provenance metadata, and source-specific export schemas"
+    "Added lightweight opportunities freshness endpoint for poll-first agent workflows"
   ],
   "event_log": {
     "format": "jsonl",
     "url": "https://www.adamboas.com/changes.jsonl",
-    "count": 15,
-    "latest_event_id": "agent-ready-course-corpus",
-    "latest_event_ts": "2026-12-07T20:40:00.000Z"
+    "count": 16,
+    "latest_event_id": "proposals-201-opening-label-correction",
+    "latest_event_ts": "2026-12-07T21:05:00.000Z"
   },
   "discovery_endpoints": {
     "llms": "https://www.adamboas.com/llms.txt",
