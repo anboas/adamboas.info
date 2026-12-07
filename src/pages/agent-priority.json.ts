@@ -15,6 +15,8 @@ export const GET: APIRoute = () => {
 					absoluteUrl('/llms.txt'),
 					absoluteUrl('/llms-full.txt'),
 					absoluteUrl('/agents.json'),
+					absoluteUrl('/courses/manifest.json'),
+					absoluteUrl('/courses/agent.json'),
 					absoluteUrl('/writing/manifest.json'),
 					absoluteUrl('/writing/agent.json'),
 					absoluteUrl('/events/agent.json'),
@@ -28,6 +30,8 @@ export const GET: APIRoute = () => {
 					absoluteUrl('/schemas/agents.schema.json'),
 					absoluteUrl('/schemas/agent-priority.schema.json'),
 					absoluteUrl('/schemas/changes.schema.json'),
+					absoluteUrl('/schemas/course-manifest.schema.json'),
+					absoluteUrl('/schemas/course-transcript.schema.json'),
 					absoluteUrl('/schemas/opportunities-export.schema.json'),
 					absoluteUrl('/schemas/opportunities-export-sam.schema.json'),
 					absoluteUrl('/schemas/opportunities-export-sbir.schema.json'),
@@ -40,6 +44,7 @@ export const GET: APIRoute = () => {
 				tier: 2,
 				reason: 'High-value authored and profile surfaces',
 				endpoints: [
+					absoluteUrl('/courses/'),
 					absoluteUrl('/strategic-work/'),
 					absoluteUrl('/writing/'),
 					absoluteUrl('/profile/'),
@@ -51,11 +56,7 @@ export const GET: APIRoute = () => {
 			{
 				tier: 3,
 				reason: 'Operational intelligence surfaces',
-				endpoints: [
-					absoluteUrl('/events/'),
-					absoluteUrl('/opportunities/'),
-					absoluteUrl('/changes.jsonl'),
-				],
+				endpoints: [absoluteUrl('/events/'), absoluteUrl('/opportunities/'), absoluteUrl('/changes.jsonl')],
 				refresh_hint: 'every-4h',
 			},
 		],

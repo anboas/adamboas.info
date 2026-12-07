@@ -29,8 +29,40 @@ export interface CourseRecord {
 	lessons: string[];
 	storyTitle: string;
 	duration?: string;
+	durationSeconds?: number;
 	sceneCount?: number;
 	publicPath?: string;
+	publishedAt?: string;
+	chapters?: CourseChapter[];
+	stories?: CourseStory[];
+	principles?: string[];
+	resources?: CourseResources;
+}
+
+export interface CourseChapter {
+	index: number;
+	title: string;
+	detail: string;
+	startSeconds: number;
+	startTime: string;
+}
+
+export type CourseStoryStatus = 'expanded-public-composite' | 'constructed-teaching-scenario' | 'fictional-case';
+
+export interface CourseStory {
+	title: string;
+	status: CourseStoryStatus;
+	description: string;
+}
+
+export interface CourseResources {
+	videoPath: string;
+	captionsPath: string;
+	posterPath: string;
+	transcriptTextPath: string;
+	transcriptMarkdownPath: string;
+	transcriptJsonPath: string;
+	sourceNotesPath: string;
 }
 
 export const courseFunctions: CourseFunction[] = [
@@ -79,7 +111,7 @@ export const courses: CourseRecord[] = [
 		functionId: 'capture',
 		level: 101,
 		title: 'Capture 101: Qualify & Position',
-		availability: 'in-development',
+		availability: 'available',
 		summary:
 			'Build a factual basis for deciding whether an opportunity deserves pursuit resources and what must be learned next.',
 		decision: 'Should we advance, defer, reshape, or stop?',
@@ -93,6 +125,44 @@ export const courses: CourseRecord[] = [
 			'Connect evidence to the next decision',
 		],
 		storyTitle: 'The Forecast Improved Before the Facts Did',
+		duration: '14:40',
+		durationSeconds: 879.667,
+		sceneCount: 14,
+		publicPath: '/courses/capture-101/',
+		publishedAt: '2026-12-07',
+		chapters: [
+			{index: 1, title: 'Decide what deserves pursuit', detail: 'Define qualification as an investment decision.', startSeconds: 0, startTime: '00:00'},
+			{index: 2, title: 'Recognize the opportunity', detail: 'Separate activity, access, signals, and evidence.', startSeconds: 58, startTime: '00:58'},
+			{index: 3, title: 'Build the evidence base', detail: 'Map the buying system, position, competition, and PWin.', startSeconds: 296, startTime: '04:56'},
+			{index: 4, title: 'Make the qualification decision', detail: 'Turn unknowns into owned evidence work and a bounded recommendation.', startSeconds: 602.267, startTime: '10:02'},
+			{index: 5, title: 'Applied capstone', detail: 'Qualify the fictional maintenance-transition opportunity.', startSeconds: 726.733, startTime: '12:06'},
+		],
+		stories: [
+			{
+				title: 'The Forecast Improved Before the Facts Did',
+				status: 'expanded-public-composite',
+				description: 'A team raises PWin as activity increases, then discovers the evidence did not change.',
+			},
+			{
+				title: 'Maintenance-transition qualification case',
+				status: 'fictional-case',
+				description: 'A recompete with continuity risk, an incumbent, possible modernization, and material unknowns.',
+			},
+		],
+		principles: [
+			'Access is not customer understanding.',
+			'A rising PWin without new evidence is confidence theater.',
+			'Stop protects focus.',
+		],
+		resources: {
+			videoPath: '/media/courses/capture-101/course.mp4',
+			captionsPath: '/media/courses/capture-101/course.vtt',
+			posterPath: '/media/courses/capture-101/poster.png',
+			transcriptTextPath: '/files/courses/capture-101/transcript.txt',
+			transcriptMarkdownPath: '/files/courses/capture-101/transcript.md',
+			transcriptJsonPath: '/files/courses/capture-101/transcript.json',
+			sourceNotesPath: '/files/courses/capture-101/source-notes.md',
+		},
 	},
 	{
 		id: 'C201',
@@ -100,7 +170,7 @@ export const courses: CourseRecord[] = [
 		functionId: 'capture',
 		level: 201,
 		title: 'Capture 201: Lead the Pursuit',
-		availability: 'planned',
+		availability: 'available',
 		summary:
 			'Lead a pursuit under incomplete evidence, credible competition, constrained capacity, and delivery risk.',
 		decision: 'What must change for this pursuit to become worth the next investment?',
@@ -114,6 +184,44 @@ export const courses: CourseRecord[] = [
 			'Transfer strategy into proposal planning',
 		],
 		storyTitle: 'The Competitor Had a Better Explanation',
+		duration: '18:57',
+		durationSeconds: 1136.8,
+		sceneCount: 21,
+		publicPath: '/courses/capture-201/',
+		publishedAt: '2026-12-07',
+		chapters: [
+			{index: 1, title: 'Lead a qualified pursuit', detail: 'Start with a pursuit contract and a decision system.', startSeconds: 0, startTime: '00:00'},
+			{index: 2, title: 'Challenge the position', detail: 'Prepare and run Blue Team against customer logic and evidence.', startSeconds: 130.333, startTime: '02:10'},
+			{index: 3, title: 'Compete against a capable rival', detail: 'Run Black Hat and compare offers on the same priorities.', startSeconds: 395, startTime: '06:35'},
+			{index: 4, title: 'Invest and transfer', detail: 'Integrate solution, team, price, proof, and the proposal handoff.', startSeconds: 741.4, startTime: '12:21'},
+			{index: 5, title: 'Applied capstone', detail: 'Lead the maintenance pursuit through challenge and a conditional advance.', startSeconds: 942.867, startTime: '15:42'},
+		],
+		stories: [
+			{
+				title: 'The Competitor Had a Better Explanation',
+				status: 'constructed-teaching-scenario',
+				description: 'A Black Hat team reveals that the incumbent has a more credible transition story than the challenger expected.',
+			},
+			{
+				title: 'Maintenance-transition pursuit',
+				status: 'fictional-case',
+				description: 'The qualified opportunity gains rival hypotheses, teaming choices, price constraints, and proposal-transfer conditions.',
+			},
+		],
+		principles: [
+			'Blue Team is a strategy challenge, not a status presentation.',
+			'A weak rival story protects the home team from learning.',
+			'A competitive move changes the comparison and has an owner.',
+		],
+		resources: {
+			videoPath: '/media/courses/capture-201/course.mp4',
+			captionsPath: '/media/courses/capture-201/course.vtt',
+			posterPath: '/media/courses/capture-201/poster.png',
+			transcriptTextPath: '/files/courses/capture-201/transcript.txt',
+			transcriptMarkdownPath: '/files/courses/capture-201/transcript.md',
+			transcriptJsonPath: '/files/courses/capture-201/transcript.json',
+			sourceNotesPath: '/files/courses/capture-201/source-notes.md',
+		},
 	},
 	{
 		id: 'P101',
@@ -138,6 +246,41 @@ export const courses: CourseRecord[] = [
 		duration: '22:46',
 		sceneCount: 33,
 		publicPath: '/courses/proposals-101/',
+		publishedAt: '2026-12-07',
+		durationSeconds: 1366,
+		chapters: [
+			{index: 1, title: 'Foundation', detail: 'What makes an offer credible and easy to evaluate.', startSeconds: 0, startTime: '00:00'},
+			{index: 2, title: 'Qualify and capture', detail: 'PWin, customer decisions, win strategy, and price-to-win.', startSeconds: 164, startTime: '02:44'},
+			{index: 3, title: 'Plan and write for scoring', detail: 'Crosswalks, section plans, proof, visuals, and evaluable prose.', startSeconds: 545, startTime: '09:05'},
+			{index: 4, title: 'Review, recover, and learn', detail: 'Color teams, predicted scoring, verified recovery, and feedback.', startSeconds: 850, startTime: '14:10'},
+			{index: 5, title: 'Applied capstone', detail: 'Build the winning logic for a transition section.', startSeconds: 1174, startTime: '19:34'},
+		],
+		stories: [
+			{
+				title: 'The Answer Was in the Draft, Somewhere',
+				status: 'expanded-public-composite',
+				description: 'A sound technical answer remains difficult to credit until requirement, method, and proof are reorganized for the evaluator.',
+			},
+			{
+				title: 'Maintenance-transition proposal',
+				status: 'fictional-case',
+				description: 'A fictional response connects qualification, win strategy, evaluator logic, writing, and review recovery.',
+			},
+		],
+		principles: [
+			'Capture should make the strongest true claim.',
+			'A visual earns its space by exposing sequence, relationship, decision, or comparison.',
+			'Delivery evidence should improve the next pursuit.',
+		],
+		resources: {
+			videoPath: '/media/courses/proposals-101/proposals-101-competitive.mp4',
+			captionsPath: '/media/courses/proposals-101/proposals-101-competitive.vtt',
+			posterPath: '/media/courses/proposals-101/proposals-101-poster.png',
+			transcriptTextPath: '/files/courses/proposals-101/transcript.txt',
+			transcriptMarkdownPath: '/files/courses/proposals-101/transcript.md',
+			transcriptJsonPath: '/files/courses/proposals-101/transcript.json',
+			sourceNotesPath: '/files/courses/proposals-101/Proposals-101-Competitive-Source-Notes.md',
+		},
 	},
 	{
 		id: 'P201',
@@ -145,7 +288,7 @@ export const courses: CourseRecord[] = [
 		functionId: 'proposals',
 		level: 201,
 		title: 'Proposals 201: Write, Review & Recover',
-		availability: 'planned',
+		availability: 'available',
 		summary:
 			'Produce an integrated section, review it from the evaluator perspective, repair defects, and verify the final offer.',
 		decision: 'Is the answer coherent, supportable, and ready to survive evaluation and delivery?',
@@ -159,13 +302,51 @@ export const courses: CourseRecord[] = [
 			'Verify recovery and release readiness',
 		],
 		storyTitle: 'Closed in the Tracker, Unresolved in the Offer',
+		duration: '20:22',
+		durationSeconds: 1221.467,
+		sceneCount: 22,
+		publicPath: '/courses/proposals-201/',
+		publishedAt: '2026-12-07',
+		chapters: [
+			{index: 1, title: 'Turn strategy into an evaluable offer', detail: 'Start from a qualified pursuit, planned offer, and observable proposal contract.', startSeconds: 0, startTime: '00:00'},
+			{index: 2, title: 'Plan and build the answer', detail: 'Crosswalk the decision, plan the section, and build an evaluator-scannable page.', startSeconds: 128.867, startTime: '02:08'},
+			{index: 3, title: 'Apply the five writing passes', detail: 'Separate argument, compliance, evidence, one voice, and production reality.', startSeconds: 397.3, startTime: '06:37'},
+			{index: 4, title: 'Review, recover, and release', detail: 'Run Pink, Red, Green, Gold, White Glove, and verified recovery.', startSeconds: 657.9, startTime: '10:57'},
+			{index: 5, title: 'Applied capstone', detail: 'Repair the transition answer and every affected commitment.', startSeconds: 1021.833, startTime: '17:01'},
+		],
+		stories: [
+			{
+				title: 'Closed in the Tracker, Unresolved in the Offer',
+				status: 'expanded-public-composite',
+				description: 'A finding is marked closed while the method, visual, staffing, schedule, and estimate remain inconsistent.',
+			},
+			{
+				title: 'The Answer Was in the Draft, Somewhere',
+				status: 'expanded-public-composite',
+				description: 'The technical idea survives, but the section is rebuilt around the evaluator decision.',
+			},
+		],
+		principles: [
+			'A good review changes the artifact.',
+			'One voice is a separate editorial pass, not a substitute for argument or compliance.',
+			'Closure requires an observable repair and independent verification.',
+		],
+		resources: {
+			videoPath: '/media/courses/proposals-201/course.mp4',
+			captionsPath: '/media/courses/proposals-201/course.vtt',
+			posterPath: '/media/courses/proposals-201/poster.png',
+			transcriptTextPath: '/files/courses/proposals-201/transcript.txt',
+			transcriptMarkdownPath: '/files/courses/proposals-201/transcript.md',
+			transcriptJsonPath: '/files/courses/proposals-201/transcript.json',
+			sourceNotesPath: '/files/courses/proposals-201/source-notes.md',
+		},
 	},
 	{
 		id: 'GSTR',
 		slug: 'growth-strategy',
 		functionId: 'growth-strategy',
-		title: 'Growth Strategy',
-		availability: 'planned',
+		title: 'Growth Strategy: Choose Where to Place the Bet',
+		availability: 'available',
 		summary:
 			'Choose markets and positions, allocate investment, and make portfolio choices that survive capacity constraints.',
 		decision: 'Where will we invest, what will wait, and what condition would change the choice?',
@@ -179,6 +360,44 @@ export const courses: CourseRecord[] = [
 			'Plan growth integration after acquisitions',
 		],
 		storyTitle: 'Every Priority Needed the Same People',
+		duration: '17:57',
+		durationSeconds: 1077.1,
+		sceneCount: 19,
+		publicPath: '/courses/growth-strategy/',
+		publishedAt: '2026-12-07',
+		chapters: [
+			{index: 1, title: 'Turn ambition into resource choices', detail: 'Define strategy as a choice under scarce capacity.', startSeconds: 0, startTime: '00:00'},
+			{index: 2, title: 'Build a defensible growth thesis', detail: 'Separate market attractiveness from organizational position.', startSeconds: 126.7, startTime: '02:06'},
+			{index: 3, title: 'Choose and sequence the portfolio', detail: 'Compare initiatives, expose constraints, and use evidence gates.', startSeconds: 343.6, startTime: '05:43'},
+			{index: 4, title: 'Govern the choices', detail: 'Set investment conditions, accepted handoffs, and decision-focused reviews.', startSeconds: 671.533, startTime: '11:11'},
+			{index: 5, title: 'Applied capstone', detail: 'Choose the next ninety days for a capacity-constrained portfolio.', startSeconds: 875.233, startTime: '14:35'},
+		],
+		stories: [
+			{
+				title: 'Every Priority Needed the Same People',
+				status: 'constructed-teaching-scenario',
+				description: 'Individually attractive initiatives collide when viewed against shared architects, relationships, and investment capacity.',
+			},
+			{
+				title: 'Ninety-day portfolio decision',
+				status: 'fictional-case',
+				description: 'Three initiatives compete for the same scarce resources under different evidence and readiness conditions.',
+			},
+		],
+		principles: [
+			'Strategy turns ambition into explicit resource choices.',
+			'Every investment needs a condition, decision trigger, and boundary.',
+			'Delivery evidence should change the next portfolio choice.',
+		],
+		resources: {
+			videoPath: '/media/courses/growth-strategy/course.mp4',
+			captionsPath: '/media/courses/growth-strategy/course.vtt',
+			posterPath: '/media/courses/growth-strategy/poster.png',
+			transcriptTextPath: '/files/courses/growth-strategy/transcript.txt',
+			transcriptMarkdownPath: '/files/courses/growth-strategy/transcript.md',
+			transcriptJsonPath: '/files/courses/growth-strategy/transcript.json',
+			sourceNotesPath: '/files/courses/growth-strategy/source-notes.md',
+		},
 	},
 	{
 		id: 'GEXEC',
