@@ -1,285 +1,95 @@
 ---
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import SurfacePageHeader from '../../components/SurfacePageHeader.astro';
-import { availabilityLabels, courseFunctions, coursePrinciples, courses, lessonPattern } from '../../data/courses';
+import { courseFunctions, courses } from '../../data/courses';
 import { withBase } from '../../utils/withBase';
 
-const functions = courseFunctions
-	.slice()
-	.sort((left, right) => left.order - right.order)
-	.map((courseFunction) => ({
-		...courseFunction,
-		courses: courses.filter((course) => course.functionId === courseFunction.id),
-	}));
+const availableCourses = courses.filter((course) => course.availability === 'available');
+const plannedCourses = courses.filter((course) => course.availability !== 'available');
+const functionNames = new Map(courseFunctions.map((courseFunction) => [courseFunction.id, courseFunction.title]));
 ---
 
 <SiteLayout
 	title="Defense Growth Courses | Adam Boas"
-	description="A practical curriculum for capture, proposals, growth strategy, account development, solution shaping, and growth operations."
+	description="Practical courses on capture, proposals, and defense growth from Adam Boas."
 >
 	<SurfacePageHeader
 		eyebrow="Courses"
 		title="Defense Growth Courses"
-		description="A practical curriculum for the decisions and work products that connect customer evidence, competitive position, evaluable offers, delivery, and learning."
+		description="Practical, evidence-driven courses on capture, proposals, and defense growth."
 	/>
-	<div class="mt-3 flex flex-wrap justify-end gap-3 text-xs font-semibold">
+
+	<div class="mt-3 flex flex-wrap justify-end gap-x-4 gap-y-2 text-xs font-semibold">
 		<a class="text-cyan-300 hover:text-cyan-200" href={withBase('/courses/manifest.json')}>Course manifest · JSON</a>
-		<a class="text-cyan-300 hover:text-cyan-200" href={withBase('/courses/agent.json')}>Agent ingestion guide · JSON</a>
+		<a class="text-cyan-300 hover:text-cyan-200" href={withBase('/courses/agent.json')}>Agent guide · JSON</a>
 	</div>
 
-	<section class="mt-5 grid gap-4 lg:grid-cols-[minmax(0,1.25fr)_minmax(20rem,.75fr)]">
-		<div class="card p-6 sm:p-7">
-			<p class="course-kicker">How the catalog works</p>
-			<h2 class="mt-2 text-2xl font-semibold tracking-tight text-slate-50">Function → course → lesson → usable work</h2>
-			<p class="mt-3 max-w-4xl text-sm leading-relaxed text-slate-300">
-				Each course starts with a consequential decision. Lessons use a fictional case, a worked example, and practice
-				that makes the reasoning inspectable. Public doctrine, AdamBoas.com interpretation, and fictional teaching
-				material remain clearly distinguished.
-			</p>
-			<ol class="mt-5 grid gap-2 sm:grid-cols-2">
-				{
-					lessonPattern.map((step, index) => (
-						<li class="lesson-step">
-							<span>{String(index + 1).padStart(2, '0')}</span>
-							<p>{step}</p>
-						</li>
-					))
-				}
-			</ol>
-		</div>
+	<section class="mt-5 grid gap-4 md:grid-cols-2" aria-label="Available courses">
+		{
+			availableCourses.map((course) => (
+				<a class="course-card" href={withBase(course.publicPath!)}>
+					<div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-bold uppercase tracking-[0.12em]">
+						<span class="text-cyan-300">{course.id}</span>
+						<span class="text-slate-500">{functionNames.get(course.functionId)}</span>
+					</div>
+					<h2 class="mt-4 text-xl font-semibold tracking-tight text-slate-50">{course.title}</h2>
+					<p class="mt-3 text-sm leading-relaxed text-slate-400">{course.summary}</p>
+					<div class="mt-6 flex items-end justify-between gap-4">
+						<p class="text-xs font-semibold text-slate-500">
+							{course.duration}
+							{course.sceneCount ? ` · ${course.sceneCount} scenes` : ''}
+						</p>
+						<span class="text-sm font-bold text-cyan-300">Open course →</span>
+					</div>
+				</a>
+			))
+		}
+	</section>
 
-		<aside class="card p-6 sm:p-7">
-			<p class="course-kicker">Course standard</p>
-			<h2 class="mt-2 text-xl font-semibold text-slate-50">Teach the Work Behind the Decision</h2>
-			<ul class="mt-4 space-y-3 text-sm leading-relaxed text-slate-300">
-				<li>Name the actor, evidence, constraint, and consequence.</li>
-				<li>Use examples inside the lesson instead of decorative workbooks.</li>
-				<li>Release reusable tools as functional Excel workbooks when the work benefits from them.</li>
-				<li>End with an inspectable output, a decision, or a reason to stop.</li>
+	<section class="mt-5 card px-5 py-4 sm:px-6" aria-labelledby="coming-next-title">
+		<div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+			<div>
+				<p class="text-xs font-bold uppercase tracking-[0.13em] text-slate-500">Coming next</p>
+				<h2 id="coming-next-title" class="mt-1 text-lg font-semibold text-slate-100">The rest of the growth system</h2>
+			</div>
+			<ul class="flex flex-wrap gap-x-4 gap-y-2 text-sm text-slate-400">
+				{plannedCourses.map((course) => <li>{course.title}</li>)}
 			</ul>
-		</aside>
-	</section>
-
-	<section class="mt-5 card p-6 sm:p-7" aria-labelledby="catalog-title">
-		<div class="max-w-4xl">
-			<p class="course-kicker">Course catalog</p>
-			<h2 id="catalog-title" class="mt-2 text-2xl font-semibold text-slate-50">Build the Complete Growth System</h2>
-			<p class="mt-3 text-sm leading-relaxed text-slate-400">
-				The catalog is sequenced, but it is not a lockstep certification path. Experienced learners can enter through
-				equivalent work and a diagnostic exercise.
-			</p>
 		</div>
-
-		<div class="mt-7 grid gap-7">
-			{
-				functions.map((courseFunction) => (
-					<section class="catalog-function" aria-labelledby={`function-${courseFunction.id}`}>
-						<div class="catalog-function-header">
-							<div>
-								<h3 id={`function-${courseFunction.id}`} class="text-xl font-semibold text-slate-50">
-									{courseFunction.title}
-								</h3>
-								<p class="mt-1 text-sm leading-relaxed text-slate-400">{courseFunction.description}</p>
-							</div>
-							<span class="function-count">{courseFunction.courses.length}</span>
-						</div>
-
-						<div class="mt-3 grid gap-3">
-							{courseFunction.courses.map((course) => {
-								const content = (
-									<>
-										<div class="course-row-main">
-											<div class="flex flex-wrap items-center gap-2">
-												<span class="course-id">{course.id}</span>
-												<span class:list={['status-chip', `status-${course.availability}`]}>
-													{availabilityLabels[course.availability]}
-												</span>
-											</div>
-											<h4 class="mt-3 text-lg font-semibold text-slate-50">{course.title}</h4>
-											<p class="mt-2 text-sm leading-relaxed text-slate-400">{course.summary}</p>
-										</div>
-										<div class="course-row-output">
-											<p class="output-label">Learner decision</p>
-											<p class="mt-1 text-sm font-semibold leading-relaxed text-slate-200">{course.decision}</p>
-											<p class="output-label mt-4">Work product</p>
-											<p class="mt-1 text-sm leading-relaxed text-slate-400">{course.workProduct}</p>
-										</div>
-									</>
-								);
-
-								return course.publicPath ? (
-									<a class="course-row course-row-link" href={withBase(course.publicPath)}>
-										{content}
-										<span class="open-course">Open course →</span>
-									</a>
-								) : (
-									<article class="course-row">{content}</article>
-								);
-							})}
-						</div>
-					</section>
-				))
-			}
-		</div>
-	</section>
-
-	<section class="mt-5 card p-6 sm:p-7" aria-labelledby="point-of-view-title">
-		<p class="course-kicker">AdamBoas.com point of view</p>
-		<h2 id="point-of-view-title" class="mt-2 text-2xl font-semibold text-slate-50">
-			A Growth System Should Create Learning
-		</h2>
-		<p class="mt-3 max-w-4xl text-sm leading-relaxed text-slate-400">
-			The curriculum treats defense growth as a connected system. Customer evidence changes qualification. Capture
-			changes the competitive comparison. Proposals make the supported offer evaluable. Delivery evidence changes the
-			next pursuit.
-		</p>
-		<ul class="mt-5 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
-			{
-				coursePrinciples.map((principle, index) => (
-					<li class="principle-card">
-						<span>{String(index + 1).padStart(2, '0')}</span>
-						<p>{principle}</p>
-					</li>
-				))
-			}
-		</ul>
 	</section>
 </SiteLayout>
 
 <style>
-	.course-kicker,
-	.output-label {
-		font-size: 0.68rem;
-		font-weight: 800;
-		letter-spacing: 0.13em;
-		text-transform: uppercase;
-		color: rgb(103 232 249);
-	}
-	.lesson-step {
-		display: grid;
-		grid-template-columns: 2.2rem 1fr;
-		gap: 0.7rem;
-		align-items: center;
-		border: 1px solid rgb(51 65 85);
-		background: rgb(2 6 23 / 0.58);
-		padding: 0.8rem 0.9rem;
-	}
-	.lesson-step span,
-	.principle-card span {
-		font-size: 0.75rem;
-		font-weight: 900;
-		letter-spacing: 0.08em;
-		color: rgb(103 232 249);
-	}
-	.lesson-step p,
-	.principle-card p {
-		font-size: 0.86rem;
-		font-weight: 650;
-		line-height: 1.45;
-		color: rgb(226 232 240);
-	}
-	.catalog-function {
-		border-top: 1px solid rgb(51 65 85);
-		padding-top: 1.4rem;
-	}
-	.catalog-function:first-child {
-		border-top: 0;
-		padding-top: 0;
-	}
-	.catalog-function-header {
+	.course-card {
 		display: flex;
-		align-items: start;
-		justify-content: space-between;
-		gap: 1rem;
-	}
-	.function-count {
-		display: grid;
-		min-width: 2.25rem;
-		height: 2.25rem;
-		place-items: center;
+		min-height: 15rem;
+		flex-direction: column;
 		border: 1px solid rgb(51 65 85);
-		border-radius: 999px;
-		font-size: 0.75rem;
-		font-weight: 800;
-		color: rgb(148 163 184);
-	}
-	.course-row {
-		position: relative;
-		display: grid;
-		grid-template-columns: minmax(0, 1fr) minmax(17rem, 0.7fr);
-		gap: 1.5rem;
-		border: 1px solid rgb(51 65 85);
-		border-left: 3px solid rgb(71 85 105);
-		background: rgb(2 6 23 / 0.5);
-		padding: 1.2rem;
-	}
-	.course-row-link {
-		border-left-color: rgb(34 211 238 / 0.9);
+		border-top: 3px solid rgb(34 211 238 / 0.8);
+		background: rgb(2 6 23 / 0.52);
+		padding: 1.4rem;
 		transition:
 			border-color 150ms ease,
-			background-color 150ms ease;
+			background-color 150ms ease,
+			transform 150ms ease;
 	}
-	.course-row-link:hover,
-	.course-row-link:focus-visible {
+	.course-card:hover,
+	.course-card:focus-visible {
 		border-color: rgb(34 211 238 / 0.86);
 		background: rgb(15 23 42 / 0.82);
 		outline: none;
+		transform: translateY(-2px);
 	}
-	.course-row-output {
-		border-left: 1px solid rgb(51 65 85);
-		padding-left: 1.5rem;
+	.course-card > :last-child {
+		margin-top: auto;
 	}
-	.course-id {
-		font-size: 0.68rem;
-		font-weight: 900;
-		letter-spacing: 0.14em;
-		color: rgb(148 163 184);
-	}
-	.status-chip {
-		border: 1px solid rgb(71 85 105);
-		border-radius: 999px;
-		padding: 0.18rem 0.45rem;
-		font-size: 0.62rem;
-		font-weight: 800;
-		letter-spacing: 0.08em;
-		text-transform: uppercase;
-		color: rgb(148 163 184);
-	}
-	.status-available {
-		border-color: rgb(34 211 238 / 0.55);
-		color: rgb(103 232 249);
-	}
-	.status-in-development {
-		border-color: rgb(250 204 21 / 0.45);
-		color: rgb(253 224 71);
-	}
-	.open-course {
-		position: absolute;
-		right: 1.2rem;
-		bottom: 1rem;
-		font-size: 0.74rem;
-		font-weight: 800;
-		color: rgb(103 232 249);
-	}
-	.principle-card {
-		min-height: 8rem;
-		border: 1px solid rgb(51 65 85);
-		background: rgb(2 6 23 / 0.58);
-		padding: 1rem;
-	}
-	.principle-card p {
-		margin-top: 0.8rem;
-	}
-	@media (max-width: 767px) {
-		.course-row {
-			grid-template-columns: minmax(0, 1fr);
-			padding-bottom: 3rem;
+	@media (prefers-reduced-motion: reduce) {
+		.course-card {
+			transition: none;
 		}
-		.course-row-output {
-			border-top: 1px solid rgb(51 65 85);
-			border-left: 0;
-			padding-top: 1rem;
-			padding-left: 0;
+		.course-card:hover,
+		.course-card:focus-visible {
+			transform: none;
 		}
 	}
 </style>
