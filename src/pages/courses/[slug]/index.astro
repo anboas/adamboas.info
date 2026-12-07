@@ -1,0 +1,18 @@
+---
+import CourseDetail from '../../../components/CourseDetail.astro';
+import { courses, type CourseRecord } from '../../../data/courses';
+
+export function getStaticPaths() {
+	return courses
+		.filter((course) => course.availability === 'available' && course.publicPath && course.resources)
+		.map((course) => ({ params: { slug: course.slug }, props: { course } }));
+}
+
+interface Props {
+	course: CourseRecord;
+}
+
+const { course } = Astro.props;
+---
+
+<CourseDetail {course} />

@@ -40,6 +40,8 @@ async function run() {
 	);
 
 	const mustReach = [
+		'/courses/manifest.json',
+		'/courses/agent.json',
 		'/writing/agent.json',
 		'/events/agent.json',
 		'/opportunities/agent.json',
@@ -52,6 +54,8 @@ async function run() {
 		'/schemas/agents.schema.json',
 		'/schemas/agent-priority.schema.json',
 		'/schemas/changes.schema.json',
+		'/schemas/course-manifest.schema.json',
+		'/schemas/course-transcript.schema.json',
 		'/schemas/opportunities-export.schema.json',
 		'/schemas/opportunities-export-sam.schema.json',
 		'/schemas/opportunities-export-sbir.schema.json',

@@ -7,7 +7,7 @@ export const GET: APIRoute = () => {
 	const payload = {
 		name: 'Adam Boas Agent Manifest (Well-Known)',
 		canonical_manifest: absoluteUrl('/agents.json'),
-		discovery: {
+			discovery: {
 			llms: absoluteUrl('/llms.txt'),
 			llms_full: absoluteUrl('/llms-full.txt'),
 			priority: absoluteUrl('/agent-priority.json'),
@@ -15,7 +15,9 @@ export const GET: APIRoute = () => {
 			for_agents: absoluteUrl('/for-agents/'),
 			strategic_work: absoluteUrl('/strategic-work/'),
 			defense_budget_intelligence: absoluteUrl('/tools/defense-budget-intelligence/'),
+			course_manifest: absoluteUrl('/courses/manifest.json'),
 			surface_maps: [
+				absoluteUrl('/courses/agent.json'),
 				absoluteUrl('/writing/agent.json'),
 				absoluteUrl('/events/agent.json'),
 				absoluteUrl('/opportunities/agent.json'),
@@ -30,6 +32,8 @@ export const GET: APIRoute = () => {
 			schemas: [
 				absoluteUrl('/schemas/agents.schema.json'),
 				absoluteUrl('/schemas/agent-priority.schema.json'),
+				absoluteUrl('/schemas/course-manifest.schema.json'),
+				absoluteUrl('/schemas/course-transcript.schema.json'),
 				absoluteUrl('/schemas/changes.schema.json'),
 				absoluteUrl('/schemas/opportunities-export.schema.json'),
 				absoluteUrl('/schemas/opportunities-export-sam.schema.json'),

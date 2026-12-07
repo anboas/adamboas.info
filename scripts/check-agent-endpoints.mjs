@@ -43,6 +43,18 @@ const checks = [
 	{ path: '/changes.jsonl', type: 'jsonl', minLines: 1, validate: validateChangesJsonl },
 	{ path: '/writing/manifest.json', type: 'json', requiredKeys: ['schema_version', 'entries', 'count'] },
 	{
+		path: '/courses/manifest.json',
+		type: 'json',
+		requiredKeys: ['schema_version', 'courses', 'count', 'available_count'],
+		validate: validateCourseManifest,
+	},
+	{
+		path: '/courses/agent.json',
+		type: 'json',
+		requiredKeys: ['surface', 'primary_manifest', 'crawl_hints'],
+		validate: validateCourseSurface,
+	},
+	{
 		path: '/writing/agent.json',
 		type: 'json',
 		requiredKeys: ['surface', 'primary_manifest', 'crawl_hints'],
@@ -133,6 +145,18 @@ const checks = [
 		validate: validateSchemaDoc,
 	},
 	{
+		path: '/schemas/course-manifest.schema.json',
+		type: 'json',
+		requiredKeys: ['$schema', '$id', 'type'],
+		validate: validateSchemaDoc,
+	},
+	{
+		path: '/schemas/course-transcript.schema.json',
+		type: 'json',
+		requiredKeys: ['$schema', '$id', 'type'],
+		validate: validateSchemaDoc,
+	},
+	{
 		path: '/schemas/opportunities-export.schema.json',
 		type: 'json',
 		requiredKeys: ['$schema', '$id', 'type'],
@@ -191,6 +215,11 @@ function validateAgents(data) {
 	assertHasEndpointWithPath(
 		data.preferred_ingestion_order,
 		'/agent-priority.json',
+		'/agents.json preferred_ingestion_order',
+	);
+	assertHasEndpointWithPath(
+		data.preferred_ingestion_order,
+		'/courses/manifest.json',
 		'/agents.json preferred_ingestion_order',
 	);
 	assertHasEndpointWithPath(
@@ -257,6 +286,7 @@ function validateAgents(data) {
 		assertAbsUrl(resource.url, `/agents.json resource url (${resource.id})`);
 	}
 	assert(ids.has('defense-budget-intelligence'), '/agents.json missing Defense Budget Intelligence resource');
+	assert(ids.has('course-manifest'), '/agents.json missing course manifest resource');
 }
 
 function validatePriority(data) {
@@ -289,6 +319,10 @@ function validatePriority(data) {
 		),
 		'/agent-priority.json missing Defense Budget Intelligence endpoint',
 	);
+	assert(
+		data.ingestion_tiers.some((tier) => tier.endpoints.some((endpoint) => endpoint.includes('/courses/manifest.json'))),
+		'/agent-priority.json missing course manifest endpoint',
+	);
 }
 
 function validateChanges(data) {
@@ -312,6 +346,8 @@ function validateChanges(data) {
 		'llms_full',
 		'agents',
 		'priority',
+		'course_manifest',
+		'course_surface',
 		'writing_manifest',
 		'writing_surface',
 		'events_surface',
@@ -325,6 +361,8 @@ function validateChanges(data) {
 		'schema_agents',
 		'schema_priority',
 		'schema_changes',
+		'schema_course_manifest',
+		'schema_course_transcript',
 		'schema_opportunities_export',
 		'schema_opportunities_export_sam',
 		'schema_opportunities_export_sbir',
@@ -362,6 +400,27 @@ function validateWritingSurface(data) {
 	assertAbsUrl(data.primary_manifest, '/writing/agent.json primary_manifest');
 	assertHasEndpointWithPath(data.related_endpoints, '/changes.jsonl', '/writing/agent.json related_endpoints');
 	assert(data.crawl_hints?.refresh_hint === 'daily', '/writing/agent.json refresh_hint should be daily');
+}
+
+function validateCourseManifest(data) {
+	assert(data.schema_version === '1.0', '/courses/manifest.json schema_version must be 1.0');
+	assert(data.count === 9, '/courses/manifest.json count must be 9');
+	assert(data.available_count === 5, '/courses/manifest.json available_count must be 5');
+	assert(Array.isArray(data.courses) && data.courses.length === data.count, '/courses/manifest.json courses mismatch');
+	for (const course of data.courses.filter((item) => item.availability === 'available')) {
+		assertAbsUrl(course.url, `/courses/manifest.json course URL (${course.slug})`);
+		assertAbsUrl(course.agent_url, `/courses/manifest.json course agent URL (${course.slug})`);
+		assertAbsUrl(course.resources?.transcript_json, `/courses/manifest.json transcript JSON (${course.slug})`);
+	}
+}
+
+function validateCourseSurface(data) {
+	assert(data.surface === 'courses', '/courses/agent.json surface must be courses');
+	assertAbsUrl(data.primary_manifest, '/courses/agent.json primary_manifest');
+	assert(
+		data.crawl_hints?.prefer_transcript_json_for_segmentation === true,
+		'/courses/agent.json transcript hint missing',
+	);
 }
 
 function validateEventsSurface(data) {
@@ -521,6 +580,11 @@ function validateWellKnownManifest(data) {
 		data.discovery.surface_maps.length >= 3,
 		'/.well-known/agent-manifest.json discovery.surface_maps expected >= 3',
 	);
+	assertHasEndpointWithPath(
+		data.discovery.surface_maps,
+		'/courses/agent.json',
+		'/.well-known/agent-manifest.json discovery.surface_maps',
+	);
 	for (const mapUrl of data.discovery.surface_maps)
 		assertAbsUrl(mapUrl, '/.well-known/agent-manifest.json discovery.surface_maps entry');
 	assert(Array.isArray(data.discovery?.exports), '/.well-known/agent-manifest.json discovery.exports must be array');
@@ -579,6 +643,16 @@ function validateWellKnownManifest(data) {
 	);
 	assertHasEndpointWithPath(
 		data.discovery.schemas,
+		'/schemas/course-manifest.schema.json',
+		'/.well-known/agent-manifest.json discovery.schemas',
+	);
+	assertHasEndpointWithPath(
+		data.discovery.schemas,
+		'/schemas/course-transcript.schema.json',
+		'/.well-known/agent-manifest.json discovery.schemas',
+	);
+	assertHasEndpointWithPath(
+		data.discovery.schemas,
 		'/schemas/opportunities-export.schema.json',
 		'/.well-known/agent-manifest.json discovery.schemas',
 	);
@@ -624,6 +698,9 @@ function validateIntegrity(data) {
 		'src/pages/changes.jsonl.ts',
 		'src/pages/writing/manifest.json.ts',
 		'src/pages/writing/agent.json.ts',
+		'src/pages/courses/manifest.json.ts',
+		'src/pages/courses/agent.json.ts',
+		'src/utils/courseManifest.ts',
 		'src/pages/events/agent.json.ts',
 		'src/pages/opportunities/agent.json.ts',
 		'src/pages/opportunities/export.json.ts',
@@ -637,6 +714,8 @@ function validateIntegrity(data) {
 		'src/pages/schemas/agents.schema.json.ts',
 		'src/pages/schemas/agent-priority.schema.json.ts',
 		'src/pages/schemas/changes.schema.json.ts',
+		'src/pages/schemas/course-manifest.schema.json.ts',
+		'src/pages/schemas/course-transcript.schema.json.ts',
 		'src/pages/schemas/opportunities-export.schema.json.ts',
 		'src/pages/schemas/opportunities-export-sam.schema.json.ts',
 		'src/pages/schemas/opportunities-export-sbir.schema.json.ts',

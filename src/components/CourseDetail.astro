@@ -1,0 +1,335 @@
+---
+import type { CourseRecord, CourseStoryStatus } from '../data/courses';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { absoluteUrl } from '../config/site';
+import { withBase } from '../utils/withBase';
+
+interface Props {
+	course: CourseRecord;
+}
+
+const { course } = Astro.props;
+if (!course.publicPath || !course.resources || !course.chapters) {
+	throw new Error(`Course ${course.id} is not configured for public release.`);
+}
+
+const statusLabels: Record<CourseStoryStatus, string> = {
+	'expanded-public-composite': 'Expanded public composite',
+	'constructed-teaching-scenario': 'Constructed teaching scenario',
+	'fictional-case': 'Fictional case',
+};
+
+const videoUrl = absoluteUrl(course.resources.videoPath);
+const courseUrl = absoluteUrl(course.publicPath);
+const agentPath = `/courses/${course.slug}/agent.json`;
+---
+
+<SiteLayout title={`${course.title} | Adam Boas`} description={course.summary} image={course.resources.posterPath}>
+	<script
+		type="application/ld+json"
+		set:html={JSON.stringify({
+			'@context': 'https://schema.org',
+			'@type': 'Course',
+			name: course.title,
+			description: course.summary,
+			provider: { '@type': 'Person', name: 'Adam Boas', url: absoluteUrl('/') },
+			url: courseUrl,
+			isAccessibleForFree: true,
+			inLanguage: 'en-US',
+			educationalLevel: course.level ? `Level ${course.level}` : 'Professional',
+			hasCourseInstance: {
+				'@type': 'CourseInstance',
+				courseMode: 'online',
+				courseWorkload: course.duration ? `PT${course.duration.replace(':', 'M')}S` : undefined,
+				video: {
+					'@type': 'VideoObject',
+					name: course.title,
+					description: course.summary,
+					contentUrl: videoUrl,
+					thumbnailUrl: absoluteUrl(course.resources.posterPath),
+					uploadDate: course.publishedAt,
+					duration: course.durationSeconds ? `PT${Math.round(course.durationSeconds)}S` : undefined,
+					transcript: absoluteUrl(course.resources.transcriptTextPath),
+				},
+			},
+		})}
+	/>
+
+	<header class="course-hero card mt-2 p-6 sm:p-8">
+		<a class="text-sm font-semibold text-slate-400 hover:text-slate-100" href={withBase('/courses/')}>← Courses</a>
+		<p class="course-kicker mt-6">{course.id} · {course.level ? `Level ${course.level}` : 'Professional course'}</p>
+		<h1 class="mt-3 max-w-5xl text-3xl font-semibold tracking-tight text-slate-50 sm:text-5xl">{course.title}</h1>
+		<p class="mt-4 max-w-4xl text-lg leading-relaxed text-slate-200">{course.summary}</p>
+		<div class="mt-6 flex flex-wrap gap-2 text-xs font-semibold text-slate-200">
+			{course.duration && <span class="course-chip">{course.duration}</span>}
+			{course.sceneCount && <span class="course-chip">{course.sceneCount} scenes</span>}
+			<span class="course-chip">{course.chapters.length} chapters</span>
+			<span class="course-chip">Applied capstone</span>
+			<span class="course-chip">Free</span>
+		</div>
+	</header>
+
+	<section class="mt-5 card overflow-hidden p-3 sm:p-4" aria-labelledby="course-video-title">
+		<h2 id="course-video-title" class="sr-only">Course video</h2>
+		<video
+			id="course-video"
+			class="aspect-video w-full bg-slate-950"
+			controls
+			preload="metadata"
+			poster={withBase(course.resources.posterPath)}
+		>
+			<source src={withBase(course.resources.videoPath)} type="video/mp4" />
+			<track kind="captions" src={withBase(course.resources.captionsPath)} srclang="en" label="English" default />
+			Your browser does not support embedded video. <a href={withBase(course.resources.videoPath)}>Download the MP4</a>.
+		</video>
+		<div class="mt-3 flex flex-wrap justify-end gap-x-3 gap-y-2 text-xs font-semibold">
+			<a class="text-cyan-300 hover:text-cyan-200" href={withBase(course.resources.videoPath)} download
+				>Download video</a
+			>
+			<a class="text-cyan-300 hover:text-cyan-200" href={withBase(course.resources.captionsPath)} download
+				>WebVTT captions</a
+			>
+			<a class="text-cyan-300 hover:text-cyan-200" href={withBase(course.resources.transcriptTextPath)}
+				>Plain-text transcript</a
+			>
+		</div>
+	</section>
+
+	<section class="mt-5 grid gap-5 xl:grid-cols-[minmax(0,1.25fr)_minmax(19rem,.75fr)]">
+		<div class="card p-6">
+			<div class="flex flex-col gap-2 sm:flex-row sm:items-baseline sm:justify-between">
+				<div>
+					<p class="course-kicker">Chapter navigation</p>
+					<h2 class="mt-2 text-2xl font-semibold text-slate-50">Work the Decision in Sequence</h2>
+				</div>
+				<p class="text-xs text-slate-500">Select a chapter to jump in the video.</p>
+			</div>
+			<ol class="mt-5 grid gap-3 md:grid-cols-2">
+				{
+					course.chapters.map((chapter) => (
+						<li>
+							<button
+								type="button"
+								class="course-module w-full text-left"
+								data-course-time={chapter.startSeconds}
+								aria-label={`Play chapter ${chapter.index}: ${chapter.title} at ${chapter.startTime}`}
+							>
+								<span class="course-module-number">{String(chapter.index).padStart(2, '0')}</span>
+								<span>
+									<span class="block text-sm font-semibold text-slate-50">{chapter.title}</span>
+									<span class="mt-1 block text-xs leading-relaxed text-slate-400">{chapter.detail}</span>
+								</span>
+								<span class="course-time">{chapter.startTime}</span>
+							</button>
+						</li>
+					))
+				}
+			</ol>
+		</div>
+
+		<aside class="card p-6">
+			<p class="course-kicker">Course contract</p>
+			<dl class="mt-4 grid gap-4">
+				<div>
+					<dt class="output-label">Learner decision</dt>
+					<dd class="mt-1 text-sm font-semibold leading-relaxed text-slate-200">{course.decision}</dd>
+				</div>
+				<div>
+					<dt class="output-label">Inspectable result</dt>
+					<dd class="mt-1 text-sm leading-relaxed text-slate-400">{course.workProduct}</dd>
+				</div>
+				<div>
+					<dt class="output-label">Entry</dt>
+					<dd class="mt-1 text-sm leading-relaxed text-slate-400">{course.entry}</dd>
+				</div>
+			</dl>
+		</aside>
+	</section>
+
+	<section class="mt-5 grid gap-5 lg:grid-cols-2">
+		<div class="card p-6">
+			<p class="course-kicker">Lesson sequence</p>
+			<h2 class="mt-2 text-xl font-semibold text-slate-50">What You Will Work Through</h2>
+			<ol class="mt-5 grid gap-2">
+				{
+					course.lessons.map((lesson, index) => (
+						<li class="lesson-row">
+							<span>{String(index + 1).padStart(2, '0')}</span>
+							<p>{lesson}</p>
+						</li>
+					))
+				}
+			</ol>
+		</div>
+
+		<div class="card p-6">
+			<p class="course-kicker">Worked examples</p>
+			<h2 class="mt-2 text-xl font-semibold text-slate-50">Stories With Explicit Boundaries</h2>
+			<ul class="mt-5 grid gap-3">
+				{
+					course.stories?.map((story) => (
+						<li class="story-card">
+							<p class="story-status">{statusLabels[story.status]}</p>
+							<h3 class="mt-2 text-base font-semibold text-slate-50">{story.title}</h3>
+							<p class="mt-2 text-sm leading-relaxed text-slate-400">{story.description}</p>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="mt-5 card p-6" aria-labelledby="principles-title">
+		<p class="course-kicker">AdamBoas.com point of view</p>
+		<h2 id="principles-title" class="mt-2 text-2xl font-semibold text-slate-50">The Rules This Course Tests</h2>
+		<ul class="mt-5 grid gap-3 md:grid-cols-3">
+			{
+				course.principles?.map((principle, index) => (
+					<li class="principle-card">
+						<span>{String(index + 1).padStart(2, '0')}</span>
+						<p>{principle}</p>
+					</li>
+				))
+			}
+		</ul>
+	</section>
+
+	<section class="mt-5 grid gap-5 lg:grid-cols-2">
+		<div class="card p-6">
+			<p class="course-kicker">Agent-ready course data</p>
+			<h2 class="mt-2 text-xl font-semibold text-slate-50">Read, Index, or Reuse the Course</h2>
+			<p class="mt-3 text-sm leading-relaxed text-slate-400">
+				The canonical transcript is available as plain text, Markdown, and structured JSON. The course endpoint provides
+				the decision, outcome, chapters, story status, source posture, and stable asset URLs.
+			</p>
+			<div class="mt-5 grid gap-2 sm:grid-cols-2">
+				<a
+					class="ui-link-btn justify-center px-4 text-sm font-semibold"
+					href={withBase(course.resources.transcriptTextPath)}>Transcript · TXT</a
+				>
+				<a
+					class="ui-link-btn justify-center px-4 text-sm font-semibold"
+					href={withBase(course.resources.transcriptMarkdownPath)}>Transcript · Markdown</a
+				>
+				<a
+					class="ui-link-btn justify-center px-4 text-sm font-semibold"
+					href={withBase(course.resources.transcriptJsonPath)}>Transcript · JSON</a
+				>
+				<a class="ui-link-btn ui-link-btn-primary justify-center px-4 text-sm font-semibold" href={withBase(agentPath)}
+					>Course · agent.json</a
+				>
+			</div>
+		</div>
+
+		<div class="card p-6">
+			<p class="course-kicker">Source posture</p>
+			<h2 class="mt-2 text-xl font-semibold text-slate-50">
+				Public Method, Original Interpretation, Fictional Practice
+			</h2>
+			<p class="mt-3 text-sm leading-relaxed text-slate-400">
+				This independent course distinguishes public doctrine, AdamBoas.com interpretation, composites, and fictional
+				teaching material. It excludes employer training, live pursuit facts, customer information, restricted
+				competitive material, and organization-specific authorities.
+			</p>
+			<a
+				class="mt-5 inline-flex text-sm font-semibold text-cyan-300 hover:text-cyan-200"
+				href={withBase(course.resources.sourceNotesPath)}>Read source notes →</a
+			>
+		</div>
+	</section>
+
+	<script is:inline>
+		(() => {
+			const video = document.getElementById('course-video');
+			if (!(video instanceof HTMLVideoElement)) return;
+			document.querySelectorAll('[data-course-time]').forEach((button) => {
+				button.addEventListener('click', () => {
+					const time = Number(button.getAttribute('data-course-time') || 0);
+					video.currentTime = Number.isFinite(time) ? time : 0;
+					video.play().catch(() => {});
+					video.scrollIntoView({ behavior: 'smooth', block: 'center' });
+				});
+			});
+		})();
+	</script>
+</SiteLayout>
+
+<style>
+	.course-hero {
+		border-top: 3px solid rgb(34 211 238 / 0.9);
+		background: rgb(2 6 23 / 0.82);
+	}
+	.course-kicker,
+	.output-label,
+	.story-status {
+		font-size: 0.68rem;
+		font-weight: 850;
+		letter-spacing: 0.14em;
+		text-transform: uppercase;
+		color: rgb(103 232 249);
+	}
+	.course-chip {
+		border: 1px solid rgb(51 65 85);
+		background: rgb(2 6 23 / 0.7);
+		padding: 0.35rem 0.55rem;
+	}
+	.course-module {
+		display: grid;
+		grid-template-columns: 2.25rem minmax(0, 1fr) auto;
+		gap: 0.75rem;
+		align-items: start;
+		min-height: 6rem;
+		border: 1px solid rgb(51 65 85);
+		background: rgb(2 6 23 / 0.62);
+		padding: 0.9rem;
+		transition:
+			border-color 150ms ease,
+			background-color 150ms ease;
+	}
+	.course-module:hover,
+	.course-module:focus-visible {
+		border-color: rgb(34 211 238 / 0.82);
+		background: rgb(15 23 42 / 0.9);
+		outline: none;
+	}
+	.course-module-number,
+	.course-time,
+	.lesson-row span,
+	.principle-card span {
+		font-size: 0.75rem;
+		font-weight: 850;
+		letter-spacing: 0.08em;
+		color: rgb(103 232 249);
+	}
+	.course-time {
+		color: rgb(148 163 184);
+	}
+	.lesson-row {
+		display: grid;
+		grid-template-columns: 2.25rem minmax(0, 1fr);
+		gap: 0.75rem;
+		align-items: center;
+		border: 1px solid rgb(51 65 85);
+		background: rgb(2 6 23 / 0.58);
+		padding: 0.8rem 0.9rem;
+	}
+	.lesson-row p,
+	.principle-card p {
+		font-size: 0.86rem;
+		font-weight: 650;
+		line-height: 1.45;
+		color: rgb(226 232 240);
+	}
+	.story-card,
+	.principle-card {
+		border: 1px solid rgb(51 65 85);
+		background: rgb(2 6 23 / 0.58);
+		padding: 1rem;
+	}
+	.principle-card {
+		min-height: 8rem;
+	}
+	.principle-card p {
+		margin-top: 0.8rem;
+	}
+</style>

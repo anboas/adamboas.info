@@ -12,16 +12,17 @@ test.describe('Defense growth course catalog', () => {
 		await expect(page.getByText('Capture 201: Lead the Pursuit')).toBeVisible();
 		await expect(page.getByText('Proposals 101: Competitive Edition')).toBeVisible();
 		await expect(page.getByText('Proposals 201: Write, Review & Recover')).toBeVisible();
-		await expect(page.getByText('Growth Strategy', { exact: true })).toBeVisible();
+		await expect(page.getByText('Growth Strategy: Choose Where to Place the Bet', { exact: true })).toBeVisible();
 		await expect(page.getByText('Run the Growth System')).toBeVisible();
-		await expect(page.getByText('In development', { exact: true })).toHaveCount(1);
-		await expect(page.getByText('Available now', { exact: true })).toHaveCount(1);
-		await expect(page.getByText('Planned', { exact: true })).toHaveCount(7);
+		await expect(page.getByText('In development', { exact: true })).toHaveCount(0);
+		await expect(page.getByText('Available now', { exact: true })).toHaveCount(5);
+		await expect(page.getByText('Planned', { exact: true })).toHaveCount(4);
 		await expect(page.getByText('Field School')).toHaveCount(0);
-		await expect(page.getByRole('link', { name: /Proposals 101: Competitive Edition/ })).toHaveAttribute(
-			'href',
-			/courses\/proposals-101\/$/,
-		);
+		for (const slug of ['capture-101', 'capture-201', 'proposals-101', 'proposals-201', 'growth-strategy']) {
+			await expect(page.locator(`a[href$="/courses/${slug}/"]`)).toHaveCount(1);
+		}
+		await expect(page.getByRole('link', { name: 'Course manifest · JSON' })).toBeVisible();
+		await expect(page.getByRole('link', { name: 'Agent ingestion guide · JSON' })).toBeVisible();
 	});
 
 	test('explains the artifact and evidence standard', async ({ page }) => {
