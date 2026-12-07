@@ -143,5 +143,13 @@
 		"release": "v2.5.6",
 		"summary": "Published five standardized professional courses with captions, structured transcripts, source notes, course manifests, schemas, and per-course agent endpoints",
 		"links": ["/courses/", "/courses/manifest.json", "/courses/agent.json", "/schemas/course-transcript.schema.json"]
+	},
+	{
+		"id": "proposals-201-opening-label-correction",
+		"ts": "2026-12-07T21:05:00.000Z",
+		"type": "release",
+		"release": "v2.5.7",
+		"summary": "Corrected the Proposals 201 opening course-family label and re-certified the deployed video, poster, splice continuity, audio loudness, and file size",
+		"links": ["/courses/proposals-201/", "/media/courses/proposals-201/course.mp4", "/media/courses/proposals-201/poster.png"]
 	}
 ]
