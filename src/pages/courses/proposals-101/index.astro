@@ -1,14 +1,14 @@
 ---
 import SiteLayout from '../../../layouts/SiteLayout.astro';
 import { absoluteUrl } from '../../../config/site';
+import { getCourse } from '../../../data/courses';
 import { withBase } from '../../../utils/withBase';
 
+const course = getCourse('P101');
 const courseUrl = absoluteUrl('/courses/proposals-101/');
 const videoPath = withBase('/media/courses/proposals-101/proposals-101-competitive.mp4');
 const captionsPath = withBase('/media/courses/proposals-101/proposals-101-competitive.vtt');
 const posterPath = withBase('/media/courses/proposals-101/proposals-101-poster.png');
-const workbookPath = withBase('/files/courses/proposals-101/Proposals-101-Competitive-Job-Aids.pdf');
-const editablePath = withBase('/files/courses/proposals-101/Proposals-101-Competitive-Job-Aids-Editable.html');
 const sourceNotesPath = withBase('/files/courses/proposals-101/Proposals-101-Competitive-Source-Notes.md');
 
 const modules = [
@@ -66,6 +66,13 @@ const fieldNotes = [
 		body: 'A finding is not recovered because someone wrote a response beside it. The proposal must change, the evidence must be visible, and a second person must verify the repair in the artifact.',
 	},
 ];
+
+const practiceExamples = [
+	'Evidence-backed PWin change',
+	'Requirement and evaluation crosswalk',
+	'Evaluator-focused page repair',
+	'Review finding and verified recovery',
+];
 ---
 
 <SiteLayout
@@ -103,11 +110,11 @@ const fieldNotes = [
 			stronger next pursuit.
 		</p>
 		<div class="mt-6 flex flex-wrap gap-2 text-xs font-semibold text-slate-200">
-			<span class="course-chip">22:46</span>
-			<span class="course-chip">33 narrated scenes</span>
+			<span class="course-chip">{course.duration}</span>
+			<span class="course-chip">{course.sceneCount} narrated scenes</span>
 			<span class="course-chip">5 chapters</span>
 			<span class="course-chip">Applied capstone</span>
-			<span class="course-chip">6-page workbook</span>
+			<span class="course-chip">4 worked examples</span>
 		</div>
 	</header>
 
@@ -164,21 +171,16 @@ const fieldNotes = [
 		</div>
 
 		<aside class="card p-6">
-			<p class="course-kicker">Download and apply</p>
-			<h2 class="mt-2 text-xl font-semibold text-slate-50">Companion Field Tools</h2>
+			<p class="course-kicker">Practice in the course</p>
+			<h2 class="mt-2 text-xl font-semibold text-slate-50">Work the Examples, Not the Template</h2>
 			<p class="mt-3 text-sm leading-relaxed text-slate-400">
-				Use the workbook during a pursuit, then tailor it to the request, evaluation method, authorities, security
-				requirements, and estimating practices that actually govern the work.
+				The course shows the reasoning inside the work. Reusable tools will be released as functional Excel workbooks
+				when the task benefits from structured inputs, calculations, ownership, or status tracking.
 			</p>
+			<ul class="mt-5 grid gap-2">
+				{practiceExamples.map((example) => <li class="practice-example">{example}</li>)}
+			</ul>
 			<div class="mt-5 grid gap-2">
-				<a
-					class="ui-link-btn ui-link-btn-primary justify-center px-4 text-sm font-semibold"
-					href={workbookPath}
-					download>Download workbook PDF</a
-				>
-				<a class="ui-link-btn justify-center px-4 text-sm font-semibold" href={editablePath} download
-					>Editable HTML workbook</a
-				>
 				<a class="ui-link-btn ui-link-btn-muted justify-center px-4 text-sm font-semibold" href={sourceNotesPath}
 					>Grounding and source notes</a
 				>
@@ -230,6 +232,18 @@ const fieldNotes = [
 	</section>
 
 	<section class="mt-5 grid gap-5 lg:grid-cols-2">
+		<div class="card p-6">
+			<p class="course-kicker">Learner decision</p>
+			<h2 class="mt-2 text-xl font-semibold text-slate-50">{course.decision}</h2>
+			<p class="mt-3 text-sm leading-relaxed text-slate-400">
+				The course ends with an applied maintenance-transition case rather than a recall-only quiz.
+			</p>
+		</div>
+		<div class="card p-6">
+			<p class="course-kicker">Work product</p>
+			<h2 class="mt-2 text-xl font-semibold text-slate-50">Supported Answer Logic</h2>
+			<p class="mt-3 text-sm leading-relaxed text-slate-400">{course.workProduct}</p>
+		</div>
 		<div class="card p-6">
 			<p class="course-kicker">What the course uses</p>
 			<h2 class="mt-2 text-xl font-semibold text-slate-50">Public Doctrine and a Fictional Case</h2>
@@ -326,5 +340,13 @@ const fieldNotes = [
 		border: 1px solid rgb(51 65 85);
 		background: rgb(2 6 23 / 0.62);
 		padding: 1rem;
+	}
+	.practice-example {
+		border-left: 3px solid rgb(34 211 238 / 0.72);
+		background: rgb(2 6 23 / 0.6);
+		padding: 0.7rem 0.8rem;
+		font-size: 0.78rem;
+		font-weight: 700;
+		color: rgb(226 232 240);
 	}
 </style>
