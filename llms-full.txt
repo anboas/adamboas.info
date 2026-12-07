@@ -1,13 +1,19 @@
 # Adam Boas - LLM Full Discovery Map
 
 Canonical: https://www.adamboas.com/
-Generated: 2026-12-07T15:33:22.191Z
+Generated: 2026-12-07T20:48:19.058Z
 
 ## Primary surfaces (indexable)
 - Home: https://www.adamboas.com/
 - Selected strategic work: https://www.adamboas.com/strategic-work/
 - Writing index: https://www.adamboas.com/writing/
 - Writing tag index: https://www.adamboas.com/writing/tags/
+- Course catalog: https://www.adamboas.com/courses/
+- Capture 101: https://www.adamboas.com/courses/capture-101/
+- Capture 201: https://www.adamboas.com/courses/capture-201/
+- Proposals 101: https://www.adamboas.com/courses/proposals-101/
+- Proposals 201: https://www.adamboas.com/courses/proposals-201/
+- Growth Strategy: https://www.adamboas.com/courses/growth-strategy/
 - Profile: https://www.adamboas.com/profile/
 - Capabilities: https://www.adamboas.com/capabilities/
 - Speaking: https://www.adamboas.com/speaking/
@@ -27,6 +33,8 @@ Generated: 2026-12-07T15:33:22.191Z
 - changes.json: https://www.adamboas.com/changes.json
 - changes.jsonl: https://www.adamboas.com/changes.jsonl
 - writing manifest: https://www.adamboas.com/writing/manifest.json
+- course manifest: https://www.adamboas.com/courses/manifest.json
+- course surface map: https://www.adamboas.com/courses/agent.json
 - writing surface map: https://www.adamboas.com/writing/agent.json
 - events surface map: https://www.adamboas.com/events/agent.json
 - opportunities surface map: https://www.adamboas.com/opportunities/agent.json
@@ -44,6 +52,8 @@ Generated: 2026-12-07T15:33:22.191Z
 - schema (agents): https://www.adamboas.com/schemas/agents.schema.json
 - schema (priority): https://www.adamboas.com/schemas/agent-priority.schema.json
 - schema (changes): https://www.adamboas.com/schemas/changes.schema.json
+- schema (course manifest): https://www.adamboas.com/schemas/course-manifest.schema.json
+- schema (course transcript): https://www.adamboas.com/schemas/course-transcript.schema.json
 - schema (opportunities export): https://www.adamboas.com/schemas/opportunities-export.schema.json
 - schema (opportunities export sam): https://www.adamboas.com/schemas/opportunities-export-sam.schema.json
 - schema (opportunities export sbir): https://www.adamboas.com/schemas/opportunities-export-sbir.schema.json
@@ -53,6 +63,7 @@ Generated: 2026-12-07T15:33:22.191Z
 ## Crawl policy notes
 - Prefer canonical URLs and sitemap-index ordering.
 - Prioritize /writing/ and detail pages for authored material.
+- For courses, ingest /courses/manifest.json first, then the course agent endpoint, structured transcript, source notes, captions, and video as needed.
 - Use /strategic-work/ for sanitized public evidence of strategy, capture, transition, and governance work.
 - Treat /events/ and /opportunities/ as high-churn intelligence surfaces.
 - Use `?view=agent` on page URLs for low-noise extraction mode when needed.

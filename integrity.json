@@ -1,28 +1,28 @@
 {
   "schema_version": "1.0",
   "site": "https://www.adamboas.com/",
-  "release_version": "v2.5.5",
-  "generated_at": "2026-12-07T15:33:22.186Z",
+  "release_version": "v2.5.6",
+  "generated_at": "2026-12-07T20:48:19.054Z",
   "tracked_source_integrity": [
     {
       "path": "src/pages/llms.txt.ts",
-      "sha256": "665d34fb20578a0044bf532f6b9b5c0e37b555f386559eb1190476fe45fe7fb4",
-      "bytes": 1593
+      "sha256": "85cb17c472174f2c02f55c8915fa1f79e297d35a9fa7e0e13cd60cde7ec47589",
+      "bytes": 2007
     },
     {
       "path": "src/pages/llms-full.txt.ts",
-      "sha256": "f582ab5e0965898793f618b3c0e4e525e394be2fefa9c2f578af36879a026598",
-      "bytes": 3783
+      "sha256": "82026a6bd26358ae0b53472a6e03b8227daae06fa95c255cba8a2197f70b7c4b",
+      "bytes": 4617
     },
     {
       "path": "src/pages/agents.json.ts",
-      "sha256": "1309a1ee9749c9967293bcfec357b2dd5d21675da64ea49b479e0e684455acdf",
-      "bytes": 4702
+      "sha256": "86c62bb1858f2a154e8255ccbaabb305530ae15af5b327262e6d2734204fa662",
+      "bytes": 5229
     },
     {
       "path": "src/pages/agent-priority.json.ts",
-      "sha256": "2fcf6c7db4b08ab80b635021b206fed5892501b5f55660d07a7a8c2f9b60457b",
-      "bytes": 2335
+      "sha256": "30a2ffde766c6d9e446b3879ffede43c74c986c553ed52d9a2f3ebb59721eff8",
+      "bytes": 2547
     },
     {
       "path": "src/pages/strategic-work/index.astro",
@@ -36,8 +36,8 @@
     },
     {
       "path": "src/pages/changes.json.ts",
-      "sha256": "ad28901cc5f3a9b31e77662dcfff833e3e66502fd125516614afcfc46f135cf2",
-      "bytes": 2790
+      "sha256": "e38cd28249581c2eb0d1a7e72d4fcd767a27cf95b5d0da3245c392ba77415a34",
+      "bytes": 3068
     },
     {
       "path": "src/pages/changes.jsonl.ts",
@@ -46,8 +46,8 @@
     },
     {
       "path": "src/pages/integrity.json.ts",
-      "sha256": "38864ff221c5cb0c8c966d34cc2b022910ae71d0d928aee96ecde44e84b67314",
-      "bytes": 2415
+      "sha256": "9bbd77c62d1bc8b6a6d83f30cdc1448f598d7fec19e729617b30246981f1dd5f",
+      "bytes": 2630
     },
     {
       "path": "src/pages/writing/manifest.json.ts",
@@ -58,6 +58,21 @@
       "path": "src/pages/writing/agent.json.ts",
       "sha256": "debf6a3a03f13b38e467a4a202f463aa1b5b12e7294d5783046211d1a4e41591",
       "bytes": 844
+    },
+    {
+      "path": "src/pages/courses/manifest.json.ts",
+      "sha256": "489a743f95c9147bee1f9c5dadf6feae0b216803d499edd0355f21eff258a592",
+      "bytes": 800
+    },
+    {
+      "path": "src/pages/courses/agent.json.ts",
+      "sha256": "6f8f805e3cdaf4e38ea8cec517a550fd00016ddab1f697416f9d1f620210b9ea",
+      "bytes": 1038
+    },
+    {
+      "path": "src/utils/courseManifest.ts",
+      "sha256": "23486d92a1e82125b4de66345615f5117ee5cc895a967c8e8f4f850b086d12b7",
+      "bytes": 2185
     },
     {
       "path": "src/pages/events/agent.json.ts",
@@ -101,8 +116,8 @@
     },
     {
       "path": "src/pages/.well-known/agent-manifest.json.ts",
-      "sha256": "0ae402faafa8311512141f6ba5bad40e3186fcba6f1b8d6240b52c9848665ffb",
-      "bytes": 1772
+      "sha256": "eadd55dbc5362e6ba4610e6376d031b9f1b9c2fc941351a68ff4e9ba49df84d3",
+      "bytes": 1988
     },
     {
       "path": "src/pages/.well-known/llms.txt.ts",
@@ -123,6 +138,16 @@
       "path": "src/pages/schemas/changes.schema.json.ts",
       "sha256": "0ce7264bb1bdb449023efbfc3dbb53dc99844ec338151372c208096f2a266ffd",
       "bytes": 772
+    },
+    {
+      "path": "src/pages/schemas/course-manifest.schema.json.ts",
+      "sha256": "62396ff213e79ea6d72fe20472e9c307e2fa3f8bb0443add6fb9abe68071c752",
+      "bytes": 2385
+    },
+    {
+      "path": "src/pages/schemas/course-transcript.schema.json.ts",
+      "sha256": "7004440ce1e29c5cbc828d8110a45a6b0f001c2f762312dc329bcb1a9798bffd",
+      "bytes": 2191
     },
     {
       "path": "src/pages/schemas/opportunities-export.schema.json.ts",
@@ -151,13 +176,13 @@
     },
     {
       "path": "src/pages/for-agents/index.astro",
-      "sha256": "54187cc4cbc038a94fa2ade85727dee0dde0d5c44eea6910cfc9f81c81d576ab",
-      "bytes": 5809
+      "sha256": "f978f0405a36a568ab69bb62601107154bb13ae48f917f1cd7c41f556ff542b8",
+      "bytes": 6623
     },
     {
       "path": "src/data/discovery-events.json",
-      "sha256": "39b7af953ef789e332eacf06deefd261fab27822632555892c7ad5542b2be0e9",
-      "bytes": 4988
+      "sha256": "14e93d568140c769787b0de1e456472e547cbd2e181488ed543ab5ee2088ca83",
+      "bytes": 5288
     }
   ]
 }

@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "course": {
+    "id": "C101",
+    "slug": "capture-101",
+    "function": {
+      "id": "capture",
+      "title": "Capture",
+      "description": "Qualify the opportunity, build a supported position, and decide where to invest."
+    },
+    "level": 101,
+    "title": "Capture 101: Qualify & Position",
+    "availability": "available",
+    "availability_label": "Available now",
+    "summary": "Build a factual basis for deciding whether an opportunity deserves pursuit resources and what must be learned next.",
+    "learner_decision": "Should we advance, defer, reshape, or stop?",
+    "inspectable_result": "A qualification brief that separates evidence, inference, unknowns, and the next decision-changing action.",
+    "entry_requirement": "No prerequisite.",
+    "lessons": [
+      "Understand the buying problem",
+      "Qualify the opportunity",
+      "Map customer and competitor evidence",
+      "Build a supported position",
+      "Connect evidence to the next decision"
+    ],
+    "chapters": [
+      {
+        "index": 1,
+        "title": "Decide what deserves pursuit",
+        "detail": "Define qualification as an investment decision.",
+        "startSeconds": 0,
+        "startTime": "00:00"
+      },
+      {
+        "index": 2,
+        "title": "Recognize the opportunity",
+        "detail": "Separate activity, access, signals, and evidence.",
+        "startSeconds": 58,
+        "startTime": "00:58"
+      },
+      {
+        "index": 3,
+        "title": "Build the evidence base",
+        "detail": "Map the buying system, position, competition, and PWin.",
+        "startSeconds": 296,
+        "startTime": "04:56"
+      },
+      {
+        "index": 4,
+        "title": "Make the qualification decision",
+        "detail": "Turn unknowns into owned evidence work and a bounded recommendation.",
+        "startSeconds": 602.267,
+        "startTime": "10:02"
+      },
+      {
+        "index": 5,
+        "title": "Applied capstone",
+        "detail": "Qualify the fictional maintenance-transition opportunity.",
+        "startSeconds": 726.733,
+        "startTime": "12:06"
+      }
+    ],
+    "stories": [
+      {
+        "title": "The Forecast Improved Before the Facts Did",
+        "status": "expanded-public-composite",
+        "description": "A team raises PWin as activity increases, then discovers the evidence did not change."
+      },
+      {
+        "title": "Maintenance-transition qualification case",
+        "status": "fictional-case",
+        "description": "A recompete with continuity risk, an incumbent, possible modernization, and material unknowns."
+      }
+    ],
+    "principles": [
+      "Access is not customer understanding.",
+      "A rising PWin without new evidence is confidence theater.",
+      "Stop protects focus."
+    ],
+    "duration": "14:40",
+    "duration_seconds": 879.667,
+    "scene_count": 14,
+    "published_at": "2026-12-07",
+    "url": "https://www.adamboas.com/courses/capture-101/",
+    "agent_url": "https://www.adamboas.com/courses/capture-101/agent.json",
+    "resources": {
+      "video": "https://www.adamboas.com/media/courses/capture-101/course.mp4",
+      "captions_webvtt": "https://www.adamboas.com/media/courses/capture-101/course.vtt",
+      "poster": "https://www.adamboas.com/media/courses/capture-101/poster.png",
+      "transcript_text": "https://www.adamboas.com/files/courses/capture-101/transcript.txt",
+      "transcript_markdown": "https://www.adamboas.com/files/courses/capture-101/transcript.md",
+      "transcript_json": "https://www.adamboas.com/files/courses/capture-101/transcript.json",
+      "source_notes": "https://www.adamboas.com/files/courses/capture-101/source-notes.md"
+    },
+    "source_posture": {
+      "method": "Public doctrine and original AdamBoas.com interpretation",
+      "practice": "Explicitly labeled composites and fictional teaching cases",
+      "excludes": [
+        "employer training",
+        "live pursuit facts",
+        "customer information",
+        "restricted competitive information",
+        "organization-specific authorities"
+      ]
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "course": {
+    "id": "GSTR",
+    "slug": "growth-strategy",
+    "function": {
+      "id": "growth-strategy",
+      "title": "Growth Strategy & Execution",
+      "description": "Choose positions, allocate scarce capacity, and translate priorities into accepted work."
+    },
+    "level": null,
+    "title": "Growth Strategy: Choose Where to Place the Bet",
+    "availability": "available",
+    "availability_label": "Available now",
+    "summary": "Choose markets and positions, allocate investment, and make portfolio choices that survive capacity constraints.",
+    "learner_decision": "Where will we invest, what will wait, and what condition would change the choice?",
+    "inspectable_result": "A growth thesis and supported resource choices.",
+    "entry_requirement": "No prerequisite; operating responsibility recommended.",
+    "lessons": [
+      "Choose markets and positions",
+      "Establish priorities",
+      "Allocate investment",
+      "Develop strategic partnerships",
+      "Plan growth integration after acquisitions"
+    ],
+    "chapters": [
+      {
+        "index": 1,
+        "title": "Turn ambition into resource choices",
+        "detail": "Define strategy as a choice under scarce capacity.",
+        "startSeconds": 0,
+        "startTime": "00:00"
+      },
+      {
+        "index": 2,
+        "title": "Build a defensible growth thesis",
+        "detail": "Separate market attractiveness from organizational position.",
+        "startSeconds": 126.7,
+        "startTime": "02:06"
+      },
+      {
+        "index": 3,
+        "title": "Choose and sequence the portfolio",
+        "detail": "Compare initiatives, expose constraints, and use evidence gates.",
+        "startSeconds": 343.6,
+        "startTime": "05:43"
+      },
+      {
+        "index": 4,
+        "title": "Govern the choices",
+        "detail": "Set investment conditions, accepted handoffs, and decision-focused reviews.",
+        "startSeconds": 671.533,
+        "startTime": "11:11"
+      },
+      {
+        "index": 5,
+        "title": "Applied capstone",
+        "detail": "Choose the next ninety days for a capacity-constrained portfolio.",
+        "startSeconds": 875.233,
+        "startTime": "14:35"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Every Priority Needed the Same People",
+        "status": "constructed-teaching-scenario",
+        "description": "Individually attractive initiatives collide when viewed against shared architects, relationships, and investment capacity."
+      },
+      {
+        "title": "Ninety-day portfolio decision",
+        "status": "fictional-case",
+        "description": "Three initiatives compete for the same scarce resources under different evidence and readiness conditions."
+      }
+    ],
+    "principles": [
+      "Strategy turns ambition into explicit resource choices.",
+      "Every investment needs a condition, decision trigger, and boundary.",
+      "Delivery evidence should change the next portfolio choice."
+    ],
+    "duration": "17:57",
+    "duration_seconds": 1077.1,
+    "scene_count": 19,
+    "published_at": "2026-12-07",
+    "url": "https://www.adamboas.com/courses/growth-strategy/",
+    "agent_url": "https://www.adamboas.com/courses/growth-strategy/agent.json",
+    "resources": {
+      "video": "https://www.adamboas.com/media/courses/growth-strategy/course.mp4",
+      "captions_webvtt": "https://www.adamboas.com/media/courses/growth-strategy/course.vtt",
+      "poster": "https://www.adamboas.com/media/courses/growth-strategy/poster.png",
+      "transcript_text": "https://www.adamboas.com/files/courses/growth-strategy/transcript.txt",
+      "transcript_markdown": "https://www.adamboas.com/files/courses/growth-strategy/transcript.md",
+      "transcript_json": "https://www.adamboas.com/files/courses/growth-strategy/transcript.json",
+      "source_notes": "https://www.adamboas.com/files/courses/growth-strategy/source-notes.md"
+    },
+    "source_posture": {
+      "method": "Public doctrine and original AdamBoas.com interpretation",
+      "practice": "Explicitly labeled composites and fictional teaching cases",
+      "excludes": [
+        "employer training",
+        "live pursuit facts",
+        "customer information",
+        "restricted competitive information",
+        "organization-specific authorities"
+      ]
+    }
+  }
+}

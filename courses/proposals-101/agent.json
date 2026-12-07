@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "course": {
+    "id": "P101",
+    "slug": "proposals-101",
+    "function": {
+      "id": "proposals",
+      "title": "Proposals",
+      "description": "Turn the supported offer into an evaluable, controlled response."
+    },
+    "level": 101,
+    "title": "Proposals 101: Competitive Edition",
+    "availability": "available",
+    "availability_label": "Available now",
+    "summary": "Learn how qualification, win strategy, evaluator logic, writing, review, and recovery combine into a credible offer.",
+    "learner_decision": "What answer can the evaluator find, understand, credit, and select?",
+    "inspectable_result": "Supported answer logic for a fictional maintenance-transition opportunity.",
+    "entry_requirement": "No prerequisite.",
+    "lessons": [
+      "Proposal fundamentals",
+      "Qualification and capture orientation",
+      "Plan and write for evaluation",
+      "Review and recover the offer",
+      "Applied capstone"
+    ],
+    "chapters": [
+      {
+        "index": 1,
+        "title": "Foundation",
+        "detail": "What makes an offer credible and easy to evaluate.",
+        "startSeconds": 0,
+        "startTime": "00:00"
+      },
+      {
+        "index": 2,
+        "title": "Qualify and capture",
+        "detail": "PWin, customer decisions, win strategy, and price-to-win.",
+        "startSeconds": 164,
+        "startTime": "02:44"
+      },
+      {
+        "index": 3,
+        "title": "Plan and write for scoring",
+        "detail": "Crosswalks, section plans, proof, visuals, and evaluable prose.",
+        "startSeconds": 545,
+        "startTime": "09:05"
+      },
+      {
+        "index": 4,
+        "title": "Review, recover, and learn",
+        "detail": "Color teams, predicted scoring, verified recovery, and feedback.",
+        "startSeconds": 850,
+        "startTime": "14:10"
+      },
+      {
+        "index": 5,
+        "title": "Applied capstone",
+        "detail": "Build the winning logic for a transition section.",
+        "startSeconds": 1174,
+        "startTime": "19:34"
+      }
+    ],
+    "stories": [
+      {
+        "title": "The Answer Was in the Draft, Somewhere",
+        "status": "expanded-public-composite",
+        "description": "A sound technical answer remains difficult to credit until requirement, method, and proof are reorganized for the evaluator."
+      },
+      {
+        "title": "Maintenance-transition proposal",
+        "status": "fictional-case",
+        "description": "A fictional response connects qualification, win strategy, evaluator logic, writing, and review recovery."
+      }
+    ],
+    "principles": [
+      "Capture should make the strongest true claim.",
+      "A visual earns its space by exposing sequence, relationship, decision, or comparison.",
+      "Delivery evidence should improve the next pursuit."
+    ],
+    "duration": "22:46",
+    "duration_seconds": 1366,
+    "scene_count": 33,
+    "published_at": "2026-12-07",
+    "url": "https://www.adamboas.com/courses/proposals-101/",
+    "agent_url": "https://www.adamboas.com/courses/proposals-101/agent.json",
+    "resources": {
+      "video": "https://www.adamboas.com/media/courses/proposals-101/proposals-101-competitive.mp4",
+      "captions_webvtt": "https://www.adamboas.com/media/courses/proposals-101/proposals-101-competitive.vtt",
+      "poster": "https://www.adamboas.com/media/courses/proposals-101/proposals-101-poster.png",
+      "transcript_text": "https://www.adamboas.com/files/courses/proposals-101/transcript.txt",
+      "transcript_markdown": "https://www.adamboas.com/files/courses/proposals-101/transcript.md",
+      "transcript_json": "https://www.adamboas.com/files/courses/proposals-101/transcript.json",
+      "source_notes": "https://www.adamboas.com/files/courses/proposals-101/Proposals-101-Competitive-Source-Notes.md"
+    },
+    "source_posture": {
+      "method": "Public doctrine and original AdamBoas.com interpretation",
+      "practice": "Explicitly labeled composites and fictional teaching cases",
+      "excludes": [
+        "employer training",
+        "live pursuit facts",
+        "customer information",
+        "restricted competitive information",
+        "organization-specific authorities"
+      ]
+    }
+  }
+}

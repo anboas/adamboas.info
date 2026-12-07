@@ -1,0 +1,710 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-07T20:48:18.702Z",
+  "canonical": "https://www.adamboas.com/courses/",
+  "agent_surface": "https://www.adamboas.com/courses/agent.json",
+  "count": 9,
+  "available_count": 5,
+  "courses": [
+    {
+      "id": "C101",
+      "slug": "capture-101",
+      "function": {
+        "id": "capture",
+        "title": "Capture",
+        "description": "Qualify the opportunity, build a supported position, and decide where to invest."
+      },
+      "level": 101,
+      "title": "Capture 101: Qualify & Position",
+      "availability": "available",
+      "availability_label": "Available now",
+      "summary": "Build a factual basis for deciding whether an opportunity deserves pursuit resources and what must be learned next.",
+      "learner_decision": "Should we advance, defer, reshape, or stop?",
+      "inspectable_result": "A qualification brief that separates evidence, inference, unknowns, and the next decision-changing action.",
+      "entry_requirement": "No prerequisite.",
+      "lessons": [
+        "Understand the buying problem",
+        "Qualify the opportunity",
+        "Map customer and competitor evidence",
+        "Build a supported position",
+        "Connect evidence to the next decision"
+      ],
+      "chapters": [
+        {
+          "index": 1,
+          "title": "Decide what deserves pursuit",
+          "detail": "Define qualification as an investment decision.",
+          "startSeconds": 0,
+          "startTime": "00:00"
+        },
+        {
+          "index": 2,
+          "title": "Recognize the opportunity",
+          "detail": "Separate activity, access, signals, and evidence.",
+          "startSeconds": 58,
+          "startTime": "00:58"
+        },
+        {
+          "index": 3,
+          "title": "Build the evidence base",
+          "detail": "Map the buying system, position, competition, and PWin.",
+          "startSeconds": 296,
+          "startTime": "04:56"
+        },
+        {
+          "index": 4,
+          "title": "Make the qualification decision",
+          "detail": "Turn unknowns into owned evidence work and a bounded recommendation.",
+          "startSeconds": 602.267,
+          "startTime": "10:02"
+        },
+        {
+          "index": 5,
+          "title": "Applied capstone",
+          "detail": "Qualify the fictional maintenance-transition opportunity.",
+          "startSeconds": 726.733,
+          "startTime": "12:06"
+        }
+      ],
+      "stories": [
+        {
+          "title": "The Forecast Improved Before the Facts Did",
+          "status": "expanded-public-composite",
+          "description": "A team raises PWin as activity increases, then discovers the evidence did not change."
+        },
+        {
+          "title": "Maintenance-transition qualification case",
+          "status": "fictional-case",
+          "description": "A recompete with continuity risk, an incumbent, possible modernization, and material unknowns."
+        }
+      ],
+      "principles": [
+        "Access is not customer understanding.",
+        "A rising PWin without new evidence is confidence theater.",
+        "Stop protects focus."
+      ],
+      "duration": "14:40",
+      "duration_seconds": 879.667,
+      "scene_count": 14,
+      "published_at": "2026-12-07",
+      "url": "https://www.adamboas.com/courses/capture-101/",
+      "agent_url": "https://www.adamboas.com/courses/capture-101/agent.json",
+      "resources": {
+        "video": "https://www.adamboas.com/media/courses/capture-101/course.mp4",
+        "captions_webvtt": "https://www.adamboas.com/media/courses/capture-101/course.vtt",
+        "poster": "https://www.adamboas.com/media/courses/capture-101/poster.png",
+        "transcript_text": "https://www.adamboas.com/files/courses/capture-101/transcript.txt",
+        "transcript_markdown": "https://www.adamboas.com/files/courses/capture-101/transcript.md",
+        "transcript_json": "https://www.adamboas.com/files/courses/capture-101/transcript.json",
+        "source_notes": "https://www.adamboas.com/files/courses/capture-101/source-notes.md"
+      },
+      "source_posture": {
+        "method": "Public doctrine and original AdamBoas.com interpretation",
+        "practice": "Explicitly labeled composites and fictional teaching cases",
+        "excludes": [
+          "employer training",
+          "live pursuit facts",
+          "customer information",
+          "restricted competitive information",
+          "organization-specific authorities"
+        ]
+      }
+    },
+    {
+      "id": "C201",
+      "slug": "capture-201",
+      "function": {
+        "id": "capture",
+        "title": "Capture",
+        "description": "Qualify the opportunity, build a supported position, and decide where to invest."
+      },
+      "level": 201,
+      "title": "Capture 201: Lead the Pursuit",
+      "availability": "available",
+      "availability_label": "Available now",
+      "summary": "Lead a pursuit under incomplete evidence, credible competition, constrained capacity, and delivery risk.",
+      "learner_decision": "What must change for this pursuit to become worth the next investment?",
+      "inspectable_result": "A defensible capture plan and investment recommendation challenged through Blue Team and Black Hat.",
+      "entry_requirement": "Capture 101 or equivalent practical experience.",
+      "lessons": [
+        "Build the capture plan",
+        "Conduct Blue Team and Black Hat",
+        "Develop teaming and price assumptions",
+        "Make investment recommendations",
+        "Transfer strategy into proposal planning"
+      ],
+      "chapters": [
+        {
+          "index": 1,
+          "title": "Lead a qualified pursuit",
+          "detail": "Start with a pursuit contract and a decision system.",
+          "startSeconds": 0,
+          "startTime": "00:00"
+        },
+        {
+          "index": 2,
+          "title": "Challenge the position",
+          "detail": "Prepare and run Blue Team against customer logic and evidence.",
+          "startSeconds": 130.333,
+          "startTime": "02:10"
+        },
+        {
+          "index": 3,
+          "title": "Compete against a capable rival",
+          "detail": "Run Black Hat and compare offers on the same priorities.",
+          "startSeconds": 395,
+          "startTime": "06:35"
+        },
+        {
+          "index": 4,
+          "title": "Invest and transfer",
+          "detail": "Integrate solution, team, price, proof, and the proposal handoff.",
+          "startSeconds": 741.4,
+          "startTime": "12:21"
+        },
+        {
+          "index": 5,
+          "title": "Applied capstone",
+          "detail": "Lead the maintenance pursuit through challenge and a conditional advance.",
+          "startSeconds": 942.867,
+          "startTime": "15:42"
+        }
+      ],
+      "stories": [
+        {
+          "title": "The Competitor Had a Better Explanation",
+          "status": "constructed-teaching-scenario",
+          "description": "A Black Hat team reveals that the incumbent has a more credible transition story than the challenger expected."
+        },
+        {
+          "title": "Maintenance-transition pursuit",
+          "status": "fictional-case",
+          "description": "The qualified opportunity gains rival hypotheses, teaming choices, price constraints, and proposal-transfer conditions."
+        }
+      ],
+      "principles": [
+        "Blue Team is a strategy challenge, not a status presentation.",
+        "A weak rival story protects the home team from learning.",
+        "A competitive move changes the comparison and has an owner."
+      ],
+      "duration": "18:57",
+      "duration_seconds": 1136.8,
+      "scene_count": 21,
+      "published_at": "2026-12-07",
+      "url": "https://www.adamboas.com/courses/capture-201/",
+      "agent_url": "https://www.adamboas.com/courses/capture-201/agent.json",
+      "resources": {
+        "video": "https://www.adamboas.com/media/courses/capture-201/course.mp4",
+        "captions_webvtt": "https://www.adamboas.com/media/courses/capture-201/course.vtt",
+        "poster": "https://www.adamboas.com/media/courses/capture-201/poster.png",
+        "transcript_text": "https://www.adamboas.com/files/courses/capture-201/transcript.txt",
+        "transcript_markdown": "https://www.adamboas.com/files/courses/capture-201/transcript.md",
+        "transcript_json": "https://www.adamboas.com/files/courses/capture-201/transcript.json",
+        "source_notes": "https://www.adamboas.com/files/courses/capture-201/source-notes.md"
+      },
+      "source_posture": {
+        "method": "Public doctrine and original AdamBoas.com interpretation",
+        "practice": "Explicitly labeled composites and fictional teaching cases",
+        "excludes": [
+          "employer training",
+          "live pursuit facts",
+          "customer information",
+          "restricted competitive information",
+          "organization-specific authorities"
+        ]
+      }
+    },
+    {
+      "id": "P101",
+      "slug": "proposals-101",
+      "function": {
+        "id": "proposals",
+        "title": "Proposals",
+        "description": "Turn the supported offer into an evaluable, controlled response."
+      },
+      "level": 101,
+      "title": "Proposals 101: Competitive Edition",
+      "availability": "available",
+      "availability_label": "Available now",
+      "summary": "Learn how qualification, win strategy, evaluator logic, writing, review, and recovery combine into a credible offer.",
+      "learner_decision": "What answer can the evaluator find, understand, credit, and select?",
+      "inspectable_result": "Supported answer logic for a fictional maintenance-transition opportunity.",
+      "entry_requirement": "No prerequisite.",
+      "lessons": [
+        "Proposal fundamentals",
+        "Qualification and capture orientation",
+        "Plan and write for evaluation",
+        "Review and recover the offer",
+        "Applied capstone"
+      ],
+      "chapters": [
+        {
+          "index": 1,
+          "title": "Foundation",
+          "detail": "What makes an offer credible and easy to evaluate.",
+          "startSeconds": 0,
+          "startTime": "00:00"
+        },
+        {
+          "index": 2,
+          "title": "Qualify and capture",
+          "detail": "PWin, customer decisions, win strategy, and price-to-win.",
+          "startSeconds": 164,
+          "startTime": "02:44"
+        },
+        {
+          "index": 3,
+          "title": "Plan and write for scoring",
+          "detail": "Crosswalks, section plans, proof, visuals, and evaluable prose.",
+          "startSeconds": 545,
+          "startTime": "09:05"
+        },
+        {
+          "index": 4,
+          "title": "Review, recover, and learn",
+          "detail": "Color teams, predicted scoring, verified recovery, and feedback.",
+          "startSeconds": 850,
+          "startTime": "14:10"
+        },
+        {
+          "index": 5,
+          "title": "Applied capstone",
+          "detail": "Build the winning logic for a transition section.",
+          "startSeconds": 1174,
+          "startTime": "19:34"
+        }
+      ],
+      "stories": [
+        {
+          "title": "The Answer Was in the Draft, Somewhere",
+          "status": "expanded-public-composite",
+          "description": "A sound technical answer remains difficult to credit until requirement, method, and proof are reorganized for the evaluator."
+        },
+        {
+          "title": "Maintenance-transition proposal",
+          "status": "fictional-case",
+          "description": "A fictional response connects qualification, win strategy, evaluator logic, writing, and review recovery."
+        }
+      ],
+      "principles": [
+        "Capture should make the strongest true claim.",
+        "A visual earns its space by exposing sequence, relationship, decision, or comparison.",
+        "Delivery evidence should improve the next pursuit."
+      ],
+      "duration": "22:46",
+      "duration_seconds": 1366,
+      "scene_count": 33,
+      "published_at": "2026-12-07",
+      "url": "https://www.adamboas.com/courses/proposals-101/",
+      "agent_url": "https://www.adamboas.com/courses/proposals-101/agent.json",
+      "resources": {
+        "video": "https://www.adamboas.com/media/courses/proposals-101/proposals-101-competitive.mp4",
+        "captions_webvtt": "https://www.adamboas.com/media/courses/proposals-101/proposals-101-competitive.vtt",
+        "poster": "https://www.adamboas.com/media/courses/proposals-101/proposals-101-poster.png",
+        "transcript_text": "https://www.adamboas.com/files/courses/proposals-101/transcript.txt",
+        "transcript_markdown": "https://www.adamboas.com/files/courses/proposals-101/transcript.md",
+        "transcript_json": "https://www.adamboas.com/files/courses/proposals-101/transcript.json",
+        "source_notes": "https://www.adamboas.com/files/courses/proposals-101/Proposals-101-Competitive-Source-Notes.md"
+      },
+      "source_posture": {
+        "method": "Public doctrine and original AdamBoas.com interpretation",
+        "practice": "Explicitly labeled composites and fictional teaching cases",
+        "excludes": [
+          "employer training",
+          "live pursuit facts",
+          "customer information",
+          "restricted competitive information",
+          "organization-specific authorities"
+        ]
+      }
+    },
+    {
+      "id": "P201",
+      "slug": "proposals-201",
+      "function": {
+        "id": "proposals",
+        "title": "Proposals",
+        "description": "Turn the supported offer into an evaluable, controlled response."
+      },
+      "level": 201,
+      "title": "Proposals 201: Write, Review & Recover",
+      "availability": "available",
+      "availability_label": "Available now",
+      "summary": "Produce an integrated section, review it from the evaluator perspective, repair defects, and verify the final offer.",
+      "learner_decision": "Is the answer coherent, supportable, and ready to survive evaluation and delivery?",
+      "inspectable_result": "An evaluable proposal section, supporting visual, and independently verified review record.",
+      "entry_requirement": "Proposals 101 or equivalent practical experience.",
+      "lessons": [
+        "Analyze the request",
+        "Plan and draft the section",
+        "Build useful visuals",
+        "Conduct Pink, Red, Green, Gold, and White Glove",
+        "Verify recovery and release readiness"
+      ],
+      "chapters": [
+        {
+          "index": 1,
+          "title": "Turn strategy into an evaluable offer",
+          "detail": "Start from a qualified pursuit, planned offer, and observable proposal contract.",
+          "startSeconds": 0,
+          "startTime": "00:00"
+        },
+        {
+          "index": 2,
+          "title": "Plan and build the answer",
+          "detail": "Crosswalk the decision, plan the section, and build an evaluator-scannable page.",
+          "startSeconds": 128.867,
+          "startTime": "02:08"
+        },
+        {
+          "index": 3,
+          "title": "Apply the five writing passes",
+          "detail": "Separate argument, compliance, evidence, one voice, and production reality.",
+          "startSeconds": 397.3,
+          "startTime": "06:37"
+        },
+        {
+          "index": 4,
+          "title": "Review, recover, and release",
+          "detail": "Run Pink, Red, Green, Gold, White Glove, and verified recovery.",
+          "startSeconds": 657.9,
+          "startTime": "10:57"
+        },
+        {
+          "index": 5,
+          "title": "Applied capstone",
+          "detail": "Repair the transition answer and every affected commitment.",
+          "startSeconds": 1021.833,
+          "startTime": "17:01"
+        }
+      ],
+      "stories": [
+        {
+          "title": "Closed in the Tracker, Unresolved in the Offer",
+          "status": "expanded-public-composite",
+          "description": "A finding is marked closed while the method, visual, staffing, schedule, and estimate remain inconsistent."
+        },
+        {
+          "title": "The Answer Was in the Draft, Somewhere",
+          "status": "expanded-public-composite",
+          "description": "The technical idea survives, but the section is rebuilt around the evaluator decision."
+        }
+      ],
+      "principles": [
+        "A good review changes the artifact.",
+        "One voice is a separate editorial pass, not a substitute for argument or compliance.",
+        "Closure requires an observable repair and independent verification."
+      ],
+      "duration": "20:22",
+      "duration_seconds": 1221.467,
+      "scene_count": 22,
+      "published_at": "2026-12-07",
+      "url": "https://www.adamboas.com/courses/proposals-201/",
+      "agent_url": "https://www.adamboas.com/courses/proposals-201/agent.json",
+      "resources": {
+        "video": "https://www.adamboas.com/media/courses/proposals-201/course.mp4",
+        "captions_webvtt": "https://www.adamboas.com/media/courses/proposals-201/course.vtt",
+        "poster": "https://www.adamboas.com/media/courses/proposals-201/poster.png",
+        "transcript_text": "https://www.adamboas.com/files/courses/proposals-201/transcript.txt",
+        "transcript_markdown": "https://www.adamboas.com/files/courses/proposals-201/transcript.md",
+        "transcript_json": "https://www.adamboas.com/files/courses/proposals-201/transcript.json",
+        "source_notes": "https://www.adamboas.com/files/courses/proposals-201/source-notes.md"
+      },
+      "source_posture": {
+        "method": "Public doctrine and original AdamBoas.com interpretation",
+        "practice": "Explicitly labeled composites and fictional teaching cases",
+        "excludes": [
+          "employer training",
+          "live pursuit facts",
+          "customer information",
+          "restricted competitive information",
+          "organization-specific authorities"
+        ]
+      }
+    },
+    {
+      "id": "GSTR",
+      "slug": "growth-strategy",
+      "function": {
+        "id": "growth-strategy",
+        "title": "Growth Strategy & Execution",
+        "description": "Choose positions, allocate scarce capacity, and translate priorities into accepted work."
+      },
+      "level": null,
+      "title": "Growth Strategy: Choose Where to Place the Bet",
+      "availability": "available",
+      "availability_label": "Available now",
+      "summary": "Choose markets and positions, allocate investment, and make portfolio choices that survive capacity constraints.",
+      "learner_decision": "Where will we invest, what will wait, and what condition would change the choice?",
+      "inspectable_result": "A growth thesis and supported resource choices.",
+      "entry_requirement": "No prerequisite; operating responsibility recommended.",
+      "lessons": [
+        "Choose markets and positions",
+        "Establish priorities",
+        "Allocate investment",
+        "Develop strategic partnerships",
+        "Plan growth integration after acquisitions"
+      ],
+      "chapters": [
+        {
+          "index": 1,
+          "title": "Turn ambition into resource choices",
+          "detail": "Define strategy as a choice under scarce capacity.",
+          "startSeconds": 0,
+          "startTime": "00:00"
+        },
+        {
+          "index": 2,
+          "title": "Build a defensible growth thesis",
+          "detail": "Separate market attractiveness from organizational position.",
+          "startSeconds": 126.7,
+          "startTime": "02:06"
+        },
+        {
+          "index": 3,
+          "title": "Choose and sequence the portfolio",
+          "detail": "Compare initiatives, expose constraints, and use evidence gates.",
+          "startSeconds": 343.6,
+          "startTime": "05:43"
+        },
+        {
+          "index": 4,
+          "title": "Govern the choices",
+          "detail": "Set investment conditions, accepted handoffs, and decision-focused reviews.",
+          "startSeconds": 671.533,
+          "startTime": "11:11"
+        },
+        {
+          "index": 5,
+          "title": "Applied capstone",
+          "detail": "Choose the next ninety days for a capacity-constrained portfolio.",
+          "startSeconds": 875.233,
+          "startTime": "14:35"
+        }
+      ],
+      "stories": [
+        {
+          "title": "Every Priority Needed the Same People",
+          "status": "constructed-teaching-scenario",
+          "description": "Individually attractive initiatives collide when viewed against shared architects, relationships, and investment capacity."
+        },
+        {
+          "title": "Ninety-day portfolio decision",
+          "status": "fictional-case",
+          "description": "Three initiatives compete for the same scarce resources under different evidence and readiness conditions."
+        }
+      ],
+      "principles": [
+        "Strategy turns ambition into explicit resource choices.",
+        "Every investment needs a condition, decision trigger, and boundary.",
+        "Delivery evidence should change the next portfolio choice."
+      ],
+      "duration": "17:57",
+      "duration_seconds": 1077.1,
+      "scene_count": 19,
+      "published_at": "2026-12-07",
+      "url": "https://www.adamboas.com/courses/growth-strategy/",
+      "agent_url": "https://www.adamboas.com/courses/growth-strategy/agent.json",
+      "resources": {
+        "video": "https://www.adamboas.com/media/courses/growth-strategy/course.mp4",
+        "captions_webvtt": "https://www.adamboas.com/media/courses/growth-strategy/course.vtt",
+        "poster": "https://www.adamboas.com/media/courses/growth-strategy/poster.png",
+        "transcript_text": "https://www.adamboas.com/files/courses/growth-strategy/transcript.txt",
+        "transcript_markdown": "https://www.adamboas.com/files/courses/growth-strategy/transcript.md",
+        "transcript_json": "https://www.adamboas.com/files/courses/growth-strategy/transcript.json",
+        "source_notes": "https://www.adamboas.com/files/courses/growth-strategy/source-notes.md"
+      },
+      "source_posture": {
+        "method": "Public doctrine and original AdamBoas.com interpretation",
+        "practice": "Explicitly labeled composites and fictional teaching cases",
+        "excludes": [
+          "employer training",
+          "live pursuit facts",
+          "customer information",
+          "restricted competitive information",
+          "organization-specific authorities"
+        ]
+      }
+    },
+    {
+      "id": "GEXEC",
+      "slug": "execute-growth-plan",
+      "function": {
+        "id": "growth-strategy",
+        "title": "Growth Strategy & Execution",
+        "description": "Choose positions, allocate scarce capacity, and translate priorities into accepted work."
+      },
+      "level": null,
+      "title": "Execute the Growth Plan",
+      "availability": "planned",
+      "availability_label": "Planned",
+      "summary": "Turn enterprise priorities into owned work, accepted handoffs, visible dependencies, and course corrections.",
+      "learner_decision": "What has the receiving team accepted, and what can it now do?",
+      "inspectable_result": "An operating plan with owners, resources, accepted milestones, and decision triggers.",
+      "entry_requirement": "Growth Strategy or equivalent planning responsibility.",
+      "lessons": [
+        "Translate priorities into work",
+        "Coordinate functions and capacity",
+        "Execute partner and integration plans",
+        "Review evidence and exceptions",
+        "Scale, reshape, or stop"
+      ],
+      "chapters": [],
+      "stories": [],
+      "principles": [],
+      "duration": null,
+      "duration_seconds": null,
+      "scene_count": null,
+      "published_at": null,
+      "url": null,
+      "agent_url": null,
+      "resources": null,
+      "source_posture": {
+        "method": "Public doctrine and original AdamBoas.com interpretation",
+        "practice": "Explicitly labeled composites and fictional teaching cases",
+        "excludes": [
+          "employer training",
+          "live pursuit facts",
+          "customer information",
+          "restricted competitive information",
+          "organization-specific authorities"
+        ]
+      }
+    },
+    {
+      "id": "ACCT",
+      "slug": "discovery-account-campaigns",
+      "function": {
+        "id": "markets-accounts",
+        "title": "Markets & Accounts",
+        "description": "Turn market signals and customer access into evidence-backed account campaigns."
+      },
+      "level": null,
+      "title": "Discovery & Account Campaigns",
+      "availability": "planned",
+      "availability_label": "Planned",
+      "summary": "Use market signals and customer discovery to build an account campaign around consequential unknowns.",
+      "learner_decision": "What must the next engagement teach us or enable?",
+      "inspectable_result": "An account campaign grounded in customer evidence.",
+      "entry_requirement": "No prerequisite.",
+      "lessons": [
+        "Interpret market signals",
+        "Conduct mission discovery",
+        "Map stakeholders and authorities",
+        "Sequence engagements",
+        "Hand off qualified pursuits"
+      ],
+      "chapters": [],
+      "stories": [],
+      "principles": [],
+      "duration": null,
+      "duration_seconds": null,
+      "scene_count": null,
+      "published_at": null,
+      "url": null,
+      "agent_url": null,
+      "resources": null,
+      "source_posture": {
+        "method": "Public doctrine and original AdamBoas.com interpretation",
+        "practice": "Explicitly labeled composites and fictional teaching cases",
+        "excludes": [
+          "employer training",
+          "live pursuit facts",
+          "customer information",
+          "restricted competitive information",
+          "organization-specific authorities"
+        ]
+      }
+    },
+    {
+      "id": "SOLN",
+      "slug": "solution-shaping-adoption",
+      "function": {
+        "id": "solutions-transition",
+        "title": "Solutions & Transition",
+        "description": "Shape a credible technical offer and the path by which a customer can adopt it."
+      },
+      "level": null,
+      "title": "Solution Shaping & Adoption",
+      "availability": "planned",
+      "availability_label": "Planned",
+      "summary": "Connect the technical approach to evidence, integration, acceptance, operations, and sustainment.",
+      "learner_decision": "What must be true for someone to accept, operate, and sustain this capability?",
+      "inspectable_result": "A supported solution baseline and credible adoption path.",
+      "entry_requirement": "No prerequisite; technical or transition experience recommended.",
+      "lessons": [
+        "Frame the problem",
+        "Design the solution",
+        "Substantiate discriminators",
+        "Plan adoption and sustainment",
+        "Capture delivery evidence"
+      ],
+      "chapters": [],
+      "stories": [],
+      "principles": [],
+      "duration": null,
+      "duration_seconds": null,
+      "scene_count": null,
+      "published_at": null,
+      "url": null,
+      "agent_url": null,
+      "resources": null,
+      "source_posture": {
+        "method": "Public doctrine and original AdamBoas.com interpretation",
+        "practice": "Explicitly labeled composites and fictional teaching cases",
+        "excludes": [
+          "employer training",
+          "live pursuit facts",
+          "customer information",
+          "restricted competitive information",
+          "organization-specific authorities"
+        ]
+      }
+    },
+    {
+      "id": "OPS",
+      "slug": "run-growth-system",
+      "function": {
+        "id": "growth-operations",
+        "title": "Growth Operations",
+        "description": "Make portfolio evidence, capacity, decisions, and organizational learning inspectable."
+      },
+      "level": null,
+      "title": "Run the Growth System",
+      "availability": "planned",
+      "availability_label": "Planned",
+      "summary": "Operate the evidence, capacity, forecast, decision, and learning system behind the growth portfolio.",
+      "learner_decision": "What decision does the current status support, and what exception needs attention?",
+      "inspectable_result": "A reliable portfolio review and operating cadence.",
+      "entry_requirement": "No prerequisite; portfolio or operations responsibility recommended.",
+      "lessons": [
+        "Maintain intelligence",
+        "Establish pipeline evidence",
+        "Build forecasts",
+        "Coordinate capacity",
+        "Run decision-focused reviews"
+      ],
+      "chapters": [],
+      "stories": [],
+      "principles": [],
+      "duration": null,
+      "duration_seconds": null,
+      "scene_count": null,
+      "published_at": null,
+      "url": null,
+      "agent_url": null,
+      "resources": null,
+      "source_posture": {
+        "method": "Public doctrine and original AdamBoas.com interpretation",
+        "practice": "Explicitly labeled composites and fictional teaching cases",
+        "excludes": [
+          "employer training",
+          "live pursuit facts",
+          "customer information",
+          "restricted competitive information",
+          "organization-specific authorities"
+        ]
+      }
+    }
+  ]
+}

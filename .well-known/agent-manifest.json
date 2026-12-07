@@ -9,7 +9,9 @@
     "for_agents": "https://www.adamboas.com/for-agents/",
     "strategic_work": "https://www.adamboas.com/strategic-work/",
     "defense_budget_intelligence": "https://www.adamboas.com/tools/defense-budget-intelligence/",
+    "course_manifest": "https://www.adamboas.com/courses/manifest.json",
     "surface_maps": [
+      "https://www.adamboas.com/courses/agent.json",
       "https://www.adamboas.com/writing/agent.json",
       "https://www.adamboas.com/events/agent.json",
       "https://www.adamboas.com/opportunities/agent.json"
@@ -27,6 +29,8 @@
     "schemas": [
       "https://www.adamboas.com/schemas/agents.schema.json",
       "https://www.adamboas.com/schemas/agent-priority.schema.json",
+      "https://www.adamboas.com/schemas/course-manifest.schema.json",
+      "https://www.adamboas.com/schemas/course-transcript.schema.json",
       "https://www.adamboas.com/schemas/changes.schema.json",
       "https://www.adamboas.com/schemas/opportunities-export.schema.json",
       "https://www.adamboas.com/schemas/opportunities-export-sam.schema.json",

@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "course": {
+    "id": "P201",
+    "slug": "proposals-201",
+    "function": {
+      "id": "proposals",
+      "title": "Proposals",
+      "description": "Turn the supported offer into an evaluable, controlled response."
+    },
+    "level": 201,
+    "title": "Proposals 201: Write, Review & Recover",
+    "availability": "available",
+    "availability_label": "Available now",
+    "summary": "Produce an integrated section, review it from the evaluator perspective, repair defects, and verify the final offer.",
+    "learner_decision": "Is the answer coherent, supportable, and ready to survive evaluation and delivery?",
+    "inspectable_result": "An evaluable proposal section, supporting visual, and independently verified review record.",
+    "entry_requirement": "Proposals 101 or equivalent practical experience.",
+    "lessons": [
+      "Analyze the request",
+      "Plan and draft the section",
+      "Build useful visuals",
+      "Conduct Pink, Red, Green, Gold, and White Glove",
+      "Verify recovery and release readiness"
+    ],
+    "chapters": [
+      {
+        "index": 1,
+        "title": "Turn strategy into an evaluable offer",
+        "detail": "Start from a qualified pursuit, planned offer, and observable proposal contract.",
+        "startSeconds": 0,
+        "startTime": "00:00"
+      },
+      {
+        "index": 2,
+        "title": "Plan and build the answer",
+        "detail": "Crosswalk the decision, plan the section, and build an evaluator-scannable page.",
+        "startSeconds": 128.867,
+        "startTime": "02:08"
+      },
+      {
+        "index": 3,
+        "title": "Apply the five writing passes",
+        "detail": "Separate argument, compliance, evidence, one voice, and production reality.",
+        "startSeconds": 397.3,
+        "startTime": "06:37"
+      },
+      {
+        "index": 4,
+        "title": "Review, recover, and release",
+        "detail": "Run Pink, Red, Green, Gold, White Glove, and verified recovery.",
+        "startSeconds": 657.9,
+        "startTime": "10:57"
+      },
+      {
+        "index": 5,
+        "title": "Applied capstone",
+        "detail": "Repair the transition answer and every affected commitment.",
+        "startSeconds": 1021.833,
+        "startTime": "17:01"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Closed in the Tracker, Unresolved in the Offer",
+        "status": "expanded-public-composite",
+        "description": "A finding is marked closed while the method, visual, staffing, schedule, and estimate remain inconsistent."
+      },
+      {
+        "title": "The Answer Was in the Draft, Somewhere",
+        "status": "expanded-public-composite",
+        "description": "The technical idea survives, but the section is rebuilt around the evaluator decision."
+      }
+    ],
+    "principles": [
+      "A good review changes the artifact.",
+      "One voice is a separate editorial pass, not a substitute for argument or compliance.",
+      "Closure requires an observable repair and independent verification."
+    ],
+    "duration": "20:22",
+    "duration_seconds": 1221.467,
+    "scene_count": 22,
+    "published_at": "2026-12-07",
+    "url": "https://www.adamboas.com/courses/proposals-201/",
+    "agent_url": "https://www.adamboas.com/courses/proposals-201/agent.json",
+    "resources": {
+      "video": "https://www.adamboas.com/media/courses/proposals-201/course.mp4",
+      "captions_webvtt": "https://www.adamboas.com/media/courses/proposals-201/course.vtt",
+      "poster": "https://www.adamboas.com/media/courses/proposals-201/poster.png",
+      "transcript_text": "https://www.adamboas.com/files/courses/proposals-201/transcript.txt",
+      "transcript_markdown": "https://www.adamboas.com/files/courses/proposals-201/transcript.md",
+      "transcript_json": "https://www.adamboas.com/files/courses/proposals-201/transcript.json",
+      "source_notes": "https://www.adamboas.com/files/courses/proposals-201/source-notes.md"
+    },
+    "source_posture": {
+      "method": "Public doctrine and original AdamBoas.com interpretation",
+      "practice": "Explicitly labeled composites and fictional teaching cases",
+      "excludes": [
+        "employer training",
+        "live pursuit facts",
+        "customer information",
+        "restricted competitive information",
+        "organization-specific authorities"
+      ]
+    }
+  }
+}

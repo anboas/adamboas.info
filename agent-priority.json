@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T15:33:21.558Z",
+  "generated_at": "2026-12-07T20:48:18.561Z",
   "ingestion_tiers": [
     {
       "tier": 1,
@@ -9,6 +9,8 @@
         "https://www.adamboas.com/llms.txt",
         "https://www.adamboas.com/llms-full.txt",
         "https://www.adamboas.com/agents.json",
+        "https://www.adamboas.com/courses/manifest.json",
+        "https://www.adamboas.com/courses/agent.json",
         "https://www.adamboas.com/writing/manifest.json",
         "https://www.adamboas.com/writing/agent.json",
         "https://www.adamboas.com/events/agent.json",
@@ -22,6 +24,8 @@
         "https://www.adamboas.com/schemas/agents.schema.json",
         "https://www.adamboas.com/schemas/agent-priority.schema.json",
         "https://www.adamboas.com/schemas/changes.schema.json",
+        "https://www.adamboas.com/schemas/course-manifest.schema.json",
+        "https://www.adamboas.com/schemas/course-transcript.schema.json",
         "https://www.adamboas.com/schemas/opportunities-export.schema.json",
         "https://www.adamboas.com/schemas/opportunities-export-sam.schema.json",
         "https://www.adamboas.com/schemas/opportunities-export-sbir.schema.json",
@@ -34,6 +38,7 @@
       "tier": 2,
       "reason": "High-value authored and profile surfaces",
       "endpoints": [
+        "https://www.adamboas.com/courses/",
         "https://www.adamboas.com/strategic-work/",
         "https://www.adamboas.com/writing/",
         "https://www.adamboas.com/profile/",

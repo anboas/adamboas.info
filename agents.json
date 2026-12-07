@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "name": "Adam Boas Public Site Agent Manifest",
   "site": "https://www.adamboas.com/",
-  "release_version": "v2.5.5",
-  "generated_at": "2026-12-07T15:33:21.560Z",
+  "release_version": "v2.5.6",
+  "generated_at": "2026-12-07T20:48:18.563Z",
   "discovery": {
     "start": "https://www.adamboas.com/for-agents/",
     "llms": "https://www.adamboas.com/llms.txt",
@@ -15,6 +15,7 @@
     "profile-intel",
     "strategic-work-evidence",
     "writing-corpus",
+    "professional-course-corpus",
     "event-intelligence",
     "opportunity-intelligence",
     "defense-budget-intelligence",
@@ -23,6 +24,8 @@
   "preferred_ingestion_order": [
     "https://www.adamboas.com/llms.txt",
     "https://www.adamboas.com/agent-priority.json",
+    "https://www.adamboas.com/courses/manifest.json",
+    "https://www.adamboas.com/courses/agent.json",
     "https://www.adamboas.com/writing/manifest.json",
     "https://www.adamboas.com/writing/agent.json",
     "https://www.adamboas.com/events/agent.json",
@@ -42,6 +45,16 @@
     "https://www.adamboas.com/changes.json"
   ],
   "resources": [
+    {
+      "id": "course-manifest",
+      "type": "manifest",
+      "url": "https://www.adamboas.com/courses/manifest.json"
+    },
+    {
+      "id": "course-surface-map",
+      "type": "surface-map",
+      "url": "https://www.adamboas.com/courses/agent.json"
+    },
     {
       "id": "writing-manifest",
       "type": "manifest",
@@ -141,6 +154,16 @@
       "id": "schema-priority",
       "type": "schema",
       "url": "https://www.adamboas.com/schemas/agent-priority.schema.json"
+    },
+    {
+      "id": "schema-course-manifest",
+      "type": "schema",
+      "url": "https://www.adamboas.com/schemas/course-manifest.schema.json"
+    },
+    {
+      "id": "schema-course-transcript",
+      "type": "schema",
+      "url": "https://www.adamboas.com/schemas/course-transcript.schema.json"
     },
     {
       "id": "schema-changes",

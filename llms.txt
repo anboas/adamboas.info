@@ -9,7 +9,11 @@
 - https://www.adamboas.com/strategic-work/
 - https://www.adamboas.com/writing/
 - https://www.adamboas.com/courses/
+- https://www.adamboas.com/courses/capture-101/
+- https://www.adamboas.com/courses/capture-201/
 - https://www.adamboas.com/courses/proposals-101/
+- https://www.adamboas.com/courses/proposals-201/
+- https://www.adamboas.com/courses/growth-strategy/
 - https://www.adamboas.com/profile/
 - https://www.adamboas.com/capabilities/
 - https://www.adamboas.com/tools/defense-budget-intelligence/
@@ -20,6 +24,8 @@
 - Sitemap: https://www.adamboas.com/sitemap-index.xml
 - RSS: https://www.adamboas.com/rss.xml
 - Agent manifest: https://www.adamboas.com/agents.json
+- Course manifest: https://www.adamboas.com/courses/manifest.json
+- Course surface map: https://www.adamboas.com/courses/agent.json
 - Writing manifest: https://www.adamboas.com/writing/manifest.json
 - Changes stream: https://www.adamboas.com/changes.jsonl
 - Integrity: https://www.adamboas.com/integrity.json
@@ -28,5 +34,5 @@
 
 ## Notes
 - Primary authored content is under /writing/.
-- Free instructional courses and companion field tools are under /courses/.
+- Free instructional courses are under /courses/. Each released course provides MP4, WebVTT, plain-text, Markdown, and structured JSON transcripts plus source notes.
 - Some operational pages may be noindex by design while still publicly accessible.

@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "surface": "courses",
+  "canonical": "https://www.adamboas.com/courses/",
+  "primary_manifest": "https://www.adamboas.com/courses/manifest.json",
+  "schemas": [
+    "https://www.adamboas.com/schemas/course-manifest.schema.json",
+    "https://www.adamboas.com/schemas/course-transcript.schema.json"
+  ],
+  "formats": {
+    "course_metadata": "application/json",
+    "transcript_structured": "application/json",
+    "transcript_plain": "text/plain",
+    "transcript_markdown": "text/markdown",
+    "captions": "text/vtt"
+  },
+  "crawl_hints": {
+    "prefer_manifest_ordering": true,
+    "prefer_course_agent_endpoint": true,
+    "prefer_transcript_json_for_segmentation": true,
+    "prefer_source_notes_for_provenance": true
+  }
+}

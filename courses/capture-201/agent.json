@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "course": {
+    "id": "C201",
+    "slug": "capture-201",
+    "function": {
+      "id": "capture",
+      "title": "Capture",
+      "description": "Qualify the opportunity, build a supported position, and decide where to invest."
+    },
+    "level": 201,
+    "title": "Capture 201: Lead the Pursuit",
+    "availability": "available",
+    "availability_label": "Available now",
+    "summary": "Lead a pursuit under incomplete evidence, credible competition, constrained capacity, and delivery risk.",
+    "learner_decision": "What must change for this pursuit to become worth the next investment?",
+    "inspectable_result": "A defensible capture plan and investment recommendation challenged through Blue Team and Black Hat.",
+    "entry_requirement": "Capture 101 or equivalent practical experience.",
+    "lessons": [
+      "Build the capture plan",
+      "Conduct Blue Team and Black Hat",
+      "Develop teaming and price assumptions",
+      "Make investment recommendations",
+      "Transfer strategy into proposal planning"
+    ],
+    "chapters": [
+      {
+        "index": 1,
+        "title": "Lead a qualified pursuit",
+        "detail": "Start with a pursuit contract and a decision system.",
+        "startSeconds": 0,
+        "startTime": "00:00"
+      },
+      {
+        "index": 2,
+        "title": "Challenge the position",
+        "detail": "Prepare and run Blue Team against customer logic and evidence.",
+        "startSeconds": 130.333,
+        "startTime": "02:10"
+      },
+      {
+        "index": 3,
+        "title": "Compete against a capable rival",
+        "detail": "Run Black Hat and compare offers on the same priorities.",
+        "startSeconds": 395,
+        "startTime": "06:35"
+      },
+      {
+        "index": 4,
+        "title": "Invest and transfer",
+        "detail": "Integrate solution, team, price, proof, and the proposal handoff.",
+        "startSeconds": 741.4,
+        "startTime": "12:21"
+      },
+      {
+        "index": 5,
+        "title": "Applied capstone",
+        "detail": "Lead the maintenance pursuit through challenge and a conditional advance.",
+        "startSeconds": 942.867,
+        "startTime": "15:42"
+      }
+    ],
+    "stories": [
+      {
+        "title": "The Competitor Had a Better Explanation",
+        "status": "constructed-teaching-scenario",
+        "description": "A Black Hat team reveals that the incumbent has a more credible transition story than the challenger expected."
+      },
+      {
+        "title": "Maintenance-transition pursuit",
+        "status": "fictional-case",
+        "description": "The qualified opportunity gains rival hypotheses, teaming choices, price constraints, and proposal-transfer conditions."
+      }
+    ],
+    "principles": [
+      "Blue Team is a strategy challenge, not a status presentation.",
+      "A weak rival story protects the home team from learning.",
+      "A competitive move changes the comparison and has an owner."
+    ],
+    "duration": "18:57",
+    "duration_seconds": 1136.8,
+    "scene_count": 21,
+    "published_at": "2026-12-07",
+    "url": "https://www.adamboas.com/courses/capture-201/",
+    "agent_url": "https://www.adamboas.com/courses/capture-201/agent.json",
+    "resources": {
+      "video": "https://www.adamboas.com/media/courses/capture-201/course.mp4",
+      "captions_webvtt": "https://www.adamboas.com/media/courses/capture-201/course.vtt",
+      "poster": "https://www.adamboas.com/media/courses/capture-201/poster.png",
+      "transcript_text": "https://www.adamboas.com/files/courses/capture-201/transcript.txt",
+      "transcript_markdown": "https://www.adamboas.com/files/courses/capture-201/transcript.md",
+      "transcript_json": "https://www.adamboas.com/files/courses/capture-201/transcript.json",
+      "source_notes": "https://www.adamboas.com/files/courses/capture-201/source-notes.md"
+    },
+    "source_posture": {
+      "method": "Public doctrine and original AdamBoas.com interpretation",
+      "practice": "Explicitly labeled composites and fictional teaching cases",
+      "excludes": [
+        "employer training",
+        "live pursuit facts",
+        "customer information",
+        "restricted competitive information",
+        "organization-specific authorities"
+      ]
+    }
+  }
+}
