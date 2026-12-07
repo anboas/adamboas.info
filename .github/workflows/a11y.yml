@@ -74,7 +74,7 @@ jobs:
         run: npm run build
 
       - name: Install Playwright browsers
-        run: npx playwright install --with-deps chromium
+        run: npx playwright install chromium
 
       - name: Serve dist
         run: npx playwright test --list >/dev/null

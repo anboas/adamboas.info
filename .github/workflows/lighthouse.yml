@@ -73,7 +73,7 @@ jobs:
         run: npm run lint:config
 
       - name: Install Playwright browsers (needed for Lighthouse)
-        run: npx playwright install --with-deps chromium
+        run: npx playwright install chromium
 
       - name: Lighthouse CI
         env:
