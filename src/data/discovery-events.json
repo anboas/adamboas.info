@@ -150,6 +150,23 @@
 		"type": "release",
 		"release": "v2.5.7",
 		"summary": "Corrected the Proposals 201 opening course-family label and re-certified the deployed video, poster, splice continuity, audio loudness, and file size",
-		"links": ["/courses/proposals-201/", "/media/courses/proposals-201/course.mp4", "/media/courses/proposals-201/poster.png"]
+		"links": [
+			"/courses/proposals-201/",
+			"/media/courses/proposals-201/course.mp4",
+			"/media/courses/proposals-201/poster.png"
+		]
+	},
+	{
+		"id": "defense-growth-course-corpus-expansion",
+		"ts": "2026-12-08T13:10:00.000Z",
+		"type": "release",
+		"release": "v2.5.8",
+		"summary": "Expanded the defense growth course corpus with growth execution, account discovery, and solution adoption courses plus machine-readable transcripts and agent endpoints",
+		"links": [
+			"/courses/execute-growth-plan/",
+			"/courses/discovery-account-campaigns/",
+			"/courses/solution-shaping-adoption/",
+			"/courses/manifest.json"
+		]
 	}
 ]

@@ -405,7 +405,7 @@ function validateWritingSurface(data) {
 function validateCourseManifest(data) {
 	assert(data.schema_version === '1.0', '/courses/manifest.json schema_version must be 1.0');
 	assert(data.count === 9, '/courses/manifest.json count must be 9');
-	assert(data.available_count === 5, '/courses/manifest.json available_count must be 5');
+	assert(data.available_count === 8, '/courses/manifest.json available_count must be 8');
 	assert(Array.isArray(data.courses) && data.courses.length === data.count, '/courses/manifest.json courses mismatch');
 	for (const course of data.courses.filter((item) => item.availability === 'available')) {
 		assertAbsUrl(course.url, `/courses/manifest.json course URL (${course.slug})`);
