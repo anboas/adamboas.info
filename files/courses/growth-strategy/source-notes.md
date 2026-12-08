@@ -1,10 +1,10 @@
 # Growth Strategy: Choose Where to Place the Bet - Source Notes
 
-## Instructional Basis
+## My approach
 
-This course applies the public, employer-neutral curriculum architecture established for adamboas.com and the supplied **Defense Growth Curriculum: Course Map, Review Lessons, and Teaching Stories** handoff dated 7 December 2026.
+This is original AdamBoas.com instruction. I built the course around a simple premise: strategy becomes real only when it changes where the organization places scarce attention, people, and money.
 
-The course emphasizes Adam Boas's stated operating principles:
+The method uses these operating principles:
 
 - strategy turns ambition into explicit resource choices;
 - market attractiveness and organizational position must be assessed separately;
@@ -15,16 +15,16 @@ The course emphasizes Adam Boas's stated operating principles:
 - every investment needs a condition, decision trigger, and boundary; and
 - delivery evidence should change the next portfolio choice.
 
-## Story and Case Boundaries
+## Teaching scenarios and evidence boundaries
 
-- The maintenance-transition portfolio and all initiatives are fictional.
-- **Every Priority Needed the Same People** is a constructed teaching scenario, not a claimed first-person recollection.
-- The capstone recommendation is one defensible instructional answer, not a claim that the fictional evidence determines a universal decision.
-- No employer-confidential process, live customer information, transaction detail, private performance evidence, or nonpublic portfolio decision is included.
+- I use a fictional maintenance-transition portfolio so the learner can inspect the decisions without exposing a real customer, employer, or investment record.
+- **Every Priority Needed the Same People** is a constructed teaching scenario. I do not present it as a personal recollection.
+- The capstone shows one defensible answer. It is not a universal formula or a claim that fictional evidence can determine every portfolio decision.
+- I do not use employer-confidential processes, live customer information, transaction details, private performance evidence, or nonpublic portfolio decisions.
 
-## Production Controls
+## Production notes
 
-- Narration uses the approved Adam Boas ElevenLabs voice only.
-- Callouts and captions were aligned to the final narration.
-- Worked examples are embedded in the course rather than exported as decorative worksheets.
-- The source project remains editable in the shared Remotion codebase.
+- I narrate the course with my approved ElevenLabs voice.
+- Callouts and captions are aligned to the final narration.
+- Worked examples stay inside the lesson rather than becoming decorative worksheets.
+- The source remains editable in the maintained Remotion course system.
