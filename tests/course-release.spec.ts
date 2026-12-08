@@ -66,4 +66,30 @@ test.describe('Agent-ready course release', () => {
 			expect(response.ok(), path).toBeTruthy();
 		}
 	});
+
+	test('solution lineage is taught and transferred across solution, capture, and proposal', async ({
+		page,
+		request,
+	}) => {
+		await page.goto(`${BASE}/courses/solution-shaping-adoption/`, { waitUntil: 'domcontentloaded' });
+		await expect(
+			page.getByText(
+				'Why should we not deliver the theoretical ideal, and what evidence supports every degradation from it?',
+			),
+		).toBeVisible();
+
+		const solution = await (
+			await request.get(`${BASE}/files/courses/solution-shaping-adoption/transcript.json`)
+		).json();
+		expect(solution.full_text).toContain('theoretical, practical, and actual solutioning methodology');
+		expect(solution.full_text).toContain('Build a degradation record for every proposed change');
+
+		const capture = await (await request.get(`${BASE}/files/courses/capture-201/transcript.json`)).json();
+		expect(capture.full_text).toContain('theoretical ideal developed by the solution team');
+		expect(capture.full_text).toContain('degradation record');
+
+		const proposals = await (await request.get(`${BASE}/files/courses/proposals-201/transcript.json`)).json();
+		expect(proposals.full_text).toContain('remain consistent with the accepted degradation record');
+		expect(proposals.full_text).toContain('unowned degradation');
+	});
 });
