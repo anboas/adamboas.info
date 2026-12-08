@@ -1,29 +1,36 @@
 # Solution Shaping & Adoption: Source Notes
 
-## Course status
+## The solutioning method
 
-Private-review course. Nothing in this package represents an employer, customer, live pursuit, acquisition authority, or government position.
+This course teaches my theoretical → practical → actual solutioning methodology as one controlled lineage.
 
-## Instructional basis
+1. **Theoretical:** define the strongest technically coherent solution to the mission outcome before policy, money, schedule, organization, and present capability narrow the answer.
+2. **Practical:** apply only evidenced policy, strategy, authority, security, acquisition, and institutional constraints.
+3. **Actual:** apply only evidenced resource, capability, funding, schedule, supplier, relationship, organizational-capacity, and delivery realities.
 
-This course applies the public, employer-neutral curriculum architecture established for adamboas.com and the supplied **Defense Growth Curriculum: Course Map, Review Lessons, and Teaching Stories** handoff dated 7 December 2026.
+The governing question is: **Why should we not deliver the theoretical ideal?**
 
-The course emphasizes Adam Boas's stated operating principles:
+Every degradation from one layer to the next must record:
 
-- technical promise becomes mission value only through an accepted operating and sustainment path;
-- solution claims should identify mechanism, condition, evidence, and limit;
-- a discriminator must be customer-relevant, meaningfully different, evidenced, and executable;
-- demonstrations, validation, integration, acceptance, and operations serve different decisions;
-- interfaces, authorities, data, security, people, and sustainment are part of the solution;
-- experiments should reduce adoption uncertainty rather than merely create another demonstration;
-- the weakest consequential readiness dimension constrains the next responsible commitment;
-- solution changes must be reconciled across staffing, schedule, price, risk, evidence, and adoption; and
-- proceed, pilot, reshape, pause, and stop are legitimate adoption recommendations when supported by the evidence.
+- what changed;
+- the evidence proving the constraint;
+- why the change is necessary;
+- the consequence for mission value, performance, risk, or adoption;
+- the accountable owner;
+- the decision authority that accepted the compromise;
+- the mitigation or recovery action; and
+- the trigger for reconsidering or restoring the ideal element.
+
+The actual solution is the responsible commitment. It is not allowed to forget the ideal. Capture, proposal, pricing, transition, delivery, and learning should be able to trace the final commitment back through every accepted degradation.
+
+## Adoption and evidence
+
+The lineage continues into the receiving system. Interfaces, authorities, data, security, people, funding, operations, sustainment, and acceptance are part of the solution. A demonstration proves only what it directly exercised. A transition experiment should reduce a consequential adoption uncertainty and support an explicit proceed, pilot, reshape, pause, or stop decision.
 
 ## Story and case boundaries
 
 - The maintenance-transition opportunity and all solution details are fictional.
-- **The Demonstration Finished Before the Adoption Plan Started** is a constructed teaching scenario, not a claimed first-person recollection.
+- **The Team Started With What It Thought It Could Deliver** is a constructed teaching scenario, not a claimed first-person recollection.
 - The capstone answer is one defensible instructional response, not a universal decision rule.
 - No employer-confidential architecture, customer information, live acquisition detail, proprietary solution, private performance evidence, or nonpublic transition plan is included.
 
@@ -31,20 +38,10 @@ The course emphasizes Adam Boas's stated operating principles:
 
 - Preserve the difference between demonstrated, validated, proposed, inferred, assumed, and unknown.
 - Do not treat a prototype result as proof of authorization, scale, integration effort, affordability, acceptance, or sustainment.
-- The actual receiving organization, delegated authorities, acquisition approach, security process, and acceptance criteria govern a real implementation.
+- Do not accept a claimed constraint without evidence and an accountable owner.
+- The receiving organization, delegated authorities, acquisition approach, security process, and acceptance criteria govern a real implementation.
 - Course readiness dimensions are a decision aid, not a certification or maturity rating.
-
-## Intended learner result
-
-The learner can produce a supported solution baseline and adoption recommendation that:
-
-- defines the operational outcome, method, boundary, receiver, and evidence;
-- connects consequential claims to mechanisms and limits;
-- exposes interfaces, dependencies, owners, and acceptance conditions;
-- designs a transition-relevant experiment;
-- assesses readiness without averaging away a critical gap; and
-- recommends proceed, pilot, reshape, pause, or stop with explicit conditions.
 
 ## Artifact policy
 
-Worked examples are shown inside the course. No decorative PDF or HTML workbook is included. A future spreadsheet should be built only if a maintained interface/dependency register, readiness view, or transition decision record would be operationally useful.
+Worked examples appear inside the course. No decorative PDF or HTML workbook is included. A future spreadsheet is justified only if it becomes an operational degradation record or maintained solution-lineage register.
