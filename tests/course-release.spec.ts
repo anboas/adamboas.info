@@ -18,6 +18,7 @@ const released = [
 		title: 'Solution Shaping & Adoption: Build the Path to Mission Use',
 		scenes: '19 scenes',
 	},
+	{ slug: 'run-growth-system', title: 'Run the Growth System', scenes: '19 scenes' },
 ];
 
 test.describe('Agent-ready course release', () => {
@@ -51,10 +52,10 @@ test.describe('Agent-ready course release', () => {
 		expect(manifestResponse.ok()).toBeTruthy();
 		const manifest = await manifestResponse.json();
 		expect(manifest.count).toBe(9);
-		expect(manifest.available_count).toBe(8);
+		expect(manifest.available_count).toBe(9);
 		expect(
 			manifest.courses.filter((course: { availability: string }) => course.availability === 'available'),
-		).toHaveLength(8);
+		).toHaveLength(9);
 
 		for (const path of [
 			'/courses/agent.json',

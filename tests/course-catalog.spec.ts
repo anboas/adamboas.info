@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 const BASE = process.env.SITE_BASE ?? 'http://127.0.0.1:4321';
 
 test.describe('Defense growth course catalog', () => {
-	test('shows a concise catalog of available and planned courses', async ({ page }) => {
+	test('shows the concise complete defense growth catalog', async ({ page }) => {
 		await page.goto(`${BASE}/courses/`, { waitUntil: 'networkidle' });
 
 		await expect(page.getByRole('heading', { level: 1 })).toHaveText('Defense Growth Courses');
@@ -19,8 +19,8 @@ test.describe('Defense growth course catalog', () => {
 		await expect(
 			page.getByText('Solution Shaping & Adoption: Build the Path to Mission Use', { exact: true }),
 		).toBeVisible();
-		await expect(page.getByRole('heading', { name: 'The rest of the growth system' })).toBeVisible();
 		await expect(page.getByText('Run the Growth System')).toBeVisible();
+		await expect(page.getByRole('heading', { name: 'The rest of the growth system' })).toHaveCount(0);
 		await expect(page.getByText('Field School')).toHaveCount(0);
 		for (const slug of [
 			'capture-101',
@@ -31,6 +31,7 @@ test.describe('Defense growth course catalog', () => {
 			'execute-growth-plan',
 			'discovery-account-campaigns',
 			'solution-shaping-adoption',
+			'run-growth-system',
 		]) {
 			await expect(page.locator(`a[href$="/courses/${slug}/"]`)).toHaveCount(1);
 		}
