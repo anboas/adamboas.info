@@ -1,34 +1,40 @@
 # Proposals 201: Write, Review & Recover — Source Notes
 
-## Instructional Basis
+## Instructional basis
 
-This course applies the public, employer-neutral curriculum architecture established for adamboas.com and the supplied **Defense Growth Curriculum: Course Map, Review Lessons, and Teaching Stories** handoff dated 7 December 2026.
+I teach proposal development as the controlled expression of an offer, not a writing exercise detached from capture, solution, price, or delivery. The evaluator can credit only what the submitted artifact makes visible and supportable.
 
-The course emphasizes Adam Boas's stated operating principles:
+The proposal inherits a solution lineage:
 
-- connect the requirement, evaluation logic, strategy, method, evidence, and customer consequence;
-- make sound technical thinking visible to the evaluator rather than relying on author explanation;
+- the **theoretical** ideal and the mission value it was designed to preserve;
+- the **practical** solution after evidenced institutional constraints;
+- the **actual** solution after evidenced delivery realities; and
+- the degradation record showing every change, its evidence, consequence, owner, accepting authority, mitigation, and restoration trigger.
+
+Pink and Red Team test whether the answer is evaluable. Green Team tests whether the actual offer remains consistent with that lineage and with scope, staffing, schedule, assumptions, cost, price, interfaces, and adoption. A drafting or affordability decision cannot become a hidden degradation. If the offer changes, the record and every affected artifact must change with it.
+
+Other operating rules in the course are:
+
+- connect requirement, evaluation logic, strategy, method, evidence, and customer consequence;
 - write the strongest true claim and preserve the relevance and limits of its evidence;
 - use visuals to expose a sequence, relationship, comparison, or decision;
-- make review findings observable, consequential, and repairable;
-- close findings in the artifact and propagate changes across every affected commitment;
-- reconcile scope, staffing, schedule, assumptions, cost, and price into one offer; and
+- close findings in the artifact and propagate changes across every affected commitment; and
 - inspect the actual release files the customer will receive.
 
-## Story and Case Boundaries
+## Story and case boundaries
 
 - The maintenance-transition pursuit is fictional.
 - **Closed in the Tracker, Unresolved in the Offer** and **The Answer Was in the Draft, Somewhere** are expanded public composites, not claimed first-person recollections.
 - No win, score improvement, customer quotation, or causal result is attributed to the fictional events.
 - No employer-confidential process, live procurement detail, restricted information, or private performance evidence is included.
 
-## Review Terminology
+## Review terminology
 
-Pink, Red, Green, Gold, White Glove, and White terminology varies across organizations. The course teaches general methods. The current solicitation, review plan, submission instructions, and delegated authorities govern live work.
+Pink, Red, Green, Gold, White Glove, and White terminology varies across organizations. I use the terms to teach general methods. The current request, review plan, submission instructions, and delegated authorities govern live work.
 
-## Production Controls
+## Production controls
 
-- Narration uses the approved Adam Boas ElevenLabs voice only.
-- Callouts and captions were aligned to the final narration.
-- Worked examples are embedded in the course rather than exported as decorative worksheets.
-- The source project remains editable in the shared Remotion codebase.
+- Narration uses my approved ElevenLabs voice.
+- Callouts and captions are aligned to the final narration.
+- Worked examples appear inside the course rather than in a decorative workbook.
+- The editable Remotion source remains the production authority.
