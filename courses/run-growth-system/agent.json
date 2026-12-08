@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "course": {
+    "id": "OPS",
+    "slug": "run-growth-system",
+    "function": {
+      "id": "growth-operations",
+      "title": "Growth Operations",
+      "description": "Make portfolio evidence, capacity, decisions, and organizational learning inspectable."
+    },
+    "level": null,
+    "title": "Run the Growth System",
+    "availability": "available",
+    "availability_label": "Available now",
+    "summary": "Operate the evidence, capacity, forecast, decision, and learning system behind the growth portfolio.",
+    "learner_decision": "What decision does the current status support, and what exception needs attention?",
+    "inspectable_result": "A reliable portfolio review and operating cadence.",
+    "entry_requirement": "No prerequisite; portfolio or operations responsibility recommended.",
+    "lessons": [
+      "Maintain intelligence",
+      "Establish pipeline evidence",
+      "Build forecasts",
+      "Coordinate capacity",
+      "Run decision-focused reviews"
+    ],
+    "chapters": [
+      {
+        "index": 1,
+        "title": "Make the portfolio inspectable",
+        "detail": "Turn operating status into a decision surface.",
+        "startSeconds": 0,
+        "startTime": "00:00"
+      },
+      {
+        "index": 2,
+        "title": "Make status evidence-backed",
+        "detail": "Connect pipeline state and forecast claims to evidence and age.",
+        "startSeconds": 125.133,
+        "startTime": "02:05"
+      },
+      {
+        "index": 3,
+        "title": "Operate capacity and exceptions",
+        "detail": "Expose resource conflicts and route exceptions to the right decision.",
+        "startSeconds": 387.667,
+        "startTime": "06:27"
+      },
+      {
+        "index": 4,
+        "title": "Preserve lineage and learning",
+        "detail": "Keep decisions traceable and make lessons change the next workflow.",
+        "startSeconds": 625.6,
+        "startTime": "10:25"
+      },
+      {
+        "index": 5,
+        "title": "Applied capstone",
+        "detail": "Rebuild a misleading portfolio review around evidence and decisions.",
+        "startSeconds": 830.3,
+        "startTime": "13:50"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Everything Was Green Until Someone Asked for the Decision",
+        "status": "constructed-teaching-scenario",
+        "description": "A healthy-looking dashboard fails to answer the unresolved investment, capacity, and evidence questions underneath it."
+      },
+      {
+        "title": "Portfolio operating review",
+        "status": "fictional-case",
+        "description": "A mixed portfolio is rebuilt around evidence age, decision ownership, capacity conflicts, and explicit exceptions."
+      }
+    ],
+    "principles": [
+      "Status should expose the evidence, decision, and exception behind the label.",
+      "A forecast is an argument about timing and conditions, not a date in a field.",
+      "A lesson becomes operational only when it changes the next workflow and is checked in use."
+    ],
+    "duration": "17:20",
+    "duration_seconds": 1039.967,
+    "scene_count": 19,
+    "published_at": "2026-12-08",
+    "url": "https://www.adamboas.com/courses/run-growth-system/",
+    "agent_url": "https://www.adamboas.com/courses/run-growth-system/agent.json",
+    "resources": {
+      "video": "https://www.adamboas.com/media/courses/run-growth-system/course.mp4",
+      "captions_webvtt": "https://www.adamboas.com/media/courses/run-growth-system/course.vtt",
+      "poster": "https://www.adamboas.com/media/courses/run-growth-system/poster.png",
+      "transcript_text": "https://www.adamboas.com/files/courses/run-growth-system/transcript.txt",
+      "transcript_markdown": "https://www.adamboas.com/files/courses/run-growth-system/transcript.md",
+      "transcript_json": "https://www.adamboas.com/files/courses/run-growth-system/transcript.json",
+      "source_notes": "https://www.adamboas.com/files/courses/run-growth-system/source-notes.md"
+    },
+    "source_posture": {
+      "method": "Public doctrine and original AdamBoas.com interpretation",
+      "practice": "Explicitly labeled composites and fictional teaching cases",
+      "excludes": [
+        "employer training",
+        "live pursuit facts",
+        "customer information",
+        "restricted competitive information",
+        "organization-specific authorities"
+      ]
+    }
+  }
+}

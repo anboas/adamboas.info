@@ -1,20 +1,20 @@
 {
   "site": "https://www.adamboas.com/",
-  "release_version": "v2.5.8",
-  "generated_at": "2026-12-08T13:10:00.000Z",
+  "release_version": "v2.5.9",
+  "generated_at": "2026-12-08T14:30:00.000Z",
   "highlights": [
+    "Completed the nine-course defense growth catalog with Run the Growth System, including captions, structured transcripts, source notes, chapters, and agent endpoints",
     "Expanded the defense growth course corpus with growth execution, account discovery, and solution adoption courses plus machine-readable transcripts and agent endpoints",
     "Corrected the Proposals 201 opening course-family label and re-certified the deployed video, poster, splice continuity, audio loudness, and file size",
     "Published five standardized professional courses with captions, structured transcripts, source notes, course manifests, schemas, and per-course agent endpoints",
-    "Repositioned the public site around defense technology strategy, mission systems, modernization, selected strategic work, and executive capability evidence",
-    "Added dedicated opportunities lineage endpoint and schema for deterministic cache/replay decisions"
+    "Repositioned the public site around defense technology strategy, mission systems, modernization, selected strategic work, and executive capability evidence"
   ],
   "event_log": {
     "format": "jsonl",
     "url": "https://www.adamboas.com/changes.jsonl",
-    "count": 17,
-    "latest_event_id": "defense-growth-course-corpus-expansion",
-    "latest_event_ts": "2026-12-08T13:10:00.000Z"
+    "count": 18,
+    "latest_event_id": "defense-growth-course-corpus-complete",
+    "latest_event_ts": "2026-12-08T14:30:00.000Z"
   },
   "discovery_endpoints": {
     "llms": "https://www.adamboas.com/llms.txt",
