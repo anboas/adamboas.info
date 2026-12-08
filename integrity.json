@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "site": "https://www.adamboas.com/",
-  "release_version": "v2.5.7",
-  "generated_at": "2026-12-08T08:36:53.722Z",
+  "release_version": "v2.5.8",
+  "generated_at": "2026-12-08T13:16:25.791Z",
   "tracked_source_integrity": [
     {
       "path": "src/pages/llms.txt.ts",
-      "sha256": "85cb17c472174f2c02f55c8915fa1f79e297d35a9fa7e0e13cd60cde7ec47589",
-      "bytes": 2007
+      "sha256": "f9c065a1c628a25f2e1e7b0bc51c62553940b852a5632960b8a6e02652a2e030",
+      "bytes": 2186
     },
     {
       "path": "src/pages/llms-full.txt.ts",
-      "sha256": "82026a6bd26358ae0b53472a6e03b8227daae06fa95c255cba8a2197f70b7c4b",
-      "bytes": 4617
+      "sha256": "6b733315e9a9c59e7630115a6193c1a7824810d6e147941253e4e0429a681012",
+      "bytes": 4881
     },
     {
       "path": "src/pages/agents.json.ts",
@@ -181,8 +181,8 @@
     },
     {
       "path": "src/data/discovery-events.json",
-      "sha256": "3bfeba74bd14648215d158771b06c2cfb44607441e47f33a8d7d66dd14f5a817",
-      "bytes": 5716
+      "sha256": "321e74e60182a5b6f8d087c86429d322bdb06ec805be3df83fbf1566a8d9f4e4",
+      "bytes": 6217
     }
   ]
 }

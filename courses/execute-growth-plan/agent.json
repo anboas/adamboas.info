@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "course": {
+    "id": "GEXEC",
+    "slug": "execute-growth-plan",
+    "function": {
+      "id": "growth-strategy",
+      "title": "Growth Strategy & Execution",
+      "description": "Choose positions, allocate scarce capacity, and translate priorities into accepted work."
+    },
+    "level": null,
+    "title": "Execute the Growth Plan",
+    "availability": "available",
+    "availability_label": "Available now",
+    "summary": "Turn enterprise priorities into owned work, accepted handoffs, visible dependencies, and course corrections.",
+    "learner_decision": "What has the receiving team accepted, and what can it now do?",
+    "inspectable_result": "An operating plan with owners, resources, accepted milestones, and decision triggers.",
+    "entry_requirement": "Growth Strategy or equivalent planning responsibility.",
+    "lessons": [
+      "Translate priorities into work",
+      "Coordinate functions and capacity",
+      "Execute partner and integration plans",
+      "Review evidence and exceptions",
+      "Scale, reshape, or stop"
+    ],
+    "chapters": [
+      {
+        "index": 1,
+        "title": "Turn strategy into accepted work",
+        "detail": "Define execution as accepted, capacity-backed work.",
+        "startSeconds": 0,
+        "startTime": "00:00"
+      },
+      {
+        "index": 2,
+        "title": "Turn priorities into operating work",
+        "detail": "Build outcome chains, work packages, and receiver-defined completion.",
+        "startSeconds": 120.467,
+        "startTime": "02:00"
+      },
+      {
+        "index": 3,
+        "title": "Coordinate work across boundaries",
+        "detail": "Secure handoffs, capacity, partnerships, and integration workstreams.",
+        "startSeconds": 389.267,
+        "startTime": "06:29"
+      },
+      {
+        "index": 4,
+        "title": "Review, correct, and learn",
+        "detail": "Expose exceptions, decision rights, and correction triggers.",
+        "startSeconds": 663.533,
+        "startTime": "11:03"
+      },
+      {
+        "index": 5,
+        "title": "Applied capstone",
+        "detail": "Repair the next thirty days of a stalled growth initiative.",
+        "startSeconds": 868.333,
+        "startTime": "14:28"
+      }
+    ],
+    "stories": [
+      {
+        "title": "The Deliverable Arrived Without a Handoff",
+        "status": "constructed-teaching-scenario",
+        "description": "A strategy package is complete, but no receiving team has accepted the work it was meant to enable."
+      },
+      {
+        "title": "Thirty-day execution recovery",
+        "status": "fictional-case",
+        "description": "A constrained portfolio must restore ownership, capacity, receiver acceptance, and decision triggers."
+      }
+    ],
+    "principles": [
+      "Produced is not accepted; accepted is not yet applied.",
+      "Capacity is committed only when the responsible owner accepts it.",
+      "A review earns its place by changing work, resources, or a decision."
+    ],
+    "duration": "17:55",
+    "duration_seconds": 1074.433,
+    "scene_count": 19,
+    "published_at": "2026-12-08",
+    "url": "https://www.adamboas.com/courses/execute-growth-plan/",
+    "agent_url": "https://www.adamboas.com/courses/execute-growth-plan/agent.json",
+    "resources": {
+      "video": "https://www.adamboas.com/media/courses/execute-growth-plan/course.mp4",
+      "captions_webvtt": "https://www.adamboas.com/media/courses/execute-growth-plan/course.vtt",
+      "poster": "https://www.adamboas.com/media/courses/execute-growth-plan/poster.png",
+      "transcript_text": "https://www.adamboas.com/files/courses/execute-growth-plan/transcript.txt",
+      "transcript_markdown": "https://www.adamboas.com/files/courses/execute-growth-plan/transcript.md",
+      "transcript_json": "https://www.adamboas.com/files/courses/execute-growth-plan/transcript.json",
+      "source_notes": "https://www.adamboas.com/files/courses/execute-growth-plan/source-notes.md"
+    },
+    "source_posture": {
+      "method": "Public doctrine and original AdamBoas.com interpretation",
+      "practice": "Explicitly labeled composites and fictional teaching cases",
+      "excludes": [
+        "employer training",
+        "live pursuit facts",
+        "customer information",
+        "restricted competitive information",
+        "organization-specific authorities"
+      ]
+    }
+  }
+}

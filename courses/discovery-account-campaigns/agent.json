@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "course": {
+    "id": "ACCT",
+    "slug": "discovery-account-campaigns",
+    "function": {
+      "id": "markets-accounts",
+      "title": "Markets & Accounts",
+      "description": "Turn market signals and customer access into evidence-backed account campaigns."
+    },
+    "level": null,
+    "title": "Discovery & Account Campaigns: Turn Access Into Evidence",
+    "availability": "available",
+    "availability_label": "Available now",
+    "summary": "Use market signals and customer discovery to build an account campaign around consequential unknowns.",
+    "learner_decision": "What must the next engagement teach us or enable?",
+    "inspectable_result": "An account campaign grounded in customer evidence.",
+    "entry_requirement": "No prerequisite.",
+    "lessons": [
+      "Interpret market signals",
+      "Conduct mission discovery",
+      "Map stakeholders and authorities",
+      "Sequence engagements",
+      "Hand off qualified pursuits"
+    ],
+    "chapters": [
+      {
+        "index": 1,
+        "title": "Turn access into evidence",
+        "detail": "Separate interest and access from a supported account position.",
+        "startSeconds": 0,
+        "startTime": "00:00"
+      },
+      {
+        "index": 2,
+        "title": "Understand the customer work",
+        "detail": "Observe workflows, preserve evidence boundaries, and design discovery.",
+        "startSeconds": 125.367,
+        "startTime": "02:05"
+      },
+      {
+        "index": 3,
+        "title": "Map the account and sequence learning",
+        "detail": "Connect stakeholders, authority, buying, adoption, and engagement order.",
+        "startSeconds": 411.867,
+        "startTime": "06:51"
+      },
+      {
+        "index": 4,
+        "title": "Decide and transfer",
+        "detail": "Run the account review and earn the handoff into Capture 101.",
+        "startSeconds": 802.2,
+        "startTime": "13:22"
+      },
+      {
+        "index": 5,
+        "title": "Applied capstone",
+        "detail": "Design the next three evidence-producing moves.",
+        "startSeconds": 915.233,
+        "startTime": "15:15"
+      }
+    ],
+    "stories": [
+      {
+        "title": "The Meeting Went Well, but the Account Was Still a Guess",
+        "status": "constructed-teaching-scenario",
+        "description": "A friendly meeting creates momentum while the operational problem, authority, and adoption path remain unclear."
+      },
+      {
+        "title": "Maintenance-transition account campaign",
+        "status": "fictional-case",
+        "description": "An account team sequences discovery around continuity, access, workflow, buying, and receiver uncertainty."
+      }
+    ],
+    "principles": [
+      "Access creates an opportunity to learn, not proof of demand.",
+      "Observe the customer work before naming the solution.",
+      "Every engagement should resolve a consequential uncertainty or enable a decision."
+    ],
+    "duration": "18:51",
+    "duration_seconds": 1130.933,
+    "scene_count": 19,
+    "published_at": "2026-12-08",
+    "url": "https://www.adamboas.com/courses/discovery-account-campaigns/",
+    "agent_url": "https://www.adamboas.com/courses/discovery-account-campaigns/agent.json",
+    "resources": {
+      "video": "https://www.adamboas.com/media/courses/discovery-account-campaigns/course.mp4",
+      "captions_webvtt": "https://www.adamboas.com/media/courses/discovery-account-campaigns/course.vtt",
+      "poster": "https://www.adamboas.com/media/courses/discovery-account-campaigns/poster.png",
+      "transcript_text": "https://www.adamboas.com/files/courses/discovery-account-campaigns/transcript.txt",
+      "transcript_markdown": "https://www.adamboas.com/files/courses/discovery-account-campaigns/transcript.md",
+      "transcript_json": "https://www.adamboas.com/files/courses/discovery-account-campaigns/transcript.json",
+      "source_notes": "https://www.adamboas.com/files/courses/discovery-account-campaigns/source-notes.md"
+    },
+    "source_posture": {
+      "method": "Public doctrine and original AdamBoas.com interpretation",
+      "practice": "Explicitly labeled composites and fictional teaching cases",
+      "excludes": [
+        "employer training",
+        "live pursuit facts",
+        "customer information",
+        "restricted competitive information",
+        "organization-specific authorities"
+      ]
+    }
+  }
+}
