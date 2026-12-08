@@ -180,6 +180,28 @@ const releases = [
 		],
 		captionFixes: [],
 	},
+	{
+		id: 'OPS',
+		slug: 'run-growth-system',
+		title: 'Run the Growth System',
+		data: path.join(sharedSource, 'growthOperationsData.ts'),
+		durations: path.join(sharedSource, 'growthOperationsDurations.ts'),
+		video: path.join(artifactRoot, 'artifacts/proposals-101-animated/output/Run-the-Growth-System-Web.mp4'),
+		captions: path.join(artifactRoot, 'artifacts/proposals-101-animated/output/Run-the-Growth-System.vtt'),
+		sourceNotes: path.join(
+			artifactRoot,
+			'artifacts/proposals-101-animated/output/Run-the-Growth-System-SOURCE-NOTES.md',
+		),
+		chapterStarts: [801, 803, 808, 813, 817],
+		chapterTitles: [
+			'Make the portfolio inspectable',
+			'Make status evidence-backed',
+			'Operate capacity and exceptions',
+			'Preserve lineage and learning',
+			'Applied capstone',
+		],
+		captionFixes: [],
+	},
 ];
 
 function ensureFile(filePath) {

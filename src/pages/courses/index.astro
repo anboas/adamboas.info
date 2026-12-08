@@ -46,17 +46,25 @@ const functionNames = new Map(courseFunctions.map((courseFunction) => [courseFun
 		}
 	</section>
 
-	<section class="mt-5 card px-5 py-4 sm:px-6" aria-labelledby="coming-next-title">
-		<div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-			<div>
-				<p class="text-xs font-bold uppercase tracking-[0.13em] text-slate-500">Coming next</p>
-				<h2 id="coming-next-title" class="mt-1 text-lg font-semibold text-slate-100">The rest of the growth system</h2>
-			</div>
-			<ul class="flex flex-wrap gap-x-4 gap-y-2 text-sm text-slate-400">
-				{plannedCourses.map((course) => <li>{course.title}</li>)}
-			</ul>
-		</div>
-	</section>
+	{
+		plannedCourses.length > 0 && (
+			<section class="mt-5 card px-5 py-4 sm:px-6" aria-labelledby="coming-next-title">
+				<div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+					<div>
+						<p class="text-xs font-bold uppercase tracking-[0.13em] text-slate-500">Coming next</p>
+						<h2 id="coming-next-title" class="mt-1 text-lg font-semibold text-slate-100">
+							The rest of the growth system
+						</h2>
+					</div>
+					<ul class="flex flex-wrap gap-x-4 gap-y-2 text-sm text-slate-400">
+						{plannedCourses.map((course) => (
+							<li>{course.title}</li>
+						))}
+					</ul>
+				</div>
+			</section>
+		)
+	}
 </SiteLayout>
 
 <style>

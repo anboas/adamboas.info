@@ -24,6 +24,7 @@ export const GET: APIRoute = () => {
 		`- ${absoluteUrl('/courses/execute-growth-plan/')}`,
 		`- ${absoluteUrl('/courses/discovery-account-campaigns/')}`,
 		`- ${absoluteUrl('/courses/solution-shaping-adoption/')}`,
+		`- ${absoluteUrl('/courses/run-growth-system/')}`,
 		`- ${absoluteUrl('/profile/')}`,
 		`- ${absoluteUrl('/capabilities/')}`,
 		`- ${absoluteUrl('/tools/defense-budget-intelligence/')}`,

@@ -115,7 +115,8 @@ export const courses: CourseRecord[] = [
 		summary:
 			'Build a factual basis for deciding whether an opportunity deserves pursuit resources and what must be learned next.',
 		decision: 'Should we advance, defer, reshape, or stop?',
-		workProduct: 'A qualification brief that separates evidence, inference, unknowns, and the next decision-changing action.',
+		workProduct:
+			'A qualification brief that separates evidence, inference, unknowns, and the next decision-changing action.',
 		entry: 'No prerequisite.',
 		lessons: [
 			'Understand the buying problem',
@@ -131,11 +132,41 @@ export const courses: CourseRecord[] = [
 		publicPath: '/courses/capture-101/',
 		publishedAt: '2026-12-07',
 		chapters: [
-			{index: 1, title: 'Decide what deserves pursuit', detail: 'Define qualification as an investment decision.', startSeconds: 0, startTime: '00:00'},
-			{index: 2, title: 'Recognize the opportunity', detail: 'Separate activity, access, signals, and evidence.', startSeconds: 58, startTime: '00:58'},
-			{index: 3, title: 'Build the evidence base', detail: 'Map the buying system, position, competition, and PWin.', startSeconds: 296, startTime: '04:56'},
-			{index: 4, title: 'Make the qualification decision', detail: 'Turn unknowns into owned evidence work and a bounded recommendation.', startSeconds: 602.267, startTime: '10:02'},
-			{index: 5, title: 'Applied capstone', detail: 'Qualify the fictional maintenance-transition opportunity.', startSeconds: 726.733, startTime: '12:06'},
+			{
+				index: 1,
+				title: 'Decide what deserves pursuit',
+				detail: 'Define qualification as an investment decision.',
+				startSeconds: 0,
+				startTime: '00:00',
+			},
+			{
+				index: 2,
+				title: 'Recognize the opportunity',
+				detail: 'Separate activity, access, signals, and evidence.',
+				startSeconds: 58,
+				startTime: '00:58',
+			},
+			{
+				index: 3,
+				title: 'Build the evidence base',
+				detail: 'Map the buying system, position, competition, and PWin.',
+				startSeconds: 296,
+				startTime: '04:56',
+			},
+			{
+				index: 4,
+				title: 'Make the qualification decision',
+				detail: 'Turn unknowns into owned evidence work and a bounded recommendation.',
+				startSeconds: 602.267,
+				startTime: '10:02',
+			},
+			{
+				index: 5,
+				title: 'Applied capstone',
+				detail: 'Qualify the fictional maintenance-transition opportunity.',
+				startSeconds: 726.733,
+				startTime: '12:06',
+			},
 		],
 		stories: [
 			{
@@ -171,8 +202,7 @@ export const courses: CourseRecord[] = [
 		level: 201,
 		title: 'Capture 201: Lead the Pursuit',
 		availability: 'available',
-		summary:
-			'Lead a pursuit under incomplete evidence, credible competition, constrained capacity, and delivery risk.',
+		summary: 'Lead a pursuit under incomplete evidence, credible competition, constrained capacity, and delivery risk.',
 		decision: 'What must change for this pursuit to become worth the next investment?',
 		workProduct: 'A defensible capture plan and investment recommendation challenged through Blue Team and Black Hat.',
 		entry: 'Capture 101 or equivalent practical experience.',
@@ -190,22 +220,54 @@ export const courses: CourseRecord[] = [
 		publicPath: '/courses/capture-201/',
 		publishedAt: '2026-12-07',
 		chapters: [
-			{index: 1, title: 'Lead a qualified pursuit', detail: 'Start with a pursuit contract and a decision system.', startSeconds: 0, startTime: '00:00'},
-			{index: 2, title: 'Challenge the position', detail: 'Prepare and run Blue Team against customer logic and evidence.', startSeconds: 130.333, startTime: '02:10'},
-			{index: 3, title: 'Compete against a capable rival', detail: 'Run Black Hat and compare offers on the same priorities.', startSeconds: 395, startTime: '06:35'},
-			{index: 4, title: 'Invest and transfer', detail: 'Integrate solution, team, price, proof, and the proposal handoff.', startSeconds: 741.4, startTime: '12:21'},
-			{index: 5, title: 'Applied capstone', detail: 'Lead the maintenance pursuit through challenge and a conditional advance.', startSeconds: 942.867, startTime: '15:42'},
+			{
+				index: 1,
+				title: 'Lead a qualified pursuit',
+				detail: 'Start with a pursuit contract and a decision system.',
+				startSeconds: 0,
+				startTime: '00:00',
+			},
+			{
+				index: 2,
+				title: 'Challenge the position',
+				detail: 'Prepare and run Blue Team against customer logic and evidence.',
+				startSeconds: 130.333,
+				startTime: '02:10',
+			},
+			{
+				index: 3,
+				title: 'Compete against a capable rival',
+				detail: 'Run Black Hat and compare offers on the same priorities.',
+				startSeconds: 395,
+				startTime: '06:35',
+			},
+			{
+				index: 4,
+				title: 'Invest and transfer',
+				detail: 'Integrate solution, team, price, proof, and the proposal handoff.',
+				startSeconds: 741.4,
+				startTime: '12:21',
+			},
+			{
+				index: 5,
+				title: 'Applied capstone',
+				detail: 'Lead the maintenance pursuit through challenge and a conditional advance.',
+				startSeconds: 942.867,
+				startTime: '15:42',
+			},
 		],
 		stories: [
 			{
 				title: 'The Competitor Had a Better Explanation',
 				status: 'constructed-teaching-scenario',
-				description: 'A Black Hat team reveals that the incumbent has a more credible transition story than the challenger expected.',
+				description:
+					'A Black Hat team reveals that the incumbent has a more credible transition story than the challenger expected.',
 			},
 			{
 				title: 'Maintenance-transition pursuit',
 				status: 'fictional-case',
-				description: 'The qualified opportunity gains rival hypotheses, teaming choices, price constraints, and proposal-transfer conditions.',
+				description:
+					'The qualified opportunity gains rival hypotheses, teaming choices, price constraints, and proposal-transfer conditions.',
 			},
 		],
 		principles: [
@@ -249,22 +311,54 @@ export const courses: CourseRecord[] = [
 		publishedAt: '2026-12-07',
 		durationSeconds: 1366,
 		chapters: [
-			{index: 1, title: 'Foundation', detail: 'What makes an offer credible and easy to evaluate.', startSeconds: 0, startTime: '00:00'},
-			{index: 2, title: 'Qualify and capture', detail: 'PWin, customer decisions, win strategy, and price-to-win.', startSeconds: 164, startTime: '02:44'},
-			{index: 3, title: 'Plan and write for scoring', detail: 'Crosswalks, section plans, proof, visuals, and evaluable prose.', startSeconds: 545, startTime: '09:05'},
-			{index: 4, title: 'Review, recover, and learn', detail: 'Color teams, predicted scoring, verified recovery, and feedback.', startSeconds: 850, startTime: '14:10'},
-			{index: 5, title: 'Applied capstone', detail: 'Build the winning logic for a transition section.', startSeconds: 1174, startTime: '19:34'},
+			{
+				index: 1,
+				title: 'Foundation',
+				detail: 'What makes an offer credible and easy to evaluate.',
+				startSeconds: 0,
+				startTime: '00:00',
+			},
+			{
+				index: 2,
+				title: 'Qualify and capture',
+				detail: 'PWin, customer decisions, win strategy, and price-to-win.',
+				startSeconds: 164,
+				startTime: '02:44',
+			},
+			{
+				index: 3,
+				title: 'Plan and write for scoring',
+				detail: 'Crosswalks, section plans, proof, visuals, and evaluable prose.',
+				startSeconds: 545,
+				startTime: '09:05',
+			},
+			{
+				index: 4,
+				title: 'Review, recover, and learn',
+				detail: 'Color teams, predicted scoring, verified recovery, and feedback.',
+				startSeconds: 850,
+				startTime: '14:10',
+			},
+			{
+				index: 5,
+				title: 'Applied capstone',
+				detail: 'Build the winning logic for a transition section.',
+				startSeconds: 1174,
+				startTime: '19:34',
+			},
 		],
 		stories: [
 			{
 				title: 'The Answer Was in the Draft, Somewhere',
 				status: 'expanded-public-composite',
-				description: 'A sound technical answer remains difficult to credit until requirement, method, and proof are reorganized for the evaluator.',
+				description:
+					'A sound technical answer remains difficult to credit until requirement, method, and proof are reorganized for the evaluator.',
 			},
 			{
 				title: 'Maintenance-transition proposal',
 				status: 'fictional-case',
-				description: 'A fictional response connects qualification, win strategy, evaluator logic, writing, and review recovery.',
+				description:
+					'A fictional response connects qualification, win strategy, evaluator logic, writing, and review recovery.',
 			},
 		],
 		principles: [
@@ -308,17 +402,48 @@ export const courses: CourseRecord[] = [
 		publicPath: '/courses/proposals-201/',
 		publishedAt: '2026-12-07',
 		chapters: [
-			{index: 1, title: 'Turn strategy into an evaluable offer', detail: 'Start from a qualified pursuit, planned offer, and observable proposal contract.', startSeconds: 0, startTime: '00:00'},
-			{index: 2, title: 'Plan and build the answer', detail: 'Crosswalk the decision, plan the section, and build an evaluator-scannable page.', startSeconds: 128.867, startTime: '02:08'},
-			{index: 3, title: 'Apply the five writing passes', detail: 'Separate argument, compliance, evidence, one voice, and production reality.', startSeconds: 397.3, startTime: '06:37'},
-			{index: 4, title: 'Review, recover, and release', detail: 'Run Pink, Red, Green, Gold, White Glove, and verified recovery.', startSeconds: 657.9, startTime: '10:57'},
-			{index: 5, title: 'Applied capstone', detail: 'Repair the transition answer and every affected commitment.', startSeconds: 1021.833, startTime: '17:01'},
+			{
+				index: 1,
+				title: 'Turn strategy into an evaluable offer',
+				detail: 'Start from a qualified pursuit, planned offer, and observable proposal contract.',
+				startSeconds: 0,
+				startTime: '00:00',
+			},
+			{
+				index: 2,
+				title: 'Plan and build the answer',
+				detail: 'Crosswalk the decision, plan the section, and build an evaluator-scannable page.',
+				startSeconds: 128.867,
+				startTime: '02:08',
+			},
+			{
+				index: 3,
+				title: 'Apply the five writing passes',
+				detail: 'Separate argument, compliance, evidence, one voice, and production reality.',
+				startSeconds: 397.3,
+				startTime: '06:37',
+			},
+			{
+				index: 4,
+				title: 'Review, recover, and release',
+				detail: 'Run Pink, Red, Green, Gold, White Glove, and verified recovery.',
+				startSeconds: 657.9,
+				startTime: '10:57',
+			},
+			{
+				index: 5,
+				title: 'Applied capstone',
+				detail: 'Repair the transition answer and every affected commitment.',
+				startSeconds: 1021.833,
+				startTime: '17:01',
+			},
 		],
 		stories: [
 			{
 				title: 'Closed in the Tracker, Unresolved in the Offer',
 				status: 'expanded-public-composite',
-				description: 'A finding is marked closed while the method, visual, staffing, schedule, and estimate remain inconsistent.',
+				description:
+					'A finding is marked closed while the method, visual, staffing, schedule, and estimate remain inconsistent.',
 			},
 			{
 				title: 'The Answer Was in the Draft, Somewhere',
@@ -366,22 +491,54 @@ export const courses: CourseRecord[] = [
 		publicPath: '/courses/growth-strategy/',
 		publishedAt: '2026-12-07',
 		chapters: [
-			{index: 1, title: 'Turn ambition into resource choices', detail: 'Define strategy as a choice under scarce capacity.', startSeconds: 0, startTime: '00:00'},
-			{index: 2, title: 'Build a defensible growth thesis', detail: 'Separate market attractiveness from organizational position.', startSeconds: 126.7, startTime: '02:06'},
-			{index: 3, title: 'Choose and sequence the portfolio', detail: 'Compare initiatives, expose constraints, and use evidence gates.', startSeconds: 343.6, startTime: '05:43'},
-			{index: 4, title: 'Govern the choices', detail: 'Set investment conditions, accepted handoffs, and decision-focused reviews.', startSeconds: 671.533, startTime: '11:11'},
-			{index: 5, title: 'Applied capstone', detail: 'Choose the next ninety days for a capacity-constrained portfolio.', startSeconds: 875.233, startTime: '14:35'},
+			{
+				index: 1,
+				title: 'Turn ambition into resource choices',
+				detail: 'Define strategy as a choice under scarce capacity.',
+				startSeconds: 0,
+				startTime: '00:00',
+			},
+			{
+				index: 2,
+				title: 'Build a defensible growth thesis',
+				detail: 'Separate market attractiveness from organizational position.',
+				startSeconds: 126.7,
+				startTime: '02:06',
+			},
+			{
+				index: 3,
+				title: 'Choose and sequence the portfolio',
+				detail: 'Compare initiatives, expose constraints, and use evidence gates.',
+				startSeconds: 343.6,
+				startTime: '05:43',
+			},
+			{
+				index: 4,
+				title: 'Govern the choices',
+				detail: 'Set investment conditions, accepted handoffs, and decision-focused reviews.',
+				startSeconds: 671.533,
+				startTime: '11:11',
+			},
+			{
+				index: 5,
+				title: 'Applied capstone',
+				detail: 'Choose the next ninety days for a capacity-constrained portfolio.',
+				startSeconds: 875.233,
+				startTime: '14:35',
+			},
 		],
 		stories: [
 			{
 				title: 'Every Priority Needed the Same People',
 				status: 'constructed-teaching-scenario',
-				description: 'Individually attractive initiatives collide when viewed against shared architects, relationships, and investment capacity.',
+				description:
+					'Individually attractive initiatives collide when viewed against shared architects, relationships, and investment capacity.',
 			},
 			{
 				title: 'Ninety-day portfolio decision',
 				status: 'fictional-case',
-				description: 'Three initiatives compete for the same scarce resources under different evidence and readiness conditions.',
+				description:
+					'Three initiatives compete for the same scarce resources under different evidence and readiness conditions.',
 			},
 		],
 		principles: [
@@ -424,22 +581,54 @@ export const courses: CourseRecord[] = [
 		publicPath: '/courses/execute-growth-plan/',
 		publishedAt: '2026-12-08',
 		chapters: [
-			{index: 1, title: 'Turn strategy into accepted work', detail: 'Define execution as accepted, capacity-backed work.', startSeconds: 0, startTime: '00:00'},
-			{index: 2, title: 'Turn priorities into operating work', detail: 'Build outcome chains, work packages, and receiver-defined completion.', startSeconds: 120.467, startTime: '02:00'},
-			{index: 3, title: 'Coordinate work across boundaries', detail: 'Secure handoffs, capacity, partnerships, and integration workstreams.', startSeconds: 389.267, startTime: '06:29'},
-			{index: 4, title: 'Review, correct, and learn', detail: 'Expose exceptions, decision rights, and correction triggers.', startSeconds: 663.533, startTime: '11:03'},
-			{index: 5, title: 'Applied capstone', detail: 'Repair the next thirty days of a stalled growth initiative.', startSeconds: 868.333, startTime: '14:28'},
+			{
+				index: 1,
+				title: 'Turn strategy into accepted work',
+				detail: 'Define execution as accepted, capacity-backed work.',
+				startSeconds: 0,
+				startTime: '00:00',
+			},
+			{
+				index: 2,
+				title: 'Turn priorities into operating work',
+				detail: 'Build outcome chains, work packages, and receiver-defined completion.',
+				startSeconds: 120.467,
+				startTime: '02:00',
+			},
+			{
+				index: 3,
+				title: 'Coordinate work across boundaries',
+				detail: 'Secure handoffs, capacity, partnerships, and integration workstreams.',
+				startSeconds: 389.267,
+				startTime: '06:29',
+			},
+			{
+				index: 4,
+				title: 'Review, correct, and learn',
+				detail: 'Expose exceptions, decision rights, and correction triggers.',
+				startSeconds: 663.533,
+				startTime: '11:03',
+			},
+			{
+				index: 5,
+				title: 'Applied capstone',
+				detail: 'Repair the next thirty days of a stalled growth initiative.',
+				startSeconds: 868.333,
+				startTime: '14:28',
+			},
 		],
 		stories: [
 			{
 				title: 'The Deliverable Arrived Without a Handoff',
 				status: 'constructed-teaching-scenario',
-				description: 'A strategy package is complete, but no receiving team has accepted the work it was meant to enable.',
+				description:
+					'A strategy package is complete, but no receiving team has accepted the work it was meant to enable.',
 			},
 			{
 				title: 'Thirty-day execution recovery',
 				status: 'fictional-case',
-				description: 'A constrained portfolio must restore ownership, capacity, receiver acceptance, and decision triggers.',
+				description:
+					'A constrained portfolio must restore ownership, capacity, receiver acceptance, and decision triggers.',
 			},
 		],
 		principles: [
@@ -463,8 +652,7 @@ export const courses: CourseRecord[] = [
 		functionId: 'markets-accounts',
 		title: 'Discovery & Account Campaigns: Turn Access Into Evidence',
 		availability: 'available',
-		summary:
-			'Use market signals and customer discovery to build an account campaign around consequential unknowns.',
+		summary: 'Use market signals and customer discovery to build an account campaign around consequential unknowns.',
 		decision: 'What must the next engagement teach us or enable?',
 		workProduct: 'An account campaign grounded in customer evidence.',
 		entry: 'No prerequisite.',
@@ -482,22 +670,54 @@ export const courses: CourseRecord[] = [
 		publicPath: '/courses/discovery-account-campaigns/',
 		publishedAt: '2026-12-08',
 		chapters: [
-			{index: 1, title: 'Turn access into evidence', detail: 'Separate interest and access from a supported account position.', startSeconds: 0, startTime: '00:00'},
-			{index: 2, title: 'Understand the customer work', detail: 'Observe workflows, preserve evidence boundaries, and design discovery.', startSeconds: 125.367, startTime: '02:05'},
-			{index: 3, title: 'Map the account and sequence learning', detail: 'Connect stakeholders, authority, buying, adoption, and engagement order.', startSeconds: 411.867, startTime: '06:51'},
-			{index: 4, title: 'Decide and transfer', detail: 'Run the account review and earn the handoff into Capture 101.', startSeconds: 802.2, startTime: '13:22'},
-			{index: 5, title: 'Applied capstone', detail: 'Design the next three evidence-producing moves.', startSeconds: 915.233, startTime: '15:15'},
+			{
+				index: 1,
+				title: 'Turn access into evidence',
+				detail: 'Separate interest and access from a supported account position.',
+				startSeconds: 0,
+				startTime: '00:00',
+			},
+			{
+				index: 2,
+				title: 'Understand the customer work',
+				detail: 'Observe workflows, preserve evidence boundaries, and design discovery.',
+				startSeconds: 125.367,
+				startTime: '02:05',
+			},
+			{
+				index: 3,
+				title: 'Map the account and sequence learning',
+				detail: 'Connect stakeholders, authority, buying, adoption, and engagement order.',
+				startSeconds: 411.867,
+				startTime: '06:51',
+			},
+			{
+				index: 4,
+				title: 'Decide and transfer',
+				detail: 'Run the account review and earn the handoff into Capture 101.',
+				startSeconds: 802.2,
+				startTime: '13:22',
+			},
+			{
+				index: 5,
+				title: 'Applied capstone',
+				detail: 'Design the next three evidence-producing moves.',
+				startSeconds: 915.233,
+				startTime: '15:15',
+			},
 		],
 		stories: [
 			{
 				title: 'The Meeting Went Well, but the Account Was Still a Guess',
 				status: 'constructed-teaching-scenario',
-				description: 'A friendly meeting creates momentum while the operational problem, authority, and adoption path remain unclear.',
+				description:
+					'A friendly meeting creates momentum while the operational problem, authority, and adoption path remain unclear.',
 			},
 			{
 				title: 'Maintenance-transition account campaign',
 				status: 'fictional-case',
-				description: 'An account team sequences discovery around continuity, access, workflow, buying, and receiver uncertainty.',
+				description:
+					'An account team sequences discovery around continuity, access, workflow, buying, and receiver uncertainty.',
 			},
 		],
 		principles: [
@@ -521,8 +741,7 @@ export const courses: CourseRecord[] = [
 		functionId: 'solutions-transition',
 		title: 'Solution Shaping & Adoption: Build the Path to Mission Use',
 		availability: 'available',
-		summary:
-			'Connect the technical approach to evidence, integration, acceptance, operations, and sustainment.',
+		summary: 'Connect the technical approach to evidence, integration, acceptance, operations, and sustainment.',
 		decision: 'What must be true for someone to accept, operate, and sustain this capability?',
 		workProduct: 'A supported solution baseline and credible adoption path.',
 		entry: 'No prerequisite; technical or transition experience recommended.',
@@ -540,17 +759,48 @@ export const courses: CourseRecord[] = [
 		publicPath: '/courses/solution-shaping-adoption/',
 		publishedAt: '2026-12-08',
 		chapters: [
-			{index: 1, title: 'Build the path to mission use', detail: 'Treat adoption as part of the solution from the beginning.', startSeconds: 0, startTime: '00:00'},
-			{index: 2, title: 'Shape a supportable solution', detail: 'Connect outcomes, mechanisms, evidence, limits, and discriminators.', startSeconds: 112.167, startTime: '01:52'},
-			{index: 3, title: 'Design the adoption path', detail: 'Map receivers, interfaces, workstreams, experiments, and readiness.', startSeconds: 403.467, startTime: '06:43'},
-			{index: 4, title: 'Review and decide', detail: 'Control changes and make the adoption recommendation explicit.', startSeconds: 764.033, startTime: '12:44'},
-			{index: 5, title: 'Applied capstone', detail: 'Choose the next responsible move for a promising prototype.', startSeconds: 937.167, startTime: '15:37'},
+			{
+				index: 1,
+				title: 'Build the path to mission use',
+				detail: 'Treat adoption as part of the solution from the beginning.',
+				startSeconds: 0,
+				startTime: '00:00',
+			},
+			{
+				index: 2,
+				title: 'Shape a supportable solution',
+				detail: 'Connect outcomes, mechanisms, evidence, limits, and discriminators.',
+				startSeconds: 112.167,
+				startTime: '01:52',
+			},
+			{
+				index: 3,
+				title: 'Design the adoption path',
+				detail: 'Map receivers, interfaces, workstreams, experiments, and readiness.',
+				startSeconds: 403.467,
+				startTime: '06:43',
+			},
+			{
+				index: 4,
+				title: 'Review and decide',
+				detail: 'Control changes and make the adoption recommendation explicit.',
+				startSeconds: 764.033,
+				startTime: '12:44',
+			},
+			{
+				index: 5,
+				title: 'Applied capstone',
+				detail: 'Choose the next responsible move for a promising prototype.',
+				startSeconds: 937.167,
+				startTime: '15:37',
+			},
 		],
 		stories: [
 			{
 				title: 'The Demonstration Finished Before the Adoption Plan Started',
 				status: 'constructed-teaching-scenario',
-				description: 'A technically successful demonstration exposes unresolved workflow, interface, authority, funding, and sustainment conditions.',
+				description:
+					'A technically successful demonstration exposes unresolved workflow, interface, authority, funding, and sustainment conditions.',
 			},
 			{
 				title: 'Maintenance-visibility adoption decision',
@@ -578,9 +828,8 @@ export const courses: CourseRecord[] = [
 		slug: 'run-growth-system',
 		functionId: 'growth-operations',
 		title: 'Run the Growth System',
-		availability: 'planned',
-		summary:
-			'Operate the evidence, capacity, forecast, decision, and learning system behind the growth portfolio.',
+		availability: 'available',
+		summary: 'Operate the evidence, capacity, forecast, decision, and learning system behind the growth portfolio.',
 		decision: 'What decision does the current status support, and what exception needs attention?',
 		workProduct: 'A reliable portfolio review and operating cadence.',
 		entry: 'No prerequisite; portfolio or operations responsibility recommended.',
@@ -592,6 +841,76 @@ export const courses: CourseRecord[] = [
 			'Run decision-focused reviews',
 		],
 		storyTitle: 'Everything Was Green Until Someone Asked for the Decision',
+		duration: '17:20',
+		durationSeconds: 1039.967,
+		sceneCount: 19,
+		publicPath: '/courses/run-growth-system/',
+		publishedAt: '2026-12-08',
+		chapters: [
+			{
+				index: 1,
+				title: 'Make the portfolio inspectable',
+				detail: 'Turn operating status into a decision surface.',
+				startSeconds: 0,
+				startTime: '00:00',
+			},
+			{
+				index: 2,
+				title: 'Make status evidence-backed',
+				detail: 'Connect pipeline state and forecast claims to evidence and age.',
+				startSeconds: 125.133,
+				startTime: '02:05',
+			},
+			{
+				index: 3,
+				title: 'Operate capacity and exceptions',
+				detail: 'Expose resource conflicts and route exceptions to the right decision.',
+				startSeconds: 387.667,
+				startTime: '06:27',
+			},
+			{
+				index: 4,
+				title: 'Preserve lineage and learning',
+				detail: 'Keep decisions traceable and make lessons change the next workflow.',
+				startSeconds: 625.6,
+				startTime: '10:25',
+			},
+			{
+				index: 5,
+				title: 'Applied capstone',
+				detail: 'Rebuild a misleading portfolio review around evidence and decisions.',
+				startSeconds: 830.3,
+				startTime: '13:50',
+			},
+		],
+		stories: [
+			{
+				title: 'Everything Was Green Until Someone Asked for the Decision',
+				status: 'constructed-teaching-scenario',
+				description:
+					'A healthy-looking dashboard fails to answer the unresolved investment, capacity, and evidence questions underneath it.',
+			},
+			{
+				title: 'Portfolio operating review',
+				status: 'fictional-case',
+				description:
+					'A mixed portfolio is rebuilt around evidence age, decision ownership, capacity conflicts, and explicit exceptions.',
+			},
+		],
+		principles: [
+			'Status should expose the evidence, decision, and exception behind the label.',
+			'A forecast is an argument about timing and conditions, not a date in a field.',
+			'A lesson becomes operational only when it changes the next workflow and is checked in use.',
+		],
+		resources: {
+			videoPath: '/media/courses/run-growth-system/course.mp4',
+			captionsPath: '/media/courses/run-growth-system/course.vtt',
+			posterPath: '/media/courses/run-growth-system/poster.png',
+			transcriptTextPath: '/files/courses/run-growth-system/transcript.txt',
+			transcriptMarkdownPath: '/files/courses/run-growth-system/transcript.md',
+			transcriptJsonPath: '/files/courses/run-growth-system/transcript.json',
+			sourceNotesPath: '/files/courses/run-growth-system/source-notes.md',
+		},
 	},
 ];
 
