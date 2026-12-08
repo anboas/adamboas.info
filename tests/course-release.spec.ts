@@ -7,6 +7,17 @@ const released = [
 	{ slug: 'proposals-101', title: 'Proposals 101: Competitive Edition', scenes: '33 scenes' },
 	{ slug: 'proposals-201', title: 'Proposals 201: Write, Review & Recover', scenes: '22 scenes' },
 	{ slug: 'growth-strategy', title: 'Growth Strategy: Choose Where to Place the Bet', scenes: '19 scenes' },
+	{ slug: 'execute-growth-plan', title: 'Execute the Growth Plan', scenes: '19 scenes' },
+	{
+		slug: 'discovery-account-campaigns',
+		title: 'Discovery & Account Campaigns: Turn Access Into Evidence',
+		scenes: '19 scenes',
+	},
+	{
+		slug: 'solution-shaping-adoption',
+		title: 'Solution Shaping & Adoption: Build the Path to Mission Use',
+		scenes: '19 scenes',
+	},
 ];
 
 test.describe('Agent-ready course release', () => {
@@ -40,10 +51,10 @@ test.describe('Agent-ready course release', () => {
 		expect(manifestResponse.ok()).toBeTruthy();
 		const manifest = await manifestResponse.json();
 		expect(manifest.count).toBe(9);
-		expect(manifest.available_count).toBe(5);
+		expect(manifest.available_count).toBe(8);
 		expect(
 			manifest.courses.filter((course: { availability: string }) => course.availability === 'available'),
-		).toHaveLength(5);
+		).toHaveLength(8);
 
 		for (const path of [
 			'/courses/agent.json',

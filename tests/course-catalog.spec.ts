@@ -12,10 +12,26 @@ test.describe('Defense growth course catalog', () => {
 		await expect(page.getByText('Proposals 101: Competitive Edition')).toBeVisible();
 		await expect(page.getByText('Proposals 201: Write, Review & Recover')).toBeVisible();
 		await expect(page.getByText('Growth Strategy: Choose Where to Place the Bet', { exact: true })).toBeVisible();
+		await expect(page.getByText('Execute the Growth Plan', { exact: true })).toBeVisible();
+		await expect(
+			page.getByText('Discovery & Account Campaigns: Turn Access Into Evidence', { exact: true }),
+		).toBeVisible();
+		await expect(
+			page.getByText('Solution Shaping & Adoption: Build the Path to Mission Use', { exact: true }),
+		).toBeVisible();
 		await expect(page.getByRole('heading', { name: 'The rest of the growth system' })).toBeVisible();
 		await expect(page.getByText('Run the Growth System')).toBeVisible();
 		await expect(page.getByText('Field School')).toHaveCount(0);
-		for (const slug of ['capture-101', 'capture-201', 'proposals-101', 'proposals-201', 'growth-strategy']) {
+		for (const slug of [
+			'capture-101',
+			'capture-201',
+			'proposals-101',
+			'proposals-201',
+			'growth-strategy',
+			'execute-growth-plan',
+			'discovery-account-campaigns',
+			'solution-shaping-adoption',
+		]) {
 			await expect(page.locator(`a[href$="/courses/${slug}/"]`)).toHaveCount(1);
 		}
 		await expect(page.getByRole('link', { name: 'Course manifest · JSON' })).toBeVisible();
