@@ -1,20 +1,20 @@
 {
   "site": "https://www.adamboas.com/",
-  "release_version": "v2.5.9",
-  "generated_at": "2026-12-08T16:15:00.000Z",
+  "release_version": "v2.6.1",
+  "generated_at": "2026-12-09T01:50:00.000Z",
   "highlights": [
+    "Published Autonomous Mission Engineering as a proposed architecture and executable demonstration agenda for turning mission intent and operational feedback into bounded, evidence-supported capability improvement",
     "Rebuilt Solution Shaping & Adoption around the theoretical, practical, and actual solution-lineage methodology and propagated the degradation record into Capture 201 and Proposals 201",
     "Completed the nine-course defense growth catalog with Run the Growth System, including captions, structured transcripts, source notes, chapters, and agent endpoints",
     "Expanded the defense growth course corpus with growth execution, account discovery, and solution adoption courses plus machine-readable transcripts and agent endpoints",
-    "Corrected the Proposals 201 opening course-family label and re-certified the deployed video, poster, splice continuity, audio loudness, and file size",
-    "Published five standardized professional courses with captions, structured transcripts, source notes, course manifests, schemas, and per-course agent endpoints"
+    "Corrected the Proposals 201 opening course-family label and re-certified the deployed video, poster, splice continuity, audio loudness, and file size"
   ],
   "event_log": {
     "format": "jsonl",
     "url": "https://www.adamboas.com/changes.jsonl",
-    "count": 19,
-    "latest_event_id": "solution-lineage-methodology",
-    "latest_event_ts": "2026-12-08T16:15:00.000Z"
+    "count": 20,
+    "latest_event_id": "autonomous-mission-engineering-paper",
+    "latest_event_ts": "2026-12-09T01:50:00.000Z"
   },
   "discovery_endpoints": {
     "llms": "https://www.adamboas.com/llms.txt",
