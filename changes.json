@@ -1,20 +1,20 @@
 {
   "site": "https://www.adamboas.com/",
-  "release_version": "v2.6.1",
-  "generated_at": "2026-12-09T01:50:00.000Z",
+  "release_version": "v2.6.2",
+  "generated_at": "2026-12-09T03:30:00.000Z",
   "highlights": [
+    "Opened the Agentic Systems course track with Governed Agentic Systems 101, including custom architecture diagrams, captions, structured transcripts, source notes, and a per-course agent endpoint",
     "Published Autonomous Mission Engineering as a proposed architecture and executable demonstration agenda for turning mission intent and operational feedback into bounded, evidence-supported capability improvement",
     "Rebuilt Solution Shaping & Adoption around the theoretical, practical, and actual solution-lineage methodology and propagated the degradation record into Capture 201 and Proposals 201",
     "Completed the nine-course defense growth catalog with Run the Growth System, including captions, structured transcripts, source notes, chapters, and agent endpoints",
-    "Expanded the defense growth course corpus with growth execution, account discovery, and solution adoption courses plus machine-readable transcripts and agent endpoints",
-    "Corrected the Proposals 201 opening course-family label and re-certified the deployed video, poster, splice continuity, audio loudness, and file size"
+    "Expanded the defense growth course corpus with growth execution, account discovery, and solution adoption courses plus machine-readable transcripts and agent endpoints"
   ],
   "event_log": {
     "format": "jsonl",
     "url": "https://www.adamboas.com/changes.jsonl",
-    "count": 20,
-    "latest_event_id": "autonomous-mission-engineering-paper",
-    "latest_event_ts": "2026-12-09T01:50:00.000Z"
+    "count": 21,
+    "latest_event_id": "governed-agentic-systems-101-course",
+    "latest_event_ts": "2026-12-09T03:30:00.000Z"
   },
   "discovery_endpoints": {
     "llms": "https://www.adamboas.com/llms.txt",

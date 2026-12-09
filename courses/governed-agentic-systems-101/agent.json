@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "course": {
+    "id": "A101",
+    "slug": "governed-agentic-systems-101",
+    "function": {
+      "id": "agentic-systems",
+      "title": "Agentic Systems",
+      "description": "Employ agents as bounded institutional capacity with explicit authority, evidence, and acceptance."
+    },
+    "level": 101,
+    "title": "Governed Agentic Systems 101: Authority, Evidence & Acceptance",
+    "availability": "available",
+    "availability_label": "Available now",
+    "summary": "Learn how to employ agents as bounded institutional capacity by defining work, preserving authority, retaining evidence, and requiring acceptance.",
+    "learner_decision": "Is this work suitable for an agent, and what operating model makes the assignment acceptable?",
+    "inspectable_result": "A governed Work Unit with explicit authority, evidence, acceptance, escalation, suspension, revocation, and retirement conditions.",
+    "entry_requirement": "No prerequisite; familiarity with operational work or enterprise governance is helpful.",
+    "lessons": [
+      "Put employment before automation",
+      "Screen work and reserve human acts",
+      "Define the Work Unit and acceptance states",
+      "Trace authority and bound consequential action",
+      "Connect employment, ACP, CAF, and acceptance",
+      "Design degraded operation, revocation, and retirement",
+      "Measure net capacity before scaling"
+    ],
+    "chapters": [
+      {
+        "index": 1,
+        "title": "Employment before automation",
+        "detail": "Start with institutional purpose, accountable ownership, and acceptance rather than model access.",
+        "startSeconds": 0,
+        "startTime": "00:00"
+      },
+      {
+        "index": 2,
+        "title": "Define governed work",
+        "detail": "Screen suitability, reserve human acts, and specify a bounded Work Unit.",
+        "startSeconds": 281.9,
+        "startTime": "04:41"
+      },
+      {
+        "index": 3,
+        "title": "Preserve authority and bound action",
+        "detail": "Make authority traversable and separate information from permission to act.",
+        "startSeconds": 669.4,
+        "startTime": "11:09"
+      },
+      {
+        "index": 4,
+        "title": "Prove, supervise, and recover",
+        "detail": "Connect ACP, CAF, acceptance, runtime states, exceptions, and revocation.",
+        "startSeconds": 1000.633,
+        "startTime": "16:40"
+      },
+      {
+        "index": 5,
+        "title": "Earn capacity",
+        "detail": "Count operating burden, prove the employment model, and govern a complete Work Unit.",
+        "startSeconds": 1380.5,
+        "startTime": "23:00"
+      }
+    ],
+    "stories": [
+      {
+        "title": "The Agent Finished Work No One Had Authorized",
+        "status": "constructed-teaching-scenario",
+        "description": "A technically completed assignment fails because the institution never established the authority, evidence, receiver, or acceptance path."
+      },
+      {
+        "title": "Policy-impact agent Work Unit",
+        "status": "fictional-case",
+        "description": "A bounded agent traces authoritative sources and drafts an impact brief while people retain interpretation, issuance, waiver, risk acceptance, and official action."
+      }
+    ],
+    "principles": [
+      "A capable model is not institutional capacity.",
+      "Prompts are data, not authority.",
+      "Completion, evidence sufficiency, acceptance, and closure are different states."
+    ],
+    "duration": "31:04",
+    "duration_seconds": 1864.365,
+    "scene_count": 27,
+    "published_at": "2026-12-08",
+    "url": "https://www.adamboas.com/courses/governed-agentic-systems-101/",
+    "agent_url": "https://www.adamboas.com/courses/governed-agentic-systems-101/agent.json",
+    "resources": {
+      "video": "https://www.adamboas.com/media/courses/governed-agentic-systems-101/course.mp4",
+      "captions_webvtt": "https://www.adamboas.com/media/courses/governed-agentic-systems-101/course.vtt",
+      "poster": "https://www.adamboas.com/media/courses/governed-agentic-systems-101/poster.png",
+      "transcript_text": "https://www.adamboas.com/files/courses/governed-agentic-systems-101/transcript.txt",
+      "transcript_markdown": "https://www.adamboas.com/files/courses/governed-agentic-systems-101/transcript.md",
+      "transcript_json": "https://www.adamboas.com/files/courses/governed-agentic-systems-101/transcript.json",
+      "source_notes": "https://www.adamboas.com/files/courses/governed-agentic-systems-101/source-notes.md"
+    },
+    "source_posture": {
+      "method": "Public doctrine and original AdamBoas.com interpretation",
+      "practice": "Explicitly labeled composites and fictional teaching cases",
+      "excludes": [
+        "employer training",
+        "live pursuit facts",
+        "customer information",
+        "restricted competitive information",
+        "organization-specific authorities"
+      ]
+    }
+  }
+}
