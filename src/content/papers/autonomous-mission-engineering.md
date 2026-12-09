@@ -2,7 +2,8 @@
 title: "Autonomous Mission Engineering: Turning Intent and Feedback Into Capability"
 description: "A proposed architecture for continuously translating mission intent and operational feedback into evidence-supported software capability within established authority."
 date: 2026-12-08T17:00:00-05:00
-status: draft
+status: published
+pdfPath: /papers/autonomous-mission-engineering.pdf
 tags:
   - autonomous-mission-engineering
   - mission-software
@@ -112,6 +113,8 @@ When the evidence supports a technical change, the system opens or updates a Wor
 
 The router matters because autonomy can otherwise turn every anomaly into code churn. The fastest response is not always a new release. The right response is the one supported by the mission objective, current evidence, and established authority.
 
+The routing decision is itself a governed decision. It should preserve the observation, applicable operating state, evidence freshness, candidate dispositions, confidence, and the identity of the actor or rule that selected the path. When classification is uncertain, evidence is stale, or two paths conflict, the default disposition should be **investigate, hold, or escalate**. Uncertainty is not authority to change the capability.
+
 ## Establish an Authority to Iterate
 
 Traditional approval systems often treat every release as a separate event. Fully unconstrained autonomy takes the opposite error and treats repeated change as self-authorizing. Autonomous Mission Engineering needs a middle path: an explicit **Authority to Iterate**.
@@ -129,7 +132,9 @@ Authority to Iterate is a bounded grant to repeat a class of engineering changes
 - suspension, revocation, and expiration conditions; and
 - the observations that require reassessment of the envelope itself.
 
-The authority can support meaningful autonomy. An agent team may investigate a defect, develop alternatives, modify an approved component, run required tests, assemble a release candidate, and request deployment without seeking a new decision at every internal step. A release may even proceed automatically when the change class, evidence, target, and consequence all remain inside an explicitly approved envelope.
+The authority can support meaningful autonomy. An agent team may investigate a defect, develop alternatives, modify an approved component, run required tests, assemble a release candidate, and request deployment without seeking a new decision at every internal step.
+
+Automatic release should be limited to explicitly preauthorized change classes with bounded consequences, valid evidence, a known target environment, tested rollback behavior, and no unresolved exception requiring a reserved decision. A higher-consequence release, an irreversible effect, a material expansion of access, or a change whose evidence no longer applies should return to an accountable human decision. The existence of an Authority to Iterate does not make every iteration eligible for automatic deployment.
 
 But some changes are not iterations inside the envelope. A change to the mission objective, permissions, acceptance criteria, consequence threshold, target environment, or Authority to Iterate is a change to the governing decision. It must return to the accountable owner or other proper authority.
 
@@ -180,6 +185,14 @@ This matters for engineering quality as much as security. When a release behaves
 
 The producing agent's explanation can help a reviewer understand the work. It is not independent evidence that the work is correct.
 
+### Define Independence Operationally
+
+Independent evaluation is not achieved by assigning a second prompt to the same actor inside the same policy domain. Independence should be proportionate to consequence and expressed through controls that the producer cannot rewrite or bypass.
+
+For consequential changes, the producing, evaluating, deploying, and accepting functions should use separate identities and explicit role assignments. Evaluation should run through separately controlled pipelines or policy domains, use protected test definitions and evidence stores, and preserve who selected the method, environment, and acceptance threshold. Deployment authority should remain distinct from artifact production. Acceptance should remain with the role authorized to decide whether the evidence is sufficient for the intended use.
+
+Lower-consequence changes may share infrastructure when compensating controls preserve separation. Higher-consequence changes may require organizationally independent evaluation, government-controlled evidence, or a new accountable decision. The required degree of independence belongs in the Authority to Iterate and the release profile, not in an informal assumption.
+
 ## Make Release Evidence Concrete
 
 CAF already describes evidence-first releases. ACP provides substantial identity, lineage, supply-chain, and execution controls. Autonomous Mission Engineering needs an implementation component that assembles the release decision around the exact candidate capability.
@@ -215,6 +228,61 @@ The common core is necessary but insufficient. Mission extensions should add the
 - operational measures that determine whether the release actually helped.
 
 The profile should be generated as part of engineering, not assembled manually after the release is complete. Evidence must resolve to the exact artifact, configuration, data, model, test, and environment it supports. If those conditions change, the profile should identify which claims remain reusable and which require new evidence.
+
+### Illustrative Machine-Readable Profile
+
+The following abbreviated example shows the level of specificity required. It is illustrative, not a proposed final schema.
+
+```json
+{
+  "profile_version": "0.1-proposed",
+  "release": {
+    "id": "maintenance-routing/2.3.1+build.184",
+    "source_sha256": "5d9f...b821",
+    "artifact_sha256": "a118...7c0e",
+    "baseline_delta": "queue reconciliation and staleness labeling",
+    "target": "site-alpha/canary",
+    "authority_to_iterate": "ati-maint-routing-v4"
+  },
+  "production": {
+    "producer_identity": "npe:engineering-agent-team-7",
+    "model": "approved-model/version-identifier",
+    "toolchain": "factory-baseline-2026.12",
+    "sbom": "evidence://sbom/2.3.1",
+    "build_attestation": "evidence://build/184"
+  },
+  "claims": [
+    {
+      "requirement": "REQ-DIL-014",
+      "claim": "holds recommendations when inventory age exceeds the approved threshold",
+      "evidence": ["evidence://test/replay-882", "evidence://test/integration-410"],
+      "valid_when": ["interface=v3", "staleness_threshold=15m", "site=alpha"],
+      "invalidated_by": ["interface change", "threshold change", "target-environment change"]
+    }
+  ],
+  "exceptions": [
+    {
+      "id": "EX-019",
+      "limitation": "manual reconciliation workload not established beyond four-hour outages",
+      "owner": "role:product-owner",
+      "decision": "permit one-site canary",
+      "accepting_authority": "role:logistics-release-authority",
+      "expires": "2027-01-31"
+    }
+  ],
+  "deployment": {
+    "state": "approved-canary",
+    "rollback": "release:2.2.6",
+    "stop_conditions": ["duplicate recommendation", "rollback unavailable", "evidence invalidated"]
+  },
+  "reuse": {
+    "permitted_for": ["site-alpha/canary"],
+    "requires_reassessment_for": ["other site", "new interface", "new model", "new authority envelope"]
+  }
+}
+```
+
+The identifiers in a production profile should resolve to protected records. The profile should be signed or otherwise integrity-protected, and its claims should be invalidated automatically when a referenced artifact, environment, interface, model, policy bundle, or assumption changes.
 
 ## Connect the Profile to DoWI 8430.01
 
@@ -282,6 +350,19 @@ The cycle continues.
 
 Autonomous Mission Engineering does not remove the hard parts of mission engineering. It makes them harder to hide.
 
+### Threats to the Learning Loop
+
+The same feedback and automation that make repeated improvement possible create attack and failure paths that must be designed explicitly.
+
+| Threat | Required response |
+|---|---|
+| **Poisoned feedback or compromised telemetry** | Preserve source identity and provenance; compare independent observations; quarantine suspicious inputs; prevent a single untrusted signal from authorizing a change. |
+| **Malicious or compromised dependencies** | Require trusted sources, composition evidence, provenance, attestations, isolation, and policy-enforced promotion. |
+| **Evaluator capture** | Separate producer and evaluator identities, protected tests, evidence ownership, and acceptance authority; prevent the producer from changing the threshold it must satisfy. |
+| **Permission drift** | Continuously compare effective permissions to the approved envelope; suspend work when identity, delegation, tool, data, or environment scope changes. |
+| **Unsafe rollback** | Test rollback as an operational capability; record state and data compatibility; stop automated release when the recovery path is unavailable or unproven. |
+| **Evidence tampering or replay** | Bind evidence to the exact artifact, environment, time, policy, and actor; integrity-protect records; reject stale or context-mismatched evidence. |
+
 ### Incomplete Mission Models
 
 If the enterprise cannot state the outcome, operating assumptions, or relevant constraints, the system may optimize a proxy. Autonomy can accelerate the wrong objective with impressive consistency.
@@ -317,10 +398,30 @@ This paper makes three kinds of claims, and they should not be confused.
 | Claim type | Status in this paper |
 |---|---|
 | **Architectural requirements** | Autonomous Mission Engineering, Authority to Iterate, and the Software Release Evidence Profile are proposed design requirements. They describe what the system should do. |
+| **Illustrative implementation patterns** | The stimulus router, profile fields, separation controls, state transitions, and event flows are candidate patterns. Implementations may differ if they preserve the required behavior and evidence. |
 | **Illustrative behavior** | The distributed maintenance-support scenario shows how the proposed functions could interact. It is not an operational report. |
 | **Demonstrated results** | None are claimed. This paper does not report a demonstrated government implementation, an adopted government standard, or an endorsement by the people and organizations whose implementation concerns motivate the work. |
 
 ACP-RA and CAF-RA are also proposed reference architectures. The Agentic Information Enterprise is a proposed operating concept. DoWI 8430.01 and Executive Order 14434 are governing sources within their scope. Where this paper interprets how those sources could be implemented, that interpretation is mine.
+
+## From Architecture to an Implementation Profile
+
+This paper is sufficient to commission a bounded demonstration. It is not a complete build specification. An engineering team should convert the architecture into an **Autonomous Mission Engineering Implementation Profile** for its environment.
+
+At minimum, that profile should define:
+
+- logical components, accountable owners, trust boundaries, and target environments;
+- event and API contracts among the stimulus router, engineering loop, ACP, CAF, deployment services, and institutional acceptance;
+- Work Unit, Authority to Iterate, candidate, decision, and release-evidence schemas;
+- change classes, consequence tiers, reserved decisions, and eligibility rules for automatic release;
+- runtime states for investigation, hold, degraded operation, evaluation, deployment, rollback, revocation, and retirement;
+- evidence-validity and invalidation rules, including environment and assumption changes;
+- producer, evaluator, deployer, and accepting-authority separation controls;
+- classification, cross-domain, data-rights, safety, and physical-system boundaries;
+- minimum evidence gates and conformance tests; and
+- demonstration staffing, baseline measures, environments, schedule, and ownership.
+
+Implementation should progress in stages. Start with assisted impact analysis and evidence assembly while people retain selection and release decisions. Advance to bounded autonomous engineering inside approved Work Units. Permit bounded autonomous release only after the organization has demonstrated reliable routing, independently controlled evaluation, enforceable authority, valid rollback, and sustained operational observation. Maturity is demonstrated by accepted mission improvement with controlled burden, not by the number of tasks delegated to agents.
 
 ## A Concrete Demonstration Requirement
 

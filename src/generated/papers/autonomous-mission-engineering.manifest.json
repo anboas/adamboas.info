@@ -1,0 +1,18 @@
+{
+  "artifacts": {
+    "html": {
+      "path": "build/autonomous-mission-engineering/paper.html",
+      "sha256": "c9974db57c441041531e1e609368c26da3855d2fd25af2e528d4ad11582b900d"
+    },
+    "pdf": {
+      "path": "build/autonomous-mission-engineering/paper.pdf",
+      "sha256": "ef6e0660ba4d469b424597e14a29674e0a9794e9b8bf8f87cb0e885863941104"
+    }
+  },
+  "kind": "paper",
+  "slug": "autonomous-mission-engineering",
+  "source": {
+    "repo": "anboas/Whitepaper",
+    "sha": "7c888dc92acc1a4b61c9b55b06bc9b23ed1600b6"
+  }
+}

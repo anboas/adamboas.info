@@ -3,6 +3,35 @@ import { test, expect } from '@playwright/test';
 const BASE = process.env.SITE_BASE ?? 'https://www.adamboas.com';
 
 test.describe('writing controls regression', () => {
+	test('Autonomous Mission Engineering publishes canonical HTML, PDF, and mobile layout', async ({ page }) => {
+		await page.setViewportSize({ width: 390, height: 844 });
+
+		await page.goto(`${BASE}/writing/`, { waitUntil: 'networkidle' });
+		await expect(page.locator('a[href="/writing/autonomous-mission-engineering/"]').first()).toBeVisible();
+
+		const response = await page.goto(`${BASE}/writing/autonomous-mission-engineering/`, {
+			waitUntil: 'networkidle',
+		});
+		expect(response?.ok()).toBeTruthy();
+		await expect(page.locator('h1')).toHaveText(
+			'Autonomous Mission Engineering: Turning Intent and Feedback Into Capability',
+		);
+		await expect(page.locator('#route-the-stimulus-before-changing-the-capability')).toBeVisible();
+		await expect(page.locator('#illustrative-machine-readable-profile')).toBeVisible();
+		await expect(page.locator('#from-architecture-to-an-implementation-profile')).toBeVisible();
+		await expect(page.locator('#a-concrete-demonstration-requirement')).toBeVisible();
+		await expect(page.locator('a[href="/papers/autonomous-mission-engineering.pdf"]')).toBeVisible();
+
+		const pdf = await page.request.get(`${BASE}/papers/autonomous-mission-engineering.pdf`);
+		expect(pdf.ok()).toBeTruthy();
+		expect(pdf.headers()['content-type']).toContain('application/pdf');
+
+		const overflow = await page.evaluate(
+			() => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+		);
+		expect(overflow).toBeLessThanOrEqual(1);
+	});
+
 	test('capacity paper publishes its canonical HTML, PDF, and mobile layout', async ({ page }) => {
 		await page.setViewportSize({ width: 390, height: 844 });
 
