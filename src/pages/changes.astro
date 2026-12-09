@@ -29,6 +29,32 @@ type TopicGroup = {
 
 const releases: Release[] = [
 	{
+		version: 'v2.6.2',
+		date: '2026-12-08',
+		title: 'Governed Agentic Systems 101 published',
+		summary:
+			'Opened the Agentic Systems course track with a substantial course on authority, evidence, acceptance, runtime governance, and institutional capacity.',
+		impact:
+			'Technical and enterprise leaders now have a complete operating model for deciding what work agents may perform and how that work is governed, evidenced, accepted, constrained, revoked, or retired.',
+		current: true,
+		tags: ['courses', 'agentic-systems', 'governance', 'authority', 'assurance', 'release'],
+		groups: [
+			{
+				kind: 'Added',
+				items: [
+					'Published Governed Agentic Systems 101 with 27 scenes, five chapters, custom animated architecture diagrams, and an applied governed Work Unit capstone.',
+					'Added captions, TXT/Markdown/JSON transcripts, source notes, chapter metadata, catalog and manifest entries, and a per-course agent endpoint.',
+				],
+			},
+			{
+				kind: 'Changed',
+				items: ['Expanded the course catalog from defense growth into a second, clearly labeled Agentic Systems track.'],
+			},
+			{ kind: 'Improved', items: [] },
+			{ kind: 'Fixed', items: [] },
+		],
+	},
+	{
 		version: 'v2.6.1',
 		date: '2026-12-08',
 		title: 'Autonomous Mission Engineering published',
@@ -36,7 +62,7 @@ const releases: Release[] = [
 			'Published the proposed Autonomous Mission Engineering architecture and executable demonstration agenda with certified PDF, generated HTML, and machine-verifiable provenance.',
 		impact:
 			'Software-engineering, acquisition, and enterprise teams now have an actionable architecture for turning mission intent and operational feedback into bounded, evidence-supported capability improvements.',
-		current: true,
+		current: false,
 		tags: ['writing', 'paper', 'autonomy', 'mission-engineering', 'assurance', 'release'],
 		groups: [
 			{

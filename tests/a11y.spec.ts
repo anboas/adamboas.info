@@ -12,6 +12,7 @@ const pages = [
 	'/writing/capacity-to-absorb-change/',
 	'/courses/',
 	'/courses/proposals-101/',
+	'/courses/governed-agentic-systems-101/',
 	'/speaking/',
 	'/profile/',
 	'/capabilities/',
