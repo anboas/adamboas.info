@@ -6,7 +6,7 @@ test.describe('Defense growth course catalog', () => {
 	test('shows the concise complete defense growth catalog', async ({ page }) => {
 		await page.goto(`${BASE}/courses/`, { waitUntil: 'networkidle' });
 
-		await expect(page.getByRole('heading', { level: 1 })).toHaveText('Defense Growth Courses');
+		await expect(page.getByRole('heading', { level: 1 })).toHaveText('Courses');
 		await expect(page.getByText('Capture 101: Qualify & Position')).toBeVisible();
 		await expect(page.getByText('Capture 201: Lead the Pursuit')).toBeVisible();
 		await expect(page.getByText('Proposals 101: Competitive Edition')).toBeVisible();
@@ -20,6 +20,7 @@ test.describe('Defense growth course catalog', () => {
 			page.getByText('Solution Shaping & Adoption: Build the Path to Mission Use', { exact: true }),
 		).toBeVisible();
 		await expect(page.getByText('Run the Growth System')).toBeVisible();
+		await expect(page.getByText('Governed Agentic Systems 101: Authority, Evidence & Acceptance')).toBeVisible();
 		await expect(page.getByRole('heading', { name: 'The rest of the growth system' })).toHaveCount(0);
 		await expect(page.getByText('Field School')).toHaveCount(0);
 		for (const slug of [
@@ -32,6 +33,7 @@ test.describe('Defense growth course catalog', () => {
 			'discovery-account-campaigns',
 			'solution-shaping-adoption',
 			'run-growth-system',
+			'governed-agentic-systems-101',
 		]) {
 			await expect(page.locator(`a[href$="/courses/${slug}/"]`)).toHaveCount(1);
 		}

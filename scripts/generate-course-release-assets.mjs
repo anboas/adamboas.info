@@ -209,6 +209,31 @@ const releases = [
 		],
 		captionFixes: [],
 	},
+	{
+		id: 'A101',
+		slug: 'governed-agentic-systems-101',
+		title: 'Governed Agentic Systems 101: Authority, Evidence & Acceptance',
+		data: path.join(sharedSource, 'agenticSystemsData.ts'),
+		durations: path.join(sharedSource, 'agenticSystemsDurations.ts'),
+		video: path.join(
+			artifactRoot,
+			'artifacts/governed-agentic-systems-101/output/Governed-Agentic-Systems-101-Web.mp4',
+		),
+		captions: path.join(artifactRoot, 'artifacts/governed-agentic-systems-101/output/Governed-Agentic-Systems-101.vtt'),
+		sourceNotes: path.join(artifactRoot, 'artifacts/governed-agentic-systems-101/output/SOURCE-NOTES.md'),
+		chapterStarts: [901, 906, 911, 916, 922],
+		chapterTitles: [
+			'Employment before automation',
+			'Define governed work',
+			'Preserve authority and bound action',
+			'Prove, supervise, and recover',
+			'Earn capacity',
+		],
+		captionFixes: [],
+		audioBitrate: '64k',
+		audioFilter: 'alimiter=limit=0.58:attack=5:release=50:level=false',
+		posterSecond: 10,
+	},
 ];
 
 function ensureFile(filePath) {
@@ -335,7 +360,15 @@ function writeTranscript(release, scenes, chapters, destination) {
 	);
 }
 
-for (const release of releases) {
+const selectedReleases = process.env.COURSE_RELEASE_SLUG
+	? releases.filter((release) => release.slug === process.env.COURSE_RELEASE_SLUG)
+	: releases;
+
+if (process.env.COURSE_RELEASE_SLUG && selectedReleases.length === 0) {
+	throw new Error(`Unknown COURSE_RELEASE_SLUG: ${process.env.COURSE_RELEASE_SLUG}`);
+}
+
+for (const release of selectedReleases) {
 	for (const filePath of [release.data, release.durations, release.video, release.captions, release.sourceNotes]) {
 		ensureFile(filePath);
 	}
@@ -357,7 +390,37 @@ for (const release of releases) {
 	fs.mkdirSync(mediaDestination, { recursive: true });
 	fs.mkdirSync(fileDestination, { recursive: true });
 
-	fs.copyFileSync(release.video, path.join(mediaDestination, 'course.mp4'));
+	const releasedVideo = path.join(mediaDestination, 'course.mp4');
+	if (release.audioBitrate) {
+		execFileSync('ffmpeg', [
+			'-hide_banner',
+			'-loglevel',
+			'error',
+			'-y',
+			'-i',
+			release.video,
+			'-map',
+			'0:v:0',
+			'-map',
+			'0:a:0',
+			'-c:v',
+			'copy',
+			...(release.audioFilter ? ['-af', release.audioFilter] : []),
+			'-c:a',
+			'aac',
+			'-b:a',
+			release.audioBitrate,
+			'-ar',
+			'48000',
+			'-ac',
+			'2',
+			'-movflags',
+			'+faststart',
+			releasedVideo,
+		]);
+	} else {
+		fs.copyFileSync(release.video, releasedVideo);
+	}
 	fs.writeFileSync(
 		path.join(mediaDestination, 'course.vtt'),
 		correctedCaptions(release.captions, release.captionFixes),
@@ -372,7 +435,7 @@ for (const release of releases) {
 		'error',
 		'-y',
 		'-ss',
-		'3',
+		String(release.posterSecond ?? 3),
 		'-i',
 		release.video,
 		'-frames:v',

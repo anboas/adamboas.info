@@ -19,6 +19,11 @@ const released = [
 		scenes: '19 scenes',
 	},
 	{ slug: 'run-growth-system', title: 'Run the Growth System', scenes: '19 scenes' },
+	{
+		slug: 'governed-agentic-systems-101',
+		title: 'Governed Agentic Systems 101: Authority, Evidence & Acceptance',
+		scenes: '27 scenes',
+	},
 ];
 
 test.describe('Agent-ready course release', () => {
@@ -51,11 +56,11 @@ test.describe('Agent-ready course release', () => {
 		const manifestResponse = await request.get(`${BASE}/courses/manifest.json`);
 		expect(manifestResponse.ok()).toBeTruthy();
 		const manifest = await manifestResponse.json();
-		expect(manifest.count).toBe(9);
-		expect(manifest.available_count).toBe(9);
+		expect(manifest.count).toBe(10);
+		expect(manifest.available_count).toBe(10);
 		expect(
 			manifest.courses.filter((course: { availability: string }) => course.availability === 'available'),
-		).toHaveLength(9);
+		).toHaveLength(10);
 
 		for (const path of [
 			'/courses/agent.json',

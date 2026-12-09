@@ -10,6 +10,7 @@ const smokeRoutes = [
 	'/writing/acp-ra/',
 	'/courses/',
 	'/courses/proposals-101/',
+	'/courses/governed-agentic-systems-101/',
 	'/events/',
 	'/events/sources/',
 	'/capabilities/defense-technology-strategy/',

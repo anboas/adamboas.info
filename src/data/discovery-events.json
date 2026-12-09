@@ -201,5 +201,17 @@
 			"/papers/autonomous-mission-engineering.pdf",
 			"/writing/manifest.json"
 		]
+	},
+	{
+		"id": "governed-agentic-systems-101-course",
+		"ts": "2026-12-09T03:30:00.000Z",
+		"type": "release",
+		"release": "v2.6.2",
+		"summary": "Opened the Agentic Systems course track with Governed Agentic Systems 101, including custom architecture diagrams, captions, structured transcripts, source notes, and a per-course agent endpoint",
+		"links": [
+			"/courses/governed-agentic-systems-101/",
+			"/courses/",
+			"/courses/manifest.json"
+		]
 	}
 ]

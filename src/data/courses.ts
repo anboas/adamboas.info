@@ -6,7 +6,8 @@ export type CourseFunctionId =
 	| 'growth-strategy'
 	| 'markets-accounts'
 	| 'solutions-transition'
-	| 'growth-operations';
+	| 'growth-operations'
+	| 'agentic-systems';
 
 export interface CourseFunction {
 	id: CourseFunctionId;
@@ -101,6 +102,12 @@ export const courseFunctions: CourseFunction[] = [
 		title: 'Growth Operations',
 		description: 'Make portfolio evidence, capacity, decisions, and organizational learning inspectable.',
 		order: 6,
+	},
+	{
+		id: 'agentic-systems',
+		title: 'Agentic Systems',
+		description: 'Employ agents as bounded institutional capacity with explicit authority, evidence, and acceptance.',
+		order: 7,
 	},
 ];
 
@@ -914,6 +921,100 @@ export const courses: CourseRecord[] = [
 			transcriptMarkdownPath: '/files/courses/run-growth-system/transcript.md',
 			transcriptJsonPath: '/files/courses/run-growth-system/transcript.json',
 			sourceNotesPath: '/files/courses/run-growth-system/source-notes.md',
+		},
+	},
+	{
+		id: 'A101',
+		slug: 'governed-agentic-systems-101',
+		functionId: 'agentic-systems',
+		level: 101,
+		title: 'Governed Agentic Systems 101: Authority, Evidence & Acceptance',
+		availability: 'available',
+		summary:
+			'Learn how to employ agents as bounded institutional capacity by defining work, preserving authority, retaining evidence, and requiring acceptance.',
+		decision: 'Is this work suitable for an agent, and what operating model makes the assignment acceptable?',
+		workProduct:
+			'A governed Work Unit with explicit authority, evidence, acceptance, escalation, suspension, revocation, and retirement conditions.',
+		entry: 'No prerequisite; familiarity with operational work or enterprise governance is helpful.',
+		lessons: [
+			'Put employment before automation',
+			'Screen work and reserve human acts',
+			'Define the Work Unit and acceptance states',
+			'Trace authority and bound consequential action',
+			'Connect employment, ACP, CAF, and acceptance',
+			'Design degraded operation, revocation, and retirement',
+			'Measure net capacity before scaling',
+		],
+		storyTitle: 'The Agent Finished Work No One Had Authorized',
+		duration: '31:04',
+		durationSeconds: 1864.365,
+		sceneCount: 27,
+		publicPath: '/courses/governed-agentic-systems-101/',
+		publishedAt: '2026-12-08',
+		chapters: [
+			{
+				index: 1,
+				title: 'Employment before automation',
+				detail: 'Start with institutional purpose, accountable ownership, and acceptance rather than model access.',
+				startSeconds: 0,
+				startTime: '00:00',
+			},
+			{
+				index: 2,
+				title: 'Define governed work',
+				detail: 'Screen suitability, reserve human acts, and specify a bounded Work Unit.',
+				startSeconds: 281.9,
+				startTime: '04:41',
+			},
+			{
+				index: 3,
+				title: 'Preserve authority and bound action',
+				detail: 'Make authority traversable and separate information from permission to act.',
+				startSeconds: 669.4,
+				startTime: '11:09',
+			},
+			{
+				index: 4,
+				title: 'Prove, supervise, and recover',
+				detail: 'Connect ACP, CAF, acceptance, runtime states, exceptions, and revocation.',
+				startSeconds: 1000.633,
+				startTime: '16:40',
+			},
+			{
+				index: 5,
+				title: 'Earn capacity',
+				detail: 'Count operating burden, prove the employment model, and govern a complete Work Unit.',
+				startSeconds: 1380.5,
+				startTime: '23:00',
+			},
+		],
+		stories: [
+			{
+				title: 'The Agent Finished Work No One Had Authorized',
+				status: 'constructed-teaching-scenario',
+				description:
+					'A technically completed assignment fails because the institution never established the authority, evidence, receiver, or acceptance path.',
+			},
+			{
+				title: 'Policy-impact agent Work Unit',
+				status: 'fictional-case',
+				description:
+					'A bounded agent traces authoritative sources and drafts an impact brief while people retain interpretation, issuance, waiver, risk acceptance, and official action.',
+			},
+		],
+		principles: [
+			'A capable model is not institutional capacity.',
+			'Prompts are data, not authority.',
+			'Completion, evidence sufficiency, acceptance, and closure are different states.',
+		],
+		resources: {
+			videoPath: '/media/courses/governed-agentic-systems-101/course.mp4',
+			captionsPath: '/media/courses/governed-agentic-systems-101/course.vtt',
+			posterPath: '/media/courses/governed-agentic-systems-101/poster.png',
+			transcriptTextPath: '/files/courses/governed-agentic-systems-101/transcript.txt',
+			transcriptMarkdownPath: '/files/courses/governed-agentic-systems-101/transcript.md',
+			transcriptJsonPath: '/files/courses/governed-agentic-systems-101/transcript.json',
+			sourceNotesPath: '/files/courses/governed-agentic-systems-101/source-notes.md',
 		},
 	},
 ];
