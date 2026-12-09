@@ -189,5 +189,17 @@
 			"/courses/proposals-201/",
 			"/courses/manifest.json"
 		]
+	},
+	{
+		"id": "autonomous-mission-engineering-paper",
+		"ts": "2026-12-09T01:50:00.000Z",
+		"type": "release",
+		"release": "v2.6.1",
+		"summary": "Published Autonomous Mission Engineering as a proposed architecture and executable demonstration agenda for turning mission intent and operational feedback into bounded, evidence-supported capability improvement",
+		"links": [
+			"/writing/autonomous-mission-engineering/",
+			"/papers/autonomous-mission-engineering.pdf",
+			"/writing/manifest.json"
+		]
 	}
 ]

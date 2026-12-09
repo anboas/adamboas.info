@@ -29,13 +29,41 @@ type TopicGroup = {
 
 const releases: Release[] = [
 	{
+		version: 'v2.6.1',
+		date: '2026-12-08',
+		title: 'Autonomous Mission Engineering published',
+		summary:
+			'Published the proposed Autonomous Mission Engineering architecture and executable demonstration agenda with certified PDF, generated HTML, and machine-verifiable provenance.',
+		impact:
+			'Software-engineering, acquisition, and enterprise teams now have an actionable architecture for turning mission intent and operational feedback into bounded, evidence-supported capability improvements.',
+		current: true,
+		tags: ['writing', 'paper', 'autonomy', 'mission-engineering', 'assurance', 'release'],
+		groups: [
+			{
+				kind: 'Added',
+				items: [
+					'Published the Autonomous Mission Engineering paper with an architecture diagram, worked mission-support scenario, and concrete Software Release Evidence Profile.',
+					'Added the paper to writing discovery, sitemap, social-card generation, and machine-readable writing endpoints.',
+				],
+			},
+			{
+				kind: 'Improved',
+				items: [
+					'Defined stimulus-router failure behavior, automatic-release limits, operational independence, a compact threat model, and the follow-on implementation profile required to build the architecture.',
+				],
+			},
+			{ kind: 'Changed', items: [] },
+			{ kind: 'Fixed', items: [] },
+		],
+	},
+	{
 		version: 'v2.5.5',
 		date: '2026-08-12',
 		title: 'Resume role descriptions restored',
 		summary: 'Restored one concise sentence below each resume experience entry and regenerated Notes PDFs from the memo-style LaTeX path.',
 		impact:
 			'The resume keeps its compact one-page scan while each role has enough context, and Note PDFs no longer include browser print headers that cut into the memo-style document header.',
-		current: true,
+		current: false,
 		tags: ['resume', 'pdf', 'writing', 'notes', 'fix'],
 		groups: [
 			{
