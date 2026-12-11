@@ -31,7 +31,8 @@ const homepageWriting = [
 		title: w.data.title,
 		description: w.data.summary,
 		tags: w.data.tags ?? [],
-		hasAudio: Boolean(w.data.audioPath),
+		hasPodcast: Boolean(w.data.podcastPath),
+		hasNarration: Boolean(w.data.narrationPath),
 		date: w.data.date,
 	})),
 	...papers.map((p) => ({
@@ -40,7 +41,8 @@ const homepageWriting = [
 		title: p.data.title,
 		description: p.data.description,
 		tags: p.data.tags ?? [],
-		hasAudio: Boolean(p.data.audioPath),
+		hasPodcast: Boolean(p.data.podcastPath),
+		hasNarration: Boolean(p.data.narrationPath),
 		date: p.data.date,
 	})),
 ]

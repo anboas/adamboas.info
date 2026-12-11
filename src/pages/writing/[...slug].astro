@@ -17,6 +17,7 @@ import { contactMailto } from '../../config/site';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { getPdfMeta } from '../../utils/pdfMeta';
+import { getWritingAudioTracks } from '../../utils/writingAudio';
 
 async function tryReadGeneratedHtml(kind: 'papers' | 'memos' | 'notes', slug: string) {
 	try {
@@ -109,6 +110,7 @@ let currentPublishedIso: string | undefined;
 let currentModifiedIso: string | undefined;
 let currentReadMinutes: number | null = null;
 let currentAdditionalSchemaType: 'Report' | null = null;
+let currentAudioTracks: ReturnType<typeof getWritingAudioTracks> = [];
 
 let paper: any = null;
 let paperGeneratedHtml: string | null = null;
@@ -206,6 +208,7 @@ if (kind === 'paper') {
 	const paperTextSource = paperGeneratedHtml ? stripHtml(paperGeneratedHtml) : String(paper.body ?? '');
 	currentReadMinutes = estimateReadMinutes(paperTextSource);
 	if (paper.data.pdfPath) pdfInfo = await getPdfMeta(paper.data.pdfPath);
+	currentAudioTracks = getWritingAudioTracks(paper.data);
 } else {
 	const writingItems = await getCollection('writing');
 	writingItem = writingItems.find((w) => w.id === id);
@@ -231,11 +234,27 @@ if (kind === 'paper') {
 	const writingTextSource = writingGeneratedHtml ? stripHtml(writingGeneratedHtml) : String(writingItem.body ?? '');
 	currentReadMinutes = estimateReadMinutes(writingTextSource);
 	if (writingItem.data.pdfPath) writingPdfInfo = await getPdfMeta(writingItem.data.pdfPath);
+	currentAudioTracks = getWritingAudioTracks(writingItem.data);
 }
 
 const currentUrl = absoluteUrl(`/writing/${currentSlugForSchema}/`);
 const homeUrl = absoluteUrl('/');
 const writingUrl = absoluteUrl('/writing/');
+const audioObjects = currentAudioTracks.map((track) => ({
+	'@type': 'AudioObject',
+	name: `${currentTitleForSchema} — ${track.label}`,
+	description: track.description,
+	contentUrl: absoluteUrl(track.path),
+	encodingFormat: 'audio/mp4',
+	duration: track.durationSeconds ? `PT${Math.round(track.durationSeconds)}S` : undefined,
+	creator: track.voice ? { '@type': 'Person', name: track.voice } : undefined,
+	additionalProperty: [
+		{ '@type': 'PropertyValue', name: 'audioKind', value: track.kind },
+		...(track.syntheticVoice === undefined
+			? []
+			: [{ '@type': 'PropertyValue', name: 'syntheticVoice', value: String(track.syntheticVoice) }]),
+	],
+}));
 ---
 
 <SiteLayout title={title} description={description} image={pageImage}>
@@ -260,6 +279,7 @@ const writingUrl = absoluteUrl('/writing/');
 			description: currentDescriptionForSchema || undefined,
 			image: new URL(withBase(pageImage), Astro.site).toString(),
 			timeRequired: currentReadMinutes ? `PT${currentReadMinutes}M` : undefined,
+			associatedMedia: audioObjects.length ? audioObjects : undefined,
 		})}
 	/>
 	<script
@@ -358,14 +378,20 @@ const writingUrl = absoluteUrl('/writing/');
 										<PageViewsChip pathname={withBase(`/writing/${paper.id}/`)} />
 									</div>
 								)}
-								{paper.data.audioPath && (
-									<WritingAudioPlayer
-										audioPath={paper.data.audioPath}
-										title={paper.data.title}
-										slug={paper.id}
-										kind="paper"
-									/>
-								)}
+								{currentAudioTracks.length ? (
+									<div class={`mt-5 grid gap-3 ${currentAudioTracks.length > 1 ? 'lg:grid-cols-2' : ''}`}>
+										{currentAudioTracks.map((track) => (
+											<WritingAudioPlayer
+												audioPath={track.path}
+												audioKind={track.kind}
+												durationSeconds={track.durationSeconds}
+												title={paper.data.title}
+												slug={paper.id}
+												kind="paper"
+											/>
+										))}
+									</div>
+								) : null}
 							</div>
 						</header>
 
@@ -515,14 +541,20 @@ const writingUrl = absoluteUrl('/writing/');
 										<PageViewsChip pathname={withBase(`/writing/${writingItem.id.split('/').pop()}/`)} />
 									</div>
 								)}
-								{writingItem.data.audioPath && (
-									<WritingAudioPlayer
-										audioPath={writingItem.data.audioPath}
-										title={writingItem.data.title}
-										slug={writingItem.id.split('/').pop() ?? ''}
-										kind={writingItem.data.type}
-									/>
-								)}
+								{currentAudioTracks.length ? (
+									<div class={`mt-5 grid gap-3 ${currentAudioTracks.length > 1 ? 'lg:grid-cols-2' : ''}`}>
+										{currentAudioTracks.map((track) => (
+											<WritingAudioPlayer
+												audioPath={track.path}
+												audioKind={track.kind}
+												durationSeconds={track.durationSeconds}
+												title={writingItem.data.title}
+												slug={writingItem.id.split('/').pop() ?? ''}
+												kind={writingItem.data.type}
+											/>
+										))}
+									</div>
+								) : null}
 							</div>
 						</header>
 
