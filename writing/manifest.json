@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.1",
-  "generated_at": "2026-12-11T22:15:00.579Z",
+  "schema_version": "1.2",
+  "generated_at": "2026-12-11T22:43:32.777Z",
   "count": 15,
   "entries": [
     {
@@ -114,30 +114,6 @@
       "pdf_url": "https://www.adamboas.com/notes/2026-07-31-digital-engineering-not-a-department.pdf"
     },
     {
-      "id": "2026-07-30-technology-insertion-management-system",
-      "type": "note",
-      "title": "Technology Insertion Is a Management System, Not a Demo Day",
-      "summary": "An argument for treating technology insertion as a governed transition system with mission ownership, evidence, acquisition paths, integration constraints, feedback, and scale or stop decisions.",
-      "tags": [
-        "technology-insertion",
-        "transition",
-        "acquisition",
-        "mission-engineering",
-        "modernization"
-      ],
-      "published_at": "2026-07-30T16:00:00.000Z",
-      "url": "https://www.adamboas.com/writing/2026-07-30-technology-insertion-management-system/",
-      "og_image": "https://www.adamboas.com/og/writing/2026-07-30-technology-insertion-management-system.png",
-      "has_audio": false,
-      "audio_url": null,
-      "has_podcast": false,
-      "has_author_narration": false,
-      "podcast_url": null,
-      "author_narration_url": null,
-      "audio_tracks": [],
-      "pdf_url": "https://www.adamboas.com/notes/2026-07-30-technology-insertion-management-system.pdf"
-    },
-    {
       "id": "2026-07-30-missing-operating-system-defense-growth",
       "type": "note",
       "title": "The Missing Operating System for Defense Growth",
@@ -161,6 +137,30 @@
       "author_narration_url": null,
       "audio_tracks": [],
       "pdf_url": "https://www.adamboas.com/notes/2026-07-30-missing-operating-system-defense-growth.pdf"
+    },
+    {
+      "id": "2026-07-30-technology-insertion-management-system",
+      "type": "note",
+      "title": "Technology Insertion Is a Management System, Not a Demo Day",
+      "summary": "An argument for treating technology insertion as a governed transition system with mission ownership, evidence, acquisition paths, integration constraints, feedback, and scale or stop decisions.",
+      "tags": [
+        "technology-insertion",
+        "transition",
+        "acquisition",
+        "mission-engineering",
+        "modernization"
+      ],
+      "published_at": "2026-07-30T16:00:00.000Z",
+      "url": "https://www.adamboas.com/writing/2026-07-30-technology-insertion-management-system/",
+      "og_image": "https://www.adamboas.com/og/writing/2026-07-30-technology-insertion-management-system.png",
+      "has_audio": false,
+      "audio_url": null,
+      "has_podcast": false,
+      "has_author_narration": false,
+      "podcast_url": null,
+      "author_narration_url": null,
+      "audio_tracks": [],
+      "pdf_url": "https://www.adamboas.com/notes/2026-07-30-technology-insertion-management-system.pdf"
     },
     {
       "id": "2026-04-29-cveagentnet-next-control-plane-vulnerability-management",
@@ -216,8 +216,7 @@
           "description": "AI-generated conversation about this work",
           "url": "https://anboas.github.io/adamboas-media/audio/writing/2026-04-18-the-next-ai-bottleneck-is-delegated-authority.m4a",
           "duration_seconds": 1208.483,
-          "voice": null,
-          "synthetic_voice": null
+          "voice": null
         }
       ],
       "pdf_url": "https://www.adamboas.com/memos/2026-04-18-the-next-ai-bottleneck-is-delegated-authority.pdf"
@@ -253,8 +252,7 @@
           "description": "AI-generated conversation about this work",
           "url": "https://anboas.github.io/adamboas-media/audio/writing/caf-ra.m4a",
           "duration_seconds": 1360.736,
-          "voice": null,
-          "synthetic_voice": null
+          "voice": null
         }
       ],
       "pdf_url": "https://www.adamboas.com/papers/caf-ra.pdf"
@@ -345,8 +343,7 @@
           "description": "AI-generated conversation about this work",
           "url": "https://anboas.github.io/adamboas-media/audio/writing/acp-ra.m4a",
           "duration_seconds": 1500.125,
-          "voice": null,
-          "synthetic_voice": null
+          "voice": null
         }
       ],
       "pdf_url": "https://www.adamboas.com/papers/acp-ra.pdf"
@@ -430,8 +427,7 @@
           "description": "AI-generated conversation about this work",
           "url": "https://anboas.github.io/adamboas-media/audio/writing/code-as-policy.m4a",
           "duration_seconds": 1311.254,
-          "voice": null,
-          "synthetic_voice": null
+          "voice": null
         }
       ],
       "pdf_url": "https://www.adamboas.com/papers/code-as-policy.pdf"
