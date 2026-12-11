@@ -250,12 +250,7 @@ const audioObjects = currentAudioTracks.map((track) => ({
 	encodingFormat: 'audio/mp4',
 	duration: track.durationSeconds ? `PT${Math.round(track.durationSeconds)}S` : undefined,
 	creator: track.voice ? { '@type': 'Person', name: track.voice } : undefined,
-	additionalProperty: [
-		{ '@type': 'PropertyValue', name: 'audioKind', value: track.kind },
-		...(track.syntheticVoice === undefined
-			? []
-			: [{ '@type': 'PropertyValue', name: 'syntheticVoice', value: String(track.syntheticVoice) }]),
-	],
+	additionalProperty: [{ '@type': 'PropertyValue', name: 'audioKind', value: track.kind }],
 }));
 ---
 

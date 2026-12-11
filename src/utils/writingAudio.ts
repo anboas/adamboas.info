@@ -7,7 +7,6 @@ export type WritingAudioTrack = {
 	label: string;
 	description: string;
 	voice?: string;
-	syntheticVoice?: boolean;
 };
 
 type WritingAudioData = {
@@ -33,10 +32,9 @@ export function getWritingAudioTracks(data: WritingAudioData): WritingAudioTrack
 			kind: 'author-narration',
 			path: data.narrationPath,
 			durationSeconds: data.narrationDurationSeconds,
-			label: 'Author Narration',
-			description: 'Adam Boas voice · Approved synthetic narration',
+			label: 'Narration',
+			description: 'Read by Adam Boas',
 			voice: 'Adam Boas',
-			syntheticVoice: true,
 		});
 	}
 	return tracks;

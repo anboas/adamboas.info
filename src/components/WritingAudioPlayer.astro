@@ -14,10 +14,8 @@ interface Props {
 const { audioPath, audioKind, durationSeconds, title, slug, kind } = Astro.props as Props;
 const src = resolveMediaUrl(audioPath);
 const isNarration = audioKind === 'author-narration';
-const label = isNarration ? 'Author Narration' : 'NotebookLM Podcast';
-const description = isNarration
-	? 'Adam Boas voice · Approved synthetic narration'
-	: 'AI-generated conversation about this work';
+const label = isNarration ? 'Narration' : 'NotebookLM Podcast';
+const description = isNarration ? 'Read by Adam Boas' : 'AI-generated conversation about this work';
 const duration = formatAudioDuration(durationSeconds);
 const sectionClass = isNarration ? 'border-cyan-700/70 bg-cyan-950/20' : 'border-violet-700/70 bg-violet-950/20';
 const labelClass = isNarration ? 'text-cyan-300' : 'text-violet-300';
