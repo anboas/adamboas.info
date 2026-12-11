@@ -4,6 +4,8 @@ description: "A proposed architecture for continuously translating mission inten
 date: 2026-12-08T17:00:00-05:00
 status: published
 pdfPath: /papers/autonomous-mission-engineering.pdf
+narrationPath: /audio/writing/autonomous-mission-engineering-narration.m4a
+narrationDurationSeconds: 2092.85
 tags:
   - autonomous-mission-engineering
   - mission-software
