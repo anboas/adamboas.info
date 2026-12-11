@@ -30,7 +30,6 @@ function audioMetadata(data: Parameters<typeof getWritingAudioTracks>[0]) {
 			url: mediaUrl(track.path),
 			duration_seconds: track.durationSeconds ?? null,
 			voice: track.voice ?? null,
-			synthetic_voice: track.syntheticVoice ?? null,
 		})),
 	};
 }
@@ -76,7 +75,7 @@ export const GET: APIRoute = async () => {
 	});
 
 	const payload = {
-		schema_version: '1.1',
+		schema_version: '1.2',
 		generated_at: new Date().toISOString(),
 		count: entries.length,
 		entries,

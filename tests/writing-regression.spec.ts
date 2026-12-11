@@ -4,7 +4,7 @@ import { getWritingAudioTracks } from '../src/utils/writingAudio';
 const BASE = process.env.SITE_BASE ?? 'https://www.adamboas.com';
 
 test.describe('writing controls regression', () => {
-	test('podcast and author narration contracts remain explicit and distinct', () => {
+	test('podcast and narration contracts remain explicit and distinct', () => {
 		const tracks = getWritingAudioTracks({
 			podcastPath: '/audio/writing/example-podcast.m4a',
 			podcastDurationSeconds: 125,
@@ -20,11 +20,12 @@ test.describe('writing controls regression', () => {
 		});
 		expect(tracks[1]).toMatchObject({
 			kind: 'author-narration',
-			label: 'Author Narration',
+			label: 'Narration',
+			description: 'Read by Adam Boas',
 			durationSeconds: 245,
 			voice: 'Adam Boas',
-			syntheticVoice: true,
 		});
+		expect(tracks[1]).not.toHaveProperty('syntheticVoice');
 	});
 
 	test('Autonomous Mission Engineering publishes canonical HTML, PDF, and mobile layout', async ({ page }) => {
@@ -70,6 +71,7 @@ test.describe('writing controls regression', () => {
 		const manifestResponse = await page.request.get(`${BASE}/writing/manifest.json`);
 		expect(manifestResponse.ok()).toBeTruthy();
 		const manifest = await manifestResponse.json();
+		expect(manifest.schema_version).toBe('1.2');
 		const narrationEntry = manifest.entries.find(
 			(entry: { id: string }) => entry.id === 'autonomous-mission-engineering',
 		);
@@ -84,7 +86,7 @@ test.describe('writing controls regression', () => {
 		expect(podcastEntry.audio_tracks[0].kind).toBe('podcast');
 		expect(podcastEntry.audio_tracks[0].label).toBe('NotebookLM Podcast');
 		expect(podcastEntry.audio_tracks[0].duration_seconds).toBeGreaterThan(0);
-		expect(podcastEntry.audio_tracks[0].synthetic_voice).toBeNull();
+		expect(podcastEntry.audio_tracks[0]).not.toHaveProperty('synthetic_voice');
 		expect(podcastEntry.podcast_url).toMatch(/\/audio\/writing\/acp-ra\.m4a$/);
 		if (podcastSource!.startsWith('http')) {
 			expect(podcastEntry.podcast_url).toBe(podcastSource);
