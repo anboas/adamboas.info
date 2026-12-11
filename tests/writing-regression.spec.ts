@@ -54,6 +54,20 @@ test.describe('writing controls regression', () => {
 		await expect(narration).not.toContainText(/AI-generated|synthetic/i);
 		const narrationSource = await narration.locator('source').getAttribute('src');
 		expect(narrationSource).toMatch(/\/audio\/writing\/autonomous-mission-engineering-narration\.m4a$/);
+		const viewportWidth = page.viewportSize()?.width ?? 0;
+		for (const selector of [
+			'[data-writing-audio-kind="author-narration"]',
+			'[data-writing-audio-kind="author-narration"] > div',
+			'[data-writing-audio-kind="author-narration"] a[download]',
+			'[data-writing-audio-kind="author-narration"] audio',
+		]) {
+			const box = await page.locator(selector).boundingBox();
+			expect(box, `${selector} should have a measurable mobile box`).not.toBeNull();
+			expect(box!.x, `${selector} should stay inside the left viewport edge`).toBeGreaterThanOrEqual(0);
+			expect(box!.x + box!.width, `${selector} should stay inside the right viewport edge`).toBeLessThanOrEqual(
+				viewportWidth + 1,
+			);
+		}
 
 		const pdf = await page.request.get(`${BASE}/papers/autonomous-mission-engineering.pdf`);
 		expect(pdf.ok()).toBeTruthy();
