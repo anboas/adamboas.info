@@ -46,7 +46,14 @@ test.describe('writing controls regression', () => {
 		await expect(page.locator('#from-architecture-to-an-implementation-profile')).toBeVisible();
 		await expect(page.locator('#a-concrete-demonstration-requirement')).toBeVisible();
 		await expect(page.locator('a[href="/papers/autonomous-mission-engineering.pdf"]')).toBeVisible();
-		await expect(page.locator('[data-writing-audio]')).toHaveCount(0);
+		const narration = page.locator('[data-writing-audio-kind="author-narration"]');
+		await expect(narration).toHaveCount(1);
+		await expect(narration).toContainText('Narration');
+		await expect(narration).toContainText('Read by Adam Boas');
+		await expect(narration).toContainText('34:53');
+		await expect(narration).not.toContainText(/AI-generated|synthetic/i);
+		const narrationSource = await narration.locator('source').getAttribute('src');
+		expect(narrationSource).toMatch(/\/audio\/writing\/autonomous-mission-engineering-narration\.m4a$/);
 
 		const pdf = await page.request.get(`${BASE}/papers/autonomous-mission-engineering.pdf`);
 		expect(pdf.ok()).toBeTruthy();
@@ -76,11 +83,21 @@ test.describe('writing controls regression', () => {
 			(entry: { id: string }) => entry.id === 'autonomous-mission-engineering',
 		);
 		const podcastEntry = manifest.entries.find((entry: { id: string }) => entry.id === 'acp-ra');
-		expect(narrationEntry.has_audio).toBe(false);
-		expect(narrationEntry.has_author_narration).toBe(false);
+		expect(narrationEntry.has_audio).toBe(true);
+		expect(narrationEntry.has_author_narration).toBe(true);
 		expect(narrationEntry.has_podcast).toBe(false);
-		expect(narrationEntry.author_narration_url).toBeNull();
-		expect(narrationEntry.audio_tracks).toEqual([]);
+		expect(narrationEntry.author_narration_url).toMatch(
+			/\/audio\/writing\/autonomous-mission-engineering-narration\.m4a$/,
+		);
+		expect(narrationEntry.audio_tracks).toHaveLength(1);
+		expect(narrationEntry.audio_tracks[0]).toMatchObject({
+			kind: 'author-narration',
+			label: 'Narration',
+			description: 'Read by Adam Boas',
+			duration_seconds: 2092.85,
+			voice: 'Adam Boas',
+		});
+		expect(narrationEntry.audio_tracks[0]).not.toHaveProperty('synthetic_voice');
 		expect(podcastEntry.has_podcast).toBe(true);
 		expect(podcastEntry.has_author_narration).toBe(false);
 		expect(podcastEntry.audio_tracks[0].kind).toBe('podcast');
