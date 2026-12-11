@@ -1,8 +1,32 @@
 import { test, expect } from '@playwright/test';
+import { getWritingAudioTracks } from '../src/utils/writingAudio';
 
 const BASE = process.env.SITE_BASE ?? 'https://www.adamboas.com';
 
 test.describe('writing controls regression', () => {
+	test('podcast and author narration contracts remain explicit and distinct', () => {
+		const tracks = getWritingAudioTracks({
+			podcastPath: '/audio/writing/example-podcast.m4a',
+			podcastDurationSeconds: 125,
+			narrationPath: '/audio/writing/example-author-narration.m4a',
+			narrationDurationSeconds: 245,
+		});
+
+		expect(tracks).toHaveLength(2);
+		expect(tracks[0]).toMatchObject({
+			kind: 'podcast',
+			label: 'NotebookLM Podcast',
+			durationSeconds: 125,
+		});
+		expect(tracks[1]).toMatchObject({
+			kind: 'author-narration',
+			label: 'Author Narration',
+			durationSeconds: 245,
+			voice: 'Adam Boas',
+			syntheticVoice: true,
+		});
+	});
+
 	test('Autonomous Mission Engineering publishes canonical HTML, PDF, and mobile layout', async ({ page }) => {
 		await page.setViewportSize({ width: 390, height: 844 });
 
@@ -21,6 +45,7 @@ test.describe('writing controls regression', () => {
 		await expect(page.locator('#from-architecture-to-an-implementation-profile')).toBeVisible();
 		await expect(page.locator('#a-concrete-demonstration-requirement')).toBeVisible();
 		await expect(page.locator('a[href="/papers/autonomous-mission-engineering.pdf"]')).toBeVisible();
+		await expect(page.locator('[data-writing-audio]')).toHaveCount(0);
 
 		const pdf = await page.request.get(`${BASE}/papers/autonomous-mission-engineering.pdf`);
 		expect(pdf.ok()).toBeTruthy();
@@ -30,6 +55,34 @@ test.describe('writing controls regression', () => {
 			() => document.documentElement.scrollWidth - document.documentElement.clientWidth,
 		);
 		expect(overflow).toBeLessThanOrEqual(1);
+	});
+
+	test('podcast UI and typed manifest metadata remain explicit', async ({ page }) => {
+		await page.goto(`${BASE}/writing/acp-ra/`, { waitUntil: 'networkidle' });
+		const podcast = page.locator('[data-writing-audio-kind="podcast"]');
+		await expect(podcast).toHaveCount(1);
+		await expect(podcast).toContainText('NotebookLM Podcast');
+		await expect(podcast).toContainText('AI-generated conversation');
+		await expect(page.locator('[data-writing-audio-kind="author-narration"]')).toHaveCount(0);
+
+		const manifestResponse = await page.request.get(`${BASE}/writing/manifest.json`);
+		expect(manifestResponse.ok()).toBeTruthy();
+		const manifest = await manifestResponse.json();
+		const narrationEntry = manifest.entries.find(
+			(entry: { id: string }) => entry.id === 'autonomous-mission-engineering',
+		);
+		const podcastEntry = manifest.entries.find((entry: { id: string }) => entry.id === 'acp-ra');
+		expect(narrationEntry.has_audio).toBe(false);
+		expect(narrationEntry.has_author_narration).toBe(false);
+		expect(narrationEntry.has_podcast).toBe(false);
+		expect(narrationEntry.author_narration_url).toBeNull();
+		expect(narrationEntry.audio_tracks).toEqual([]);
+		expect(podcastEntry.has_podcast).toBe(true);
+		expect(podcastEntry.has_author_narration).toBe(false);
+		expect(podcastEntry.audio_tracks[0].kind).toBe('podcast');
+		expect(podcastEntry.audio_tracks[0].label).toBe('NotebookLM Podcast');
+		expect(podcastEntry.audio_tracks[0].duration_seconds).toBeGreaterThan(0);
+		expect(podcastEntry.audio_tracks[0].synthetic_voice).toBeNull();
 	});
 
 	test('capacity paper publishes its canonical HTML, PDF, and mobile layout', async ({ page }) => {

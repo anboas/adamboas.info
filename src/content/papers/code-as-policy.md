@@ -4,7 +4,8 @@ description: "Code-as-Policy: transforming Department of Defense policy workflow
 date: 2025-01-25
 status: published
 pdfPath: /papers/code-as-policy.pdf
-audioPath: /audio/writing/code-as-policy.m4a
+podcastPath: /audio/writing/code-as-policy.m4a
+podcastDurationSeconds: 1311.254
 # HTML is synced from Whitepaper into src/generated/papers/<slug>.html
 tags:
   - devsecops

@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { absoluteUrl } from '../../config/site';
+import { getWritingAudioTracks } from '../../utils/writingAudio';
 
 export const prerender = true;
 
@@ -8,6 +9,28 @@ function isoDate(value: Date | undefined | null) {
 	if (!value) return null;
 	if (Number.isNaN(value.getTime())) return null;
 	return value.toISOString();
+}
+
+function audioMetadata(data: Parameters<typeof getWritingAudioTracks>[0]) {
+	const tracks = getWritingAudioTracks(data);
+	const first = tracks[0];
+	return {
+		has_audio: tracks.length > 0,
+		audio_url: first ? absoluteUrl(first.path) : null,
+		has_podcast: tracks.some((track) => track.kind === 'podcast'),
+		has_author_narration: tracks.some((track) => track.kind === 'author-narration'),
+		podcast_url: data.podcastPath ? absoluteUrl(data.podcastPath) : null,
+		author_narration_url: data.narrationPath ? absoluteUrl(data.narrationPath) : null,
+		audio_tracks: tracks.map((track) => ({
+			kind: track.kind,
+			label: track.label,
+			description: track.description,
+			url: absoluteUrl(track.path),
+			duration_seconds: track.durationSeconds ?? null,
+			voice: track.voice ?? null,
+			synthetic_voice: track.syntheticVoice ?? null,
+		})),
+	};
 }
 
 export const GET: APIRoute = async () => {
@@ -24,8 +47,7 @@ export const GET: APIRoute = async () => {
 				published_at: isoDate(w.data.date),
 				url: absoluteUrl(`/writing/${slug}/`),
 				og_image: absoluteUrl(`/og/writing/${slug}.png`),
-				has_audio: Boolean(w.data.audioPath),
-				audio_url: w.data.audioPath ? absoluteUrl(w.data.audioPath) : null,
+				...audioMetadata(w.data),
 				pdf_url: w.data.pdfPath ? absoluteUrl(w.data.pdfPath) : null,
 			};
 		});
@@ -41,8 +63,7 @@ export const GET: APIRoute = async () => {
 			published_at: isoDate(p.data.date),
 			url: absoluteUrl(`/writing/${p.id}/`),
 			og_image: absoluteUrl(`/og/writing/${p.id}.png`),
-			has_audio: Boolean(p.data.audioPath),
-			audio_url: p.data.audioPath ? absoluteUrl(p.data.audioPath) : null,
+			...audioMetadata(p.data),
 			pdf_url: p.data.pdfPath ? absoluteUrl(p.data.pdfPath) : null,
 		}));
 
@@ -53,7 +74,7 @@ export const GET: APIRoute = async () => {
 	});
 
 	const payload = {
-		schema_version: '1.0',
+		schema_version: '1.1',
 		generated_at: new Date().toISOString(),
 		count: entries.length,
 		entries,

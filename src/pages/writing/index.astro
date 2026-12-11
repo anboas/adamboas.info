@@ -25,7 +25,8 @@ const items = [
 			description: w.data.summary,
 			tags: w.data.tags ?? [],
 			date: w.data.date,
-			hasAudio: Boolean(w.data.audioPath),
+			hasPodcast: Boolean(w.data.podcastPath),
+			hasNarration: Boolean(w.data.narrationPath),
 		};
 	}),
 	...papers.map((p) => ({
@@ -35,7 +36,8 @@ const items = [
 		description: p.data.description,
 		tags: p.data.tags ?? [],
 		date: p.data.date,
-		hasAudio: Boolean(p.data.audioPath),
+		hasPodcast: Boolean(p.data.podcastPath),
+		hasNarration: Boolean(p.data.narrationPath),
 	})),
 ]
 	.filter((x) => !!x.slug)
@@ -168,20 +170,27 @@ const fmtDate = (date: Date | undefined) =>
 						class="card block overflow-hidden p-5 hover:border-slate-700"
 						href={withBase(`/writing/${w.slug}/`)}
 					>
-						<div class="flex items-center justify-between gap-4">
-							<div class="flex items-center gap-2">
+						<div class="flex items-start justify-between gap-4">
+							<div class="flex min-w-0 flex-wrap items-center gap-2">
 								<span
 									class={`writing-type-pill writing-type-${w.type} rounded-full border px-2 py-0.5 text-[10px] uppercase tracking-wide`}
 								>
 									{w.type}
 								</span>
-								{w.hasAudio ? (
+								{w.hasPodcast ? (
 									<span
-										class="shrink-0 rounded-full border border-emerald-700/70 bg-emerald-950/40 px-1.5 py-0 text-[10px] text-emerald-200"
-										title="Audio or podcast available"
-										aria-label="Audio available"
+										class="shrink-0 rounded-full border border-violet-700/70 bg-violet-950/40 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-violet-200"
+										title="NotebookLM podcast available"
 									>
-										🎧
+										Podcast
+									</span>
+								) : null}
+								{w.hasNarration ? (
+									<span
+										class="shrink-0 rounded-full border border-cyan-700/70 bg-cyan-950/40 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-cyan-200"
+										title="Author narration available"
+									>
+										Narrated
 									</span>
 								) : null}
 							</div>

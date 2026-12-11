@@ -4,7 +4,7 @@
 	"version": "0.0.1",
 	"scripts": {
 		"dev": "astro dev",
-		"build": "npm run og:generate && astro build",
+		"build": "npm run audio:validate && npm run og:generate && astro build",
 		"preview": "astro preview",
 		"format": "prettier \"src/components/**/*.{astro,ts,js}\" \"src/layouts/**/*.{astro,ts,js}\" \"src/utils/**/*.{ts,js}\" \"src/pages/404.astro\" \"src/pages/blog/**/*.astro\" \"src/pages/contact.astro\" \"src/pages/courses/**/*.astro\" \"src/pages/sitemap.astro\" \"src/pages/status*.astro\" \"src/pages/status/**/*.astro\" \"src/pages/speaking/**/*.astro\" \"src/pages/capabilities/**/*.astro\" \"src/pages/strategic-work/**/*.astro\" \"src/pages/writing/tags/**/*.astro\" \"src/pages/events/sources.astro\" \"src/pages/research/**/*.astro\" \"tests/**/*.{ts,js}\" \"scripts/**/*.{js,mjs,ts}\" \"*.{json,md,yml,yaml}\" --write",
 		"format:check": "prettier \"src/components/**/*.{astro,ts,js}\" \"src/layouts/**/*.{astro,ts,js}\" \"src/utils/**/*.{ts,js}\" \"src/pages/404.astro\" \"src/pages/blog/**/*.astro\" \"src/pages/contact.astro\" \"src/pages/courses/**/*.astro\" \"src/pages/sitemap.astro\" \"src/pages/status*.astro\" \"src/pages/status/**/*.astro\" \"src/pages/speaking/**/*.astro\" \"src/pages/capabilities/**/*.astro\" \"src/pages/strategic-work/**/*.astro\" \"src/pages/writing/tags/**/*.astro\" \"src/pages/events/sources.astro\" \"src/pages/research/**/*.astro\" \"tests/**/*.{ts,js}\" \"scripts/**/*.{js,mjs,ts}\" \"*.{json,md,yml,yaml}\" --check",
@@ -12,6 +12,7 @@
 		"lint:content": "node scripts/lint-frontmatter.mjs",
 		"lint:seo": "node scripts/lint-seo-guards.mjs",
 		"lint:config": "node scripts/lint-config-env.mjs",
+		"audio:validate": "node scripts/validate-writing-audio.mjs",
 		"lint:papers": "node scripts/verify-papers.mjs",
 		"lint:notes": "node scripts/verify-notes.mjs",
 		"lint:memos": "node scripts/verify-memos.mjs",

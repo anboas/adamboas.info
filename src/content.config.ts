@@ -26,13 +26,18 @@ const writing = defineCollection({
 				status: z.enum(['draft', 'published']).default('published'),
 				type: z.enum(['note', 'memo']),
 				pdfPath: z.string().optional(), // e.g. /notes/example.pdf or /memos/example.pdf
-				audioPath: z.string().optional(), // e.g. /audio/writing/example.m4a
+				podcastPath: z.string().optional(), // e.g. /audio/writing/example-podcast.m4a
+				podcastDurationSeconds: z.number().positive().optional(),
+				narrationPath: z.string().optional(), // e.g. /audio/writing/example-author-narration.m4a
+				narrationDurationSeconds: z.number().positive().optional(),
 				tags: z.array(z.string()).default([]),
 			})
 			.superRefine((data, ctx) => {
 				if (data.status === 'published') {
-					if (!data.summary || !data.summary.trim()) ctx.addIssue({ code: z.ZodIssueCode.custom, message: 'published writing must have summary' });
-					if (!data.tags?.length) ctx.addIssue({ code: z.ZodIssueCode.custom, message: 'published writing must have at least one tag' });
+					if (!data.summary || !data.summary.trim())
+						ctx.addIssue({ code: z.ZodIssueCode.custom, message: 'published writing must have summary' });
+					if (!data.tags?.length)
+						ctx.addIssue({ code: z.ZodIssueCode.custom, message: 'published writing must have at least one tag' });
 				}
 			}),
 });
@@ -48,15 +53,21 @@ const papers = defineCollection({
 				date: z.coerce.date().optional(),
 				status: z.enum(['draft', 'published']).default('published'),
 				pdfPath: z.string().optional(), // e.g. /papers/agentic-force-creation.pdf
-				audioPath: z.string().optional(), // e.g. /audio/writing/example.m4a
+				podcastPath: z.string().optional(), // e.g. /audio/writing/example-podcast.m4a
+				podcastDurationSeconds: z.number().positive().optional(),
+				narrationPath: z.string().optional(), // e.g. /audio/writing/example-author-narration.m4a
+				narrationDurationSeconds: z.number().positive().optional(),
 				tags: z.array(z.string()).default([]),
 			})
 			.superRefine((data, ctx) => {
 				if (data.status === 'published') {
-					if (!data.description || !data.description.trim()) ctx.addIssue({ code: z.ZodIssueCode.custom, message: 'published papers must have description' });
+					if (!data.description || !data.description.trim())
+						ctx.addIssue({ code: z.ZodIssueCode.custom, message: 'published papers must have description' });
 					if (!data.date) ctx.addIssue({ code: z.ZodIssueCode.custom, message: 'published papers must have date' });
-					if (!data.pdfPath || !data.pdfPath.trim()) ctx.addIssue({ code: z.ZodIssueCode.custom, message: 'published papers must have pdfPath' });
-					if (!data.tags?.length) ctx.addIssue({ code: z.ZodIssueCode.custom, message: 'published papers must have at least one tag' });
+					if (!data.pdfPath || !data.pdfPath.trim())
+						ctx.addIssue({ code: z.ZodIssueCode.custom, message: 'published papers must have pdfPath' });
+					if (!data.tags?.length)
+						ctx.addIssue({ code: z.ZodIssueCode.custom, message: 'published papers must have at least one tag' });
 				}
 			}),
 });
