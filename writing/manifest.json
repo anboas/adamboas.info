@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.0",
-  "generated_at": "2026-12-11T21:26:32.579Z",
+  "schema_version": "1.1",
+  "generated_at": "2026-12-11T22:09:37.082Z",
   "count": 15,
   "entries": [
     {
@@ -23,6 +23,11 @@
       "og_image": "https://www.adamboas.com/og/writing/autonomous-mission-engineering.png",
       "has_audio": false,
       "audio_url": null,
+      "has_podcast": false,
+      "has_author_narration": false,
+      "podcast_url": null,
+      "author_narration_url": null,
+      "audio_tracks": [],
       "pdf_url": "https://www.adamboas.com/papers/autonomous-mission-engineering.pdf"
     },
     {
@@ -45,6 +50,11 @@
       "og_image": "https://www.adamboas.com/og/writing/capacity-to-absorb-change.png",
       "has_audio": false,
       "audio_url": null,
+      "has_podcast": false,
+      "has_author_narration": false,
+      "podcast_url": null,
+      "author_narration_url": null,
+      "audio_tracks": [],
       "pdf_url": "https://www.adamboas.com/papers/capacity-to-absorb-change.pdf"
     },
     {
@@ -70,6 +80,11 @@
       "og_image": "https://www.adamboas.com/og/writing/agentic-information-enterprise.png",
       "has_audio": false,
       "audio_url": null,
+      "has_podcast": false,
+      "has_author_narration": false,
+      "podcast_url": null,
+      "author_narration_url": null,
+      "audio_tracks": [],
       "pdf_url": "https://www.adamboas.com/papers/agentic-information-enterprise.pdf"
     },
     {
@@ -91,6 +106,11 @@
       "og_image": "https://www.adamboas.com/og/writing/2026-07-31-digital-engineering-not-a-department.png",
       "has_audio": false,
       "audio_url": null,
+      "has_podcast": false,
+      "has_author_narration": false,
+      "podcast_url": null,
+      "author_narration_url": null,
+      "audio_tracks": [],
       "pdf_url": "https://www.adamboas.com/notes/2026-07-31-digital-engineering-not-a-department.pdf"
     },
     {
@@ -111,6 +131,11 @@
       "og_image": "https://www.adamboas.com/og/writing/2026-07-30-missing-operating-system-defense-growth.png",
       "has_audio": false,
       "audio_url": null,
+      "has_podcast": false,
+      "has_author_narration": false,
+      "podcast_url": null,
+      "author_narration_url": null,
+      "audio_tracks": [],
       "pdf_url": "https://www.adamboas.com/notes/2026-07-30-missing-operating-system-defense-growth.pdf"
     },
     {
@@ -130,6 +155,11 @@
       "og_image": "https://www.adamboas.com/og/writing/2026-07-30-technology-insertion-management-system.png",
       "has_audio": false,
       "audio_url": null,
+      "has_podcast": false,
+      "has_author_narration": false,
+      "podcast_url": null,
+      "author_narration_url": null,
+      "audio_tracks": [],
       "pdf_url": "https://www.adamboas.com/notes/2026-07-30-technology-insertion-management-system.pdf"
     },
     {
@@ -150,6 +180,11 @@
       "og_image": "https://www.adamboas.com/og/writing/2026-04-29-cveagentnet-next-control-plane-vulnerability-management.png",
       "has_audio": false,
       "audio_url": null,
+      "has_podcast": false,
+      "has_author_narration": false,
+      "podcast_url": null,
+      "author_narration_url": null,
+      "audio_tracks": [],
       "pdf_url": "https://www.adamboas.com/notes/2026-04-29-cveagentnet-next-control-plane-vulnerability-management.pdf"
     },
     {
@@ -170,6 +205,21 @@
       "og_image": "https://www.adamboas.com/og/writing/2026-04-18-the-next-ai-bottleneck-is-delegated-authority.png",
       "has_audio": true,
       "audio_url": "https://www.adamboas.com/audio/writing/2026-04-18-the-next-ai-bottleneck-is-delegated-authority.m4a",
+      "has_podcast": true,
+      "has_author_narration": false,
+      "podcast_url": "https://www.adamboas.com/audio/writing/2026-04-18-the-next-ai-bottleneck-is-delegated-authority.m4a",
+      "author_narration_url": null,
+      "audio_tracks": [
+        {
+          "kind": "podcast",
+          "label": "NotebookLM Podcast",
+          "description": "AI-generated conversation about this work",
+          "url": "https://www.adamboas.com/audio/writing/2026-04-18-the-next-ai-bottleneck-is-delegated-authority.m4a",
+          "duration_seconds": 1208.483,
+          "voice": null,
+          "synthetic_voice": null
+        }
+      ],
       "pdf_url": "https://www.adamboas.com/memos/2026-04-18-the-next-ai-bottleneck-is-delegated-authority.pdf"
     },
     {
@@ -192,6 +242,21 @@
       "og_image": "https://www.adamboas.com/og/writing/caf-ra.png",
       "has_audio": true,
       "audio_url": "https://www.adamboas.com/audio/writing/caf-ra.m4a",
+      "has_podcast": true,
+      "has_author_narration": false,
+      "podcast_url": "https://www.adamboas.com/audio/writing/caf-ra.m4a",
+      "author_narration_url": null,
+      "audio_tracks": [
+        {
+          "kind": "podcast",
+          "label": "NotebookLM Podcast",
+          "description": "AI-generated conversation about this work",
+          "url": "https://www.adamboas.com/audio/writing/caf-ra.m4a",
+          "duration_seconds": 1360.736,
+          "voice": null,
+          "synthetic_voice": null
+        }
+      ],
       "pdf_url": "https://www.adamboas.com/papers/caf-ra.pdf"
     },
     {
@@ -211,6 +276,11 @@
       "og_image": "https://www.adamboas.com/og/writing/2026-02-17-dont-put-frontier-ai-under-itar.png",
       "has_audio": false,
       "audio_url": null,
+      "has_podcast": false,
+      "has_author_narration": false,
+      "podcast_url": null,
+      "author_narration_url": null,
+      "audio_tracks": [],
       "pdf_url": "https://www.adamboas.com/memos/2026-02-17-dont-put-frontier-ai-under-itar.pdf"
     },
     {
@@ -231,6 +301,11 @@
       "og_image": "https://www.adamboas.com/og/writing/2026-02-12-stand-up-dad-joint-control-plane-authority.png",
       "has_audio": false,
       "audio_url": null,
+      "has_podcast": false,
+      "has_author_narration": false,
+      "podcast_url": null,
+      "author_narration_url": null,
+      "audio_tracks": [],
       "pdf_url": "https://www.adamboas.com/memos/2026-02-12-stand-up-dad-joint-control-plane-authority.pdf"
     },
     {
@@ -259,6 +334,21 @@
       "og_image": "https://www.adamboas.com/og/writing/acp-ra.png",
       "has_audio": true,
       "audio_url": "https://www.adamboas.com/audio/writing/acp-ra.m4a",
+      "has_podcast": true,
+      "has_author_narration": false,
+      "podcast_url": "https://www.adamboas.com/audio/writing/acp-ra.m4a",
+      "author_narration_url": null,
+      "audio_tracks": [
+        {
+          "kind": "podcast",
+          "label": "NotebookLM Podcast",
+          "description": "AI-generated conversation about this work",
+          "url": "https://www.adamboas.com/audio/writing/acp-ra.m4a",
+          "duration_seconds": 1500.125,
+          "voice": null,
+          "synthetic_voice": null
+        }
+      ],
       "pdf_url": "https://www.adamboas.com/papers/acp-ra.pdf"
     },
     {
@@ -282,6 +372,11 @@
       "og_image": "https://www.adamboas.com/og/writing/2026-02-09-agent-tool-security-research.png",
       "has_audio": false,
       "audio_url": null,
+      "has_podcast": false,
+      "has_author_narration": false,
+      "podcast_url": null,
+      "author_narration_url": null,
+      "audio_tracks": [],
       "pdf_url": "https://www.adamboas.com/notes/2026-02-09-agent-tool-security-research.pdf"
     },
     {
@@ -300,6 +395,11 @@
       "og_image": "https://www.adamboas.com/og/writing/agentic-force-creation.png",
       "has_audio": false,
       "audio_url": null,
+      "has_podcast": false,
+      "has_author_narration": false,
+      "podcast_url": null,
+      "author_narration_url": null,
+      "audio_tracks": [],
       "pdf_url": "https://www.adamboas.com/papers/agentic-force-creation.pdf"
     },
     {
@@ -319,6 +419,21 @@
       "og_image": "https://www.adamboas.com/og/writing/code-as-policy.png",
       "has_audio": true,
       "audio_url": "https://www.adamboas.com/audio/writing/code-as-policy.m4a",
+      "has_podcast": true,
+      "has_author_narration": false,
+      "podcast_url": "https://www.adamboas.com/audio/writing/code-as-policy.m4a",
+      "author_narration_url": null,
+      "audio_tracks": [
+        {
+          "kind": "podcast",
+          "label": "NotebookLM Podcast",
+          "description": "AI-generated conversation about this work",
+          "url": "https://www.adamboas.com/audio/writing/code-as-policy.m4a",
+          "duration_seconds": 1311.254,
+          "voice": null,
+          "synthetic_voice": null
+        }
+      ],
       "pdf_url": "https://www.adamboas.com/papers/code-as-policy.pdf"
     }
   ]
