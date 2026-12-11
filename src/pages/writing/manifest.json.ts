@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { absoluteUrl } from '../../config/site';
+import { resolveMediaUrl } from '../../utils/mediaUrl';
 import { getWritingAudioTracks } from '../../utils/writingAudio';
 
 export const prerender = true;
@@ -14,18 +15,19 @@ function isoDate(value: Date | undefined | null) {
 function audioMetadata(data: Parameters<typeof getWritingAudioTracks>[0]) {
 	const tracks = getWritingAudioTracks(data);
 	const first = tracks[0];
+	const mediaUrl = (path: string) => absoluteUrl(resolveMediaUrl(path));
 	return {
 		has_audio: tracks.length > 0,
-		audio_url: first ? absoluteUrl(first.path) : null,
+		audio_url: first ? mediaUrl(first.path) : null,
 		has_podcast: tracks.some((track) => track.kind === 'podcast'),
 		has_author_narration: tracks.some((track) => track.kind === 'author-narration'),
-		podcast_url: data.podcastPath ? absoluteUrl(data.podcastPath) : null,
-		author_narration_url: data.narrationPath ? absoluteUrl(data.narrationPath) : null,
+		podcast_url: data.podcastPath ? mediaUrl(data.podcastPath) : null,
+		author_narration_url: data.narrationPath ? mediaUrl(data.narrationPath) : null,
 		audio_tracks: tracks.map((track) => ({
 			kind: track.kind,
 			label: track.label,
 			description: track.description,
-			url: absoluteUrl(track.path),
+			url: mediaUrl(track.path),
 			duration_seconds: track.durationSeconds ?? null,
 			voice: track.voice ?? null,
 			synthetic_voice: track.syntheticVoice ?? null,
