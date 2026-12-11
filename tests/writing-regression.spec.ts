@@ -64,6 +64,8 @@ test.describe('writing controls regression', () => {
 		await expect(podcast).toContainText('NotebookLM Podcast');
 		await expect(podcast).toContainText('AI-generated conversation');
 		await expect(page.locator('[data-writing-audio-kind="author-narration"]')).toHaveCount(0);
+		const podcastSource = await podcast.locator('source').getAttribute('src');
+		expect(podcastSource).toBeTruthy();
 
 		const manifestResponse = await page.request.get(`${BASE}/writing/manifest.json`);
 		expect(manifestResponse.ok()).toBeTruthy();
@@ -83,6 +85,17 @@ test.describe('writing controls regression', () => {
 		expect(podcastEntry.audio_tracks[0].label).toBe('NotebookLM Podcast');
 		expect(podcastEntry.audio_tracks[0].duration_seconds).toBeGreaterThan(0);
 		expect(podcastEntry.audio_tracks[0].synthetic_voice).toBeNull();
+		expect(podcastEntry.podcast_url).toMatch(/\/audio\/writing\/acp-ra\.m4a$/);
+		if (podcastSource!.startsWith('http')) {
+			expect(podcastEntry.podcast_url).toBe(podcastSource);
+			expect(podcastEntry.audio_tracks[0].url).toBe(podcastSource);
+		}
+
+		const articleSchema = (await page.locator('script[type="application/ld+json"]').allTextContents())
+			.map((value) => JSON.parse(value))
+			.find((value) => value['@type'] === 'Article');
+		expect(articleSchema.associatedMedia[0].contentUrl).toMatch(/\/audio\/writing\/acp-ra\.m4a$/);
+		if (podcastSource!.startsWith('http')) expect(articleSchema.associatedMedia[0].contentUrl).toBe(podcastSource);
 	});
 
 	test('capacity paper publishes its canonical HTML, PDF, and mobile layout', async ({ page }) => {
