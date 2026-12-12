@@ -1,0 +1,4430 @@
+{
+	"schema_version": "2.0",
+	"slug": "agentic-information-enterprise",
+	"audio_path": "/audio/writing/agentic-information-enterprise-narration.m4a",
+	"duration_seconds": 3292.335057,
+	"alignment": "preserved-render-segments+whisper-word-timestamps+canonical-sentence-mapping",
+	"cues": [
+		{
+			"start": 0.0,
+			"end": 234.55,
+			"section_id": "executive-summary",
+			"label": "Executive Summary"
+		},
+		{
+			"start": 234.55,
+			"end": 401.52,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"label": "From Agent Control To Institutional Employment"
+		},
+		{
+			"start": 401.52,
+			"end": 443.12,
+			"section_id": "2-the-institutional-boundary",
+			"label": "The Institutional Boundary"
+		},
+		{
+			"start": 443.12,
+			"end": 599.22,
+			"section_id": "reserved-human-authority",
+			"label": "Reserved Human Authority"
+		},
+		{
+			"start": 599.22,
+			"end": 859.04,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"label": "DoW CIO As The Proving Ground"
+		},
+		{
+			"start": 859.04,
+			"end": 873.26,
+			"section_id": "4-the-workforce-operating-model",
+			"label": "The Workforce Operating Model"
+		},
+		{
+			"start": 873.26,
+			"end": 966.77,
+			"section_id": "41-workforce-employment-profile",
+			"label": "Workforce Employment Profile"
+		},
+		{
+			"start": 966.77,
+			"end": 1038.73,
+			"section_id": "42-authority-and-responsibility-graph",
+			"label": "Authority And Responsibility Graph"
+		},
+		{
+			"start": 1038.73,
+			"end": 1079.39,
+			"section_id": "43-capacity-ledger",
+			"label": "Capacity Ledger"
+		},
+		{
+			"start": 1079.39,
+			"end": 1120.6,
+			"section_id": "44-agent-registry",
+			"label": "Agent Registry"
+		},
+		{
+			"start": 1120.6,
+			"end": 1138.2,
+			"section_id": "5-concept-of-operations",
+			"label": "Concept Of Operations"
+		},
+		{
+			"start": 1138.2,
+			"end": 1231.99,
+			"section_id": "51-operating-lifecycle",
+			"label": "Operating Lifecycle"
+		},
+		{
+			"start": 1231.99,
+			"end": 1332.58,
+			"section_id": "52-operating-states",
+			"label": "Operating States"
+		},
+		{
+			"start": 1332.58,
+			"end": 1556.22,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"label": "Worked Mission Thread: Policy-Impact Agent"
+		},
+		{
+			"start": 1556.22,
+			"end": 1644.7,
+			"section_id": "6-control-assurance-and-risk",
+			"label": "Control, Assurance, And Risk"
+		},
+		{
+			"start": 1644.7,
+			"end": 1728.97,
+			"section_id": "61-effective-authority",
+			"label": "Effective Authority"
+		},
+		{
+			"start": 1728.97,
+			"end": 1868.83,
+			"section_id": "62-multidimensional-risk-classification",
+			"label": "Multidimensional Risk Classification"
+		},
+		{
+			"start": 1868.83,
+			"end": 1939.75,
+			"section_id": "63-identity-credentials-and-communications",
+			"label": "Identity, Credentials, And Communications"
+		},
+		{
+			"start": 1939.75,
+			"end": 2293.68,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"label": "Decision Rights And Institutional Ownership"
+		},
+		{
+			"start": 2293.68,
+			"end": 2298.02,
+			"section_id": "8-information-records-cybersecurity-and-acquisition",
+			"label": "Information, Records, Cybersecurity, And Acquisition"
+		},
+		{
+			"start": 2298.02,
+			"end": 2352.2,
+			"section_id": "81-evidence-is-not-the-same-as-a-federal-record",
+			"label": "Evidence Is Not The Same As A Federal Record"
+		},
+		{
+			"start": 2352.2,
+			"end": 2436.55,
+			"section_id": "82-privacy-and-cybersecurity-remain-independent-control-domains",
+			"label": "Privacy And Cybersecurity Remain Independent Control Domains"
+		},
+		{
+			"start": 2436.55,
+			"end": 2482.23,
+			"section_id": "83-acquisition-and-portability",
+			"label": "Acquisition And Portability"
+		},
+		{
+			"start": 2482.23,
+			"end": 2497.62,
+			"section_id": "9-mission-performance-and-workforce-legitimacy",
+			"label": "Mission Performance And Workforce Legitimacy"
+		},
+		{
+			"start": 2497.62,
+			"end": 2592.94,
+			"section_id": "91-measurement-model",
+			"label": "Measurement Model"
+		},
+		{
+			"start": 2592.94,
+			"end": 2626.52,
+			"section_id": "92-supervision-as-a-designed-function",
+			"label": "Supervision As A Designed Function"
+		},
+		{
+			"start": 2626.52,
+			"end": 2699.47,
+			"section_id": "93-human-capital-and-workforce-legitimacy",
+			"label": "Human Capital And Workforce Legitimacy"
+		},
+		{
+			"start": 2699.47,
+			"end": 2905.84,
+			"section_id": "10-fielding-strategy",
+			"label": "Fielding Strategy"
+		},
+		{
+			"start": 2905.84,
+			"end": 2968.08,
+			"section_id": "101-initial-dow-cio-demonstration",
+			"label": "Initial DoW CIO Demonstration"
+		},
+		{
+			"start": 2968.08,
+			"end": 3006.57,
+			"section_id": "102-scaling-rules",
+			"label": "Scaling Rules"
+		},
+		{
+			"start": 3006.57,
+			"end": 3109.8,
+			"section_id": "conclusion",
+			"label": "Conclusion"
+		},
+		{
+			"start": 3109.8,
+			"end": 3151.36,
+			"section_id": "appendix-a-illustrative-workforce-employment-profile",
+			"label": "Appendix A: Illustrative Workforce Employment Profile"
+		},
+		{
+			"start": 3151.36,
+			"end": 3292.34,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"label": "Appendix B: Minimum Portability And Standards Map"
+		}
+	],
+	"sentences": [
+		{
+			"start": 33.96,
+			"end": 37.7,
+			"section_id": "executive-summary",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 62,
+			"text": "The Department's next agentic problem is not access to models."
+		},
+		{
+			"start": 37.7,
+			"end": 39.76,
+			"section_id": "executive-summary",
+			"block_index": 0,
+			"text_start": 63,
+			"text_end": 94,
+			"text": "It is institutional employment."
+		},
+		{
+			"start": 39.76,
+			"end": 52.4,
+			"section_id": "executive-summary",
+			"block_index": 0,
+			"text_start": 95,
+			"text_end": 320,
+			"text": "The agentic information enterprise is the resulting mixed human-and-software operating environment: non-person agents receive bounded work through common identity, authority, assurance, acceptance, and performance mechanisms."
+		},
+		{
+			"start": 52.4,
+			"end": 61.66,
+			"section_id": "executive-summary",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 136,
+			"text": "Software can now receive tasking, retrieve authoritative information, invoke tools, maintain context, and act across enterprise systems."
+		},
+		{
+			"start": 61.66,
+			"end": 71.98,
+			"section_id": "executive-summary",
+			"block_index": 1,
+			"text_start": 137,
+			"text_end": 316,
+			"text": "Procurement alone does not determine what work may be assigned, which decisions remain human, how outputs become authoritative, what evidence survives, or who remains accountable."
+		},
+		{
+			"start": 71.98,
+			"end": 75.5,
+			"section_id": "executive-summary",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 52,
+			"text": "That gap separates productivity from force creation."
+		},
+		{
+			"start": 75.5,
+			"end": 78.54,
+			"section_id": "executive-summary",
+			"block_index": 2,
+			"text_start": 53,
+			"text_end": 100,
+			"text": "A copilot helps a person perform existing work."
+		},
+		{
+			"start": 78.54,
+			"end": 94.44,
+			"section_id": "executive-summary",
+			"block_index": 2,
+			"text_start": 101,
+			"text_end": 361,
+			"text": "An employed agent becomes additional assignable capacity: it receives bounded Work Units, operates through a durable non-person identity, uses approved data and tools, produces evidence, escalates exceptions, and returns work through a defined acceptance path."
+		},
+		{
+			"start": 94.44,
+			"end": 96.24,
+			"section_id": "executive-summary",
+			"block_index": 2,
+			"text_start": 362,
+			"text_end": 382,
+			"text": "It remains software."
+		},
+		{
+			"start": 96.24,
+			"end": 104.6,
+			"section_id": "executive-summary",
+			"block_index": 2,
+			"text_start": 383,
+			"text_end": 514,
+			"text": "It does not occupy a billet, hold public office, accept governmental risk, issue policy, or acquire independent decision authority."
+		},
+		{
+			"start": 104.6,
+			"end": 108.62,
+			"section_id": "executive-summary",
+			"block_index": 2,
+			"text_start": 515,
+			"text_end": 589,
+			"text": "Workforce creation is an operating model, not a grant of legal personhood."
+		},
+		{
+			"start": 108.62,
+			"end": 113.78,
+			"section_id": "executive-summary",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 76,
+			"text": "This paper proposes that operating model for the DoD Information Enterprise."
+		},
+		{
+			"start": 113.78,
+			"end": 121.02,
+			"section_id": "executive-summary",
+			"block_index": 3,
+			"text_start": 77,
+			"text_end": 233,
+			"text": "It is the institutional layer above the Agent Control Plane Reference Architecture (ACP-RA) and Continuous Assurance Fabric Reference Architecture (CAF-RA)."
+		},
+		{
+			"start": 121.02,
+			"end": 130.42,
+			"section_id": "executive-summary",
+			"block_index": 3,
+			"text_start": 234,
+			"text_end": 392,
+			"text": "ACP determines what technical controls permit an agent to attempt, through which tools, under bounded technical permissions and retained Government authority."
+		},
+		{
+			"start": 130.42,
+			"end": 134.76,
+			"section_id": "executive-summary",
+			"block_index": 3,
+			"text_start": 393,
+			"text_end": 456,
+			"text": "CAF preserves and evaluates evidence of the resulting behavior."
+		},
+		{
+			"start": 134.76,
+			"end": 145.96,
+			"section_id": "executive-summary",
+			"block_index": 3,
+			"text_start": 457,
+			"text_end": 642,
+			"text": "The workforce operating concept determines what work the agent receives, who supervises and accepts it, how its net capacity is measured, and when it is scaled, constrained, or retired."
+		},
+		{
+			"start": 145.96,
+			"end": 148.27,
+			"section_id": "executive-summary",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 36,
+			"text": "The model rests on three constructs:"
+		},
+		{
+			"start": 148.27,
+			"end": 162.83,
+			"section_id": "executive-summary",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 219,
+			"text": "A Workforce Employment Profile defines the mission function, eligible Work Units, identity, sponsor, tools, data, supervision, reserved human decisions, resource budget, evidence, and retirement conditions for an agent."
+		},
+		{
+			"start": 162.83,
+			"end": 173.25,
+			"section_id": "executive-summary",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 179,
+			"text": "An Authority and Responsibility Graph preserves the traceable chain from governing authority to accountable official, delegated work, agent action, evidence, and human acceptance."
+		},
+		{
+			"start": 173.25,
+			"end": 182.79,
+			"section_id": "executive-summary",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 162,
+			"text": "A Capacity Ledger determines whether the deployment created useful throughput after supervision, assurance, rework, platform, and sustainment burdens are counted."
+		},
+		{
+			"start": 182.79,
+			"end": 186.75,
+			"section_id": "executive-summary",
+			"block_index": 8,
+			"text_start": 0,
+			"text_end": 38,
+			"text": "DoW CIO is the correct proving ground."
+		},
+		{
+			"start": 186.75,
+			"end": 201.99,
+			"section_id": "executive-summary",
+			"block_index": 8,
+			"text_start": 39,
+			"text_end": 281,
+			"text": "Its responsibilities for enterprise architecture, cybersecurity, identity, records, IT investment, policy, and the digital workforce contain evidence-heavy staff work that is consequential but decomposable, reviewable, and largely reversible."
+		},
+		{
+			"start": 201.99,
+			"end": 212.25,
+			"section_id": "executive-summary",
+			"block_index": 8,
+			"text_start": 282,
+			"text_end": 455,
+			"text": "Agents can trace policy impacts, evaluate architecture conformance, prepare continuous-monitoring and authorization evidence, analyze portfolio data, and surface exceptions."
+		},
+		{
+			"start": 212.25,
+			"end": 218.73,
+			"section_id": "executive-summary",
+			"block_index": 8,
+			"text_start": 456,
+			"text_end": 549,
+			"text": "Humans retain issuance, waiver, certification, authorization, investment, and risk decisions."
+		},
+		{
+			"start": 218.73,
+			"end": 226.89,
+			"section_id": "executive-summary",
+			"block_index": 9,
+			"text_start": 0,
+			"text_end": 150,
+			"text": "The Department will create agentic capacity either deliberately or by accumulation, one local workflow, vendor feature, and service account at a time."
+		},
+		{
+			"start": 226.89,
+			"end": 234.54,
+			"section_id": "executive-summary",
+			"block_index": 9,
+			"text_start": 151,
+			"text_end": 284,
+			"text": "The choice is whether that capacity enters the information enterprise as governed force creation or as an unmanaged shadow workforce."
+		},
+		{
+			"start": 237.85,
+			"end": 241.45,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 56,
+			"text": "This paper uses current Department of War office titles."
+		},
+		{
+			"start": 241.45,
+			"end": 248.85,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 0,
+			"text_start": 57,
+			"text_end": 162,
+			"text": "Legacy DoD issuance titles and the established term DoD Information Enterprise are retained as published."
+		},
+		{
+			"start": 248.85,
+			"end": 251.91,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 43,
+			"text": "Code-as-Policy makes governance executable."
+		},
+		{
+			"start": 251.91,
+			"end": 255.31,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 1,
+			"text_start": 44,
+			"text_end": 96,
+			"text": "Force Creation identifies the strategic opportunity."
+		},
+		{
+			"start": 255.31,
+			"end": 259.83,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 1,
+			"text_start": 97,
+			"text_end": 136,
+			"text": "ACP-RA defines governed bounded action."
+		},
+		{
+			"start": 259.83,
+			"end": 264.81,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 1,
+			"text_start": 137,
+			"text_end": 189,
+			"text": "CAF-RA preserves and evaluates evidence of behavior."
+		},
+		{
+			"start": 264.81,
+			"end": 273.19,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 1,
+			"text_start": 190,
+			"text_end": 342,
+			"text": "This operating concept supplies the institutional layer: how the Department assigns agent work and incorporates accepted results into mission processes."
+		},
+		{
+			"start": 273.19,
+			"end": 283.15,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 165,
+			"text": "A Work Unit is a bounded task thread with an authoritative source, assigned outcome, permitted actions, acceptance criteria, accountable owner, and recorded closure."
+		},
+		{
+			"start": 283.15,
+			"end": 290.87,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 2,
+			"text_start": 166,
+			"text_end": 287,
+			"text": "It is the unit of assignment, evidence, supervision, and performance, not the agent, token, tool call, or operating hour."
+		},
+		{
+			"start": 290.87,
+			"end": 299.15,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 135,
+			"text": "The 2026 Artificial Intelligence Strategy for the Department of War designates Enterprise Agents as one of seven Pace-Setting Projects."
+		},
+		{
+			"start": 299.15,
+			"end": 310.87,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 3,
+			"text_start": 136,
+			"text_end": 341,
+			"text": "Each PSP has a program leader and sponsoring organization; the Chief Digital and Artificial Intelligence Officer (CDAO) enables the projects, establishes common metrics, and provides foundational enablers."
+		},
+		{
+			"start": 310.87,
+			"end": 329.45,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 3,
+			"text_start": 342,
+			"text_end": 638,
+			"text": "The strategy directs CDAO and the CIO to use their respective authorities for capability delivery, including cross-domain data access and rapid authorization-to-operate (ATO) reciprocity, while the Under Secretary of War for Research and Engineering (USW(R&E)) operates the Barrier Removal Board."
+		},
+		{
+			"start": 329.45,
+			"end": 337.11,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 3,
+			"text_start": 639,
+			"text_end": 709,
+			"text": "It does not designate CIO or CDAO as the sole Enterprise Agents owner."
+		},
+		{
+			"start": 337.11,
+			"end": 347.59,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 3,
+			"text_start": 710,
+			"text_end": 864,
+			"text": "DoW CIO's Fulcrum strategy supplies the information-enterprise context across warfighting IT, networks and compute, governance, and the digital workforce."
+		},
+		{
+			"start": 347.59,
+			"end": 350.71,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 43,
+			"text": "Commercial platforms confirm the direction."
+		},
+		{
+			"start": 350.71,
+			"end": 366.87,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 4,
+			"text_start": 44,
+			"text_end": 255,
+			"text": "Microsoft Agent 365, Workday's Agent System of Record, ServiceNow AI Control Tower, and AWS AgentCore Policy are normalizing identity, sponsorship, lifecycle, policy enforcement, observability, and cost control."
+		},
+		{
+			"start": 366.87,
+			"end": 373.86,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 4,
+			"text_start": 256,
+			"text_end": 344,
+			"text": "The NIST AI Agent Standards Initiative is advancing agent interoperability and security."
+		},
+		{
+			"start": 373.86,
+			"end": 377.82,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 59,
+			"text": "Those capabilities are necessary but no longer distinctive."
+		},
+		{
+			"start": 377.82,
+			"end": 388.38,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 5,
+			"text_start": 60,
+			"text_end": 244,
+			"text": "The Department's remaining problem is binding them to governmental authority, reserved decisions, mission acceptance, records, risk, enterprise architecture, and public accountability."
+		},
+		{
+			"start": 388.38,
+			"end": 391.04,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 5,
+			"text_start": 245,
+			"text_end": 268,
+			"text": "ACP mediates authority."
+		},
+		{
+			"start": 391.04,
+			"end": 395.22,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 5,
+			"text_start": 269,
+			"text_end": 318,
+			"text": "CAF preserves and evaluates evidence of behavior."
+		},
+		{
+			"start": 395.22,
+			"end": 401.52,
+			"section_id": "1-from-agent-control-to-institutional-employment",
+			"block_index": 5,
+			"text_start": 319,
+			"text_end": 450,
+			"text": "The workforce operating concept determines whether the resulting work has earned institutional acceptance and continued employment."
+		},
+		{
+			"start": 404.2,
+			"end": 405.96,
+			"section_id": "2-the-institutional-boundary",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 21,
+			"text": "An agent is software."
+		},
+		{
+			"start": 405.96,
+			"end": 422.96,
+			"section_id": "2-the-institutional-boundary",
+			"block_index": 0,
+			"text_start": 22,
+			"text_end": 306,
+			"text": "Treating software with durable identity, assigned work, enterprise access, bounded tool permissions, and persistent context as workforce capacity is an operating model, not legal personality, employment status, public office, command authority, or independent governmental discretion."
+		},
+		{
+			"start": 422.96,
+			"end": 430.11,
+			"section_id": "2-the-institutional-boundary",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 113,
+			"text": "Agents do not occupy billets, count toward end strength, or become members of the Total Force under DoDD 5124.02."
+		},
+		{
+			"start": 431.52,
+			"end": 437.76,
+			"section_id": "2-the-institutional-boundary",
+			"block_index": 1,
+			"text_start": 114,
+			"text_end": 213,
+			"text": "Non-person entity (NPE) identity establishes technical accountability, not institutional authority."
+		},
+		{
+			"start": 437.76,
+			"end": 443.12,
+			"section_id": "2-the-institutional-boundary",
+			"block_index": 1,
+			"text_start": 214,
+			"text_end": 313,
+			"text": "The question is what work may be assigned, which effects are permitted, and who accepts the result."
+		},
+		{
+			"start": 445.28,
+			"end": 448.46,
+			"section_id": "reserved-human-authority",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 54,
+			"text": "Tasking applies to work and bounded technical actions."
+		},
+		{
+			"start": 448.46,
+			"end": 451.04,
+			"section_id": "reserved-human-authority",
+			"block_index": 0,
+			"text_start": 55,
+			"text_end": 96,
+			"text": "It does not transfer governmental office."
+		},
+		{
+			"start": 451.04,
+			"end": 459.42,
+			"section_id": "reserved-human-authority",
+			"block_index": 0,
+			"text_start": 97,
+			"text_end": 241,
+			"text": "Agents may prepare evidence, synthesize sources, identify conflicts, draft products, route work, and perform reversible actions when authorized."
+		},
+		{
+			"start": 459.42,
+			"end": 466.63,
+			"section_id": "reserved-human-authority",
+			"block_index": 0,
+			"text_start": 242,
+			"text_end": 360,
+			"text": "They may not independently exercise authorities assigned by law, regulation, policy, warrant, command, or appointment."
+		},
+		{
+			"start": 468.62,
+			"end": 471.03,
+			"section_id": "reserved-human-authority",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 47,
+			"text": "Policy issuance or authoritative interpretation"
+		},
+		{
+			"start": 472.42,
+			"end": 476.47,
+			"section_id": "reserved-human-authority",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 61,
+			"text": "Trace sources, draft language, identify impacts and conflicts"
+		},
+		{
+			"start": 478.28,
+			"end": 481.87,
+			"section_id": "reserved-human-authority",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 59,
+			"text": "Authorized official interprets, approves, and issues policy"
+		},
+		{
+			"start": 484.16,
+			"end": 486.27,
+			"section_id": "reserved-human-authority",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 46,
+			"text": "Cybersecurity authorization or risk acceptance"
+		},
+		{
+			"start": 487.62,
+			"end": 491.13,
+			"section_id": "reserved-human-authority",
+			"block_index": 8,
+			"text_start": 0,
+			"text_end": 57,
+			"text": "Assemble evidence, test completeness, identify exceptions"
+		},
+		{
+			"start": 492.92,
+			"end": 502.07,
+			"section_id": "reserved-human-authority",
+			"block_index": 9,
+			"text_start": 0,
+			"text_end": 168,
+			"text": "The Authorizing Official (AO), who must be Government personnel, determines whether system risk is acceptable and approves, denies, conditions, or revokes authorization"
+		},
+		{
+			"start": 504.22,
+			"end": 506.75,
+			"section_id": "reserved-human-authority",
+			"block_index": 10,
+			"text_start": 0,
+			"text_end": 47,
+			"text": "Architecture standard, certification, or waiver"
+		},
+		{
+			"start": 507.94,
+			"end": 510.75,
+			"section_id": "reserved-human-authority",
+			"block_index": 11,
+			"text_start": 0,
+			"text_end": 52,
+			"text": "Evaluate conformance and prepare supporting material"
+		},
+		{
+			"start": 512.64,
+			"end": 515.47,
+			"section_id": "reserved-human-authority",
+			"block_index": 12,
+			"text_start": 0,
+			"text_end": 48,
+			"text": "Authorized official decides and executes the act"
+		},
+		{
+			"start": 517.14,
+			"end": 518.31,
+			"section_id": "reserved-human-authority",
+			"block_index": 13,
+			"text_start": 0,
+			"text_end": 18,
+			"text": "Contractual action"
+		},
+		{
+			"start": 519.62,
+			"end": 521.71,
+			"section_id": "reserved-human-authority",
+			"block_index": 14,
+			"text_start": 0,
+			"text_end": 40,
+			"text": "Prepare and validate supporting material"
+		},
+		{
+			"start": 523.46,
+			"end": 528.69,
+			"section_id": "reserved-human-authority",
+			"block_index": 15,
+			"text_start": 0,
+			"text_end": 97,
+			"text": "A contracting officer acting within the limits of a valid warrant executes the contractual action"
+		},
+		{
+			"start": 529.88,
+			"end": 534.93,
+			"section_id": "reserved-human-authority",
+			"block_index": 16,
+			"text_start": 0,
+			"text_end": 71,
+			"text": "Personnel, adjudicative, disciplinary, command, or operational decision"
+		},
+		{
+			"start": 536.24,
+			"end": 539.07,
+			"section_id": "reserved-human-authority",
+			"block_index": 17,
+			"text_start": 0,
+			"text_end": 54,
+			"text": "Organize evidence and provide bounded decision support"
+		},
+		{
+			"start": 540.88,
+			"end": 543.87,
+			"section_id": "reserved-human-authority",
+			"block_index": 18,
+			"text_start": 0,
+			"text_end": 44,
+			"text": "Authorized human decides, directs, and signs"
+		},
+		{
+			"start": 545.98,
+			"end": 547.35,
+			"section_id": "reserved-human-authority",
+			"block_index": 19,
+			"text_start": 0,
+			"text_end": 31,
+			"text": "Official external communication"
+		},
+		{
+			"start": 548.7,
+			"end": 550.93,
+			"section_id": "reserved-human-authority",
+			"block_index": 20,
+			"text_start": 0,
+			"text_end": 44,
+			"text": "Draft, validate, and route the communication"
+		},
+		{
+			"start": 553.06,
+			"end": 558.7,
+			"section_id": "reserved-human-authority",
+			"block_index": 21,
+			"text_start": 0,
+			"text_end": 93,
+			"text": "Authorized human approves transmission unless a bounded service notification is preauthorized"
+		},
+		{
+			"start": 558.7,
+			"end": 566.02,
+			"section_id": "reserved-human-authority",
+			"block_index": 22,
+			"text_start": 0,
+			"text_end": 87,
+			"text": "FAR Subpart 7.5 is a useful contractor-focused analogy, not a direct rule for software."
+		},
+		{
+			"start": 566.02,
+			"end": 576.16,
+			"section_id": "reserved-human-authority",
+			"block_index": 22,
+			"text_start": 88,
+			"text_end": 261,
+			"text": "If an effect depends on the office, judgment, certification, risk acceptance, or accountability of an authorized person, an agent may support but cannot hold that authority."
+		},
+		{
+			"start": 576.16,
+			"end": 579.2,
+			"section_id": "reserved-human-authority",
+			"block_index": 23,
+			"text_start": 0,
+			"text_end": 61,
+			"text": "Completion means the agent satisfied technical exit criteria."
+		},
+		{
+			"start": 579.2,
+			"end": 586.42,
+			"section_id": "reserved-human-authority",
+			"block_index": 23,
+			"text_start": 62,
+			"text_end": 167,
+			"text": "Closure means the designated acceptance mechanism accepted, rejected, corrected, or escalated the result."
+		},
+		{
+			"start": 586.42,
+			"end": 589.86,
+			"section_id": "reserved-human-authority",
+			"block_index": 23,
+			"text_start": 168,
+			"text_end": 232,
+			"text": "Reserved decisions always require the authorized human official."
+		},
+		{
+			"start": 589.86,
+			"end": 599.22,
+			"section_id": "reserved-human-authority",
+			"block_index": 23,
+			"text_start": 233,
+			"text_end": 391,
+			"text": "Automated acceptance is permissible only for explicitly preauthorized, non-reserved, bounded effects with a named accountable owner and tested exception path."
+		},
+		{
+			"start": 603.36,
+			"end": 611.78,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 117,
+			"text": "DoW CIO is not the sole owner of the Department's agentic workforce, but it is the correct enterprise proving ground."
+		},
+		{
+			"start": 611.78,
+			"end": 630.6,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 0,
+			"text_start": 118,
+			"text_end": 344,
+			"text": "DoDD 5144.02 assigns the CIO responsibilities spanning the information enterprise, architecture and standards, cybersecurity, interoperability, records and information management, IT investment, and the IT and cyber workforce."
+		},
+		{
+			"start": 630.6,
+			"end": 639.28,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 0,
+			"text_start": 345,
+			"text_end": 497,
+			"text": "Those responsibilities contain the precise combination of evidence, coordination, policy, and review work needed to demonstrate governed force creation."
+		},
+		{
+			"start": 639.28,
+			"end": 641.52,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 42,
+			"text": "The proving-ground approach is deliberate."
+		},
+		{
+			"start": 641.52,
+			"end": 657.48,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 1,
+			"text_start": 43,
+			"text_end": 266,
+			"text": "DoW CIO can validate the operating model against its own mission responsibilities, establish reusable enterprise patterns with CDAO and the Components, and avoid claiming ownership over mission functions assigned elsewhere."
+		},
+		{
+			"start": 657.48,
+			"end": 661.0,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 1,
+			"text_start": 267,
+			"text_end": 324,
+			"text": "The initial objective is not a universal agent workforce."
+		},
+		{
+			"start": 661.0,
+			"end": 664.97,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 1,
+			"text_start": 325,
+			"text_end": 396,
+			"text": "It is an evidence-backed method that can be generalized after it works."
+		},
+		{
+			"start": 668.6,
+			"end": 670.69,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 37,
+			"text": "Enterprise architecture and standards"
+		},
+		{
+			"start": 672.2,
+			"end": 675.37,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 8,
+			"text_start": 0,
+			"text_end": 61,
+			"text": "Evaluate an architecture package against applicable standards"
+		},
+		{
+			"start": 677.28,
+			"end": 681.91,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 9,
+			"text_start": 0,
+			"text_end": 78,
+			"text": "Build source traceability, identify deviations, and draft conformance findings"
+		},
+		{
+			"start": 683.64,
+			"end": 686.25,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 10,
+			"text_start": 0,
+			"text_end": 40,
+			"text": "Establish, interpret, or waive standards"
+		},
+		{
+			"start": 687.96,
+			"end": 690.21,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 11,
+			"text_start": 0,
+			"text_end": 47,
+			"text": "Source-linked findings and approved disposition"
+		},
+		{
+			"start": 693.97,
+			"end": 700.4,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 12,
+			"text_start": 0,
+			"text_end": 105,
+			"text": "Cybersecurity, identity, credential, and access management (ICAM), zero trust, and authorization evidence"
+		},
+		{
+			"start": 701.99,
+			"end": 706.3,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 13,
+			"text_start": 0,
+			"text_end": 66,
+			"text": "Evaluate identity, access, evidence currency, and control coverage"
+		},
+		{
+			"start": 707.93,
+			"end": 713.86,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 14,
+			"text_start": 0,
+			"text_end": 88,
+			"text": "Map requirements; identify missing, stale, excessive, or conflicting evidence and access"
+		},
+		{
+			"start": 715.55,
+			"end": 731.16,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 15,
+			"text_start": 0,
+			"text_end": 193,
+			"text": "CIO establishes ICAM policy and standards and approves enterprise authoritative attribute services; system and resource owners define and enforce access; the AO makes the authorization decision"
+		},
+		{
+			"start": 732.71,
+			"end": 735.74,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 16,
+			"text_start": 0,
+			"text_end": 53,
+			"text": "Conformance map, exceptions, and accountable decision"
+		},
+		{
+			"start": 739.59,
+			"end": 743.72,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 17,
+			"text_start": 0,
+			"text_end": 63,
+			"text": "Software, cloud, infrastructure, and IT portfolio modernization"
+		},
+		{
+			"start": 745.47,
+			"end": 751.28,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 18,
+			"text_start": 0,
+			"text_end": 84,
+			"text": "Assess implementation, cost, performance, duplication, risk, and strategic alignment"
+		},
+		{
+			"start": 752.83,
+			"end": 757.72,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 19,
+			"text_start": 0,
+			"text_end": 80,
+			"text": "Trace outcomes and dependencies; surface technical debt, anomalies, and barriers"
+		},
+		{
+			"start": 759.73,
+			"end": 765.44,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 20,
+			"text_start": 0,
+			"text_end": 83,
+			"text": "Set priorities; certify, modify, or terminate investments; direct corrective action"
+		},
+		{
+			"start": 767.11,
+			"end": 768.98,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 21,
+			"text_start": 0,
+			"text_end": 39,
+			"text": "Accepted assessment and decision record"
+		},
+		{
+			"start": 772.47,
+			"end": 774.12,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 22,
+			"text_start": 0,
+			"text_end": 19,
+			"text": "Policy and guidance"
+		},
+		{
+			"start": 775.59,
+			"end": 778.34,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 23,
+			"text_start": 0,
+			"text_end": 48,
+			"text": "Assess the impact of new authorities or guidance"
+		},
+		{
+			"start": 780.29,
+			"end": 785.58,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 24,
+			"text_start": 0,
+			"text_end": 80,
+			"text": "Trace affected issuances, systems, organizations, and obligations; draft changes"
+		},
+		{
+			"start": 787.55,
+			"end": 791.22,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 25,
+			"text_start": 0,
+			"text_end": 59,
+			"text": "Officially interpret, coordinate, approve, and issue policy"
+		},
+		{
+			"start": 792.85,
+			"end": 795.46,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 26,
+			"text_start": 0,
+			"text_end": 48,
+			"text": "Authoritative source trace and approved issuance"
+		},
+		{
+			"start": 798.45,
+			"end": 801.02,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 27,
+			"text_start": 0,
+			"text_end": 34,
+			"text": "Records and information management"
+		},
+		{
+			"start": 802.51,
+			"end": 805.42,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 28,
+			"text_start": 0,
+			"text_end": 55,
+			"text": "Identify candidate records and disposition requirements"
+		},
+		{
+			"start": 807.17,
+			"end": 812.48,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 29,
+			"text_start": 0,
+			"text_end": 91,
+			"text": "Apply approved metadata and tagging rules, preserve provenance, and route records questions"
+		},
+		{
+			"start": 814.33,
+			"end": 822.18,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 30,
+			"text_start": 0,
+			"text_end": 113,
+			"text": "Records officials validate treatment and apply approved schedules; new or changed schedules require NARA approval"
+		},
+		{
+			"start": 823.75,
+			"end": 827.71,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 31,
+			"text_start": 0,
+			"text_end": 79,
+			"text": "Applicable disposition authority, hold status, and records-official instruction"
+		},
+		{
+			"start": 827.71,
+			"end": 844.33,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 32,
+			"text_start": 0,
+			"text_end": 274,
+			"text": "These Work Units share five useful properties: the authoritative sources can be identified; the work can be decomposed; evidence quality can be tested; human decision rights can be preserved; and rejected outputs can usually be corrected without irreversible mission effect."
+		},
+		{
+			"start": 844.33,
+			"end": 852.27,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 32,
+			"text_start": 275,
+			"text_end": 414,
+			"text": "That makes them a stronger first edge than public communication, autonomous personnel action, financial commitment, or operational command."
+		},
+		{
+			"start": 852.27,
+			"end": 854.99,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 33,
+			"text_start": 0,
+			"text_end": 43,
+			"text": "The mission map identifies eligible demand."
+		},
+		{
+			"start": 854.99,
+			"end": 858.92,
+			"section_id": "3-dow-cio-as-the-proving-ground",
+			"block_index": 33,
+			"text_start": 44,
+			"text_end": 119,
+			"text": "The workforce operating model converts that demand into bounded employment."
+		},
+		{
+			"start": 861.26,
+			"end": 865.28,
+			"section_id": "4-the-workforce-operating-model",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 70,
+			"text": "The operating model does not create a parallel technical architecture."
+		},
+		{
+			"start": 865.28,
+			"end": 872.81,
+			"section_id": "4-the-workforce-operating-model",
+			"block_index": 0,
+			"text_start": 71,
+			"text_end": 178,
+			"text": "It binds mission employment to ACP and CAF through three institutional artifacts and a supporting registry."
+		},
+		{
+			"start": 875.16,
+			"end": 882.0,
+			"section_id": "41-workforce-employment-profile",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 137,
+			"text": "The Workforce Employment Profile (WEP) is the authoritative management description of employment, not an independent source of authority."
+		},
+		{
+			"start": 882.0,
+			"end": 887.36,
+			"section_id": "41-workforce-employment-profile",
+			"block_index": 0,
+			"text_start": 138,
+			"text_end": 225,
+			"text": "It defines work, ownership, technical boundaries, acceptance, economics, and lifecycle."
+		},
+		{
+			"start": 887.36,
+			"end": 890.92,
+			"section_id": "41-workforce-employment-profile",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 29,
+			"text": "At minimum, the WEP includes:"
+		},
+		{
+			"start": 890.92,
+			"end": 899.12,
+			"section_id": "41-workforce-employment-profile",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 115,
+			"text": "Purpose and work: mission outcome; eligible, prohibited, and exception-only Work Units; priority and closure rules."
+		},
+		{
+			"start": 899.12,
+			"end": 908.58,
+			"section_id": "41-workforce-employment-profile",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 153,
+			"text": "Ownership and authority: sponsor, mission owner, supervisor, technical and sustainment owners, data steward, reserved decisions, and accepting officials."
+		},
+		{
+			"start": 908.58,
+			"end": 922.22,
+			"section_id": "41-workforce-employment-profile",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 190,
+			"text": "Identity and operating boundary: blueprint, deployment, and runtime identities; tools, data, systems, models, environments, communications, effects, consequence, reversibility, and exposure."
+		},
+		{
+			"start": 922.22,
+			"end": 933.54,
+			"section_id": "41-workforce-employment-profile",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 164,
+			"text": "Control and supervision: Trust Scope Manifest, policy bundle, Model Assurance Profiles, approval and sampling rules, evaluation, escalation, and degraded operation."
+		},
+		{
+			"start": 933.54,
+			"end": 942.89,
+			"section_id": "41-workforce-employment-profile",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 142,
+			"text": "Resources and evidence: duty cycle, concurrency, cost and compute budgets, Action Envelopes, Evidence Ledger, records, privacy, and retention."
+		},
+		{
+			"start": 944.06,
+			"end": 952.28,
+			"section_id": "41-workforce-employment-profile",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 133,
+			"text": "Lifecycle: change control, authorization status, review and expiration dates, renewal criteria, suspension, transfer, and retirement."
+		},
+		{
+			"start": 952.28,
+			"end": 966.71,
+			"section_id": "41-workforce-employment-profile",
+			"block_index": 8,
+			"text_start": 0,
+			"text_end": 179,
+			"text": "The WEP references rather than reproduces technical artifacts: ACP enforces the trust scope and policy; CAF binds actions, sources, outputs, exceptions, and approvals to evidence."
+		},
+		{
+			"start": 969.07,
+			"end": 976.37,
+			"section_id": "42-authority-and-responsibility-graph",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 125,
+			"text": "The Authority and Responsibility Graph (ARG) makes the source, delegation, execution, and acceptance of agent work queryable."
+		},
+		{
+			"start": 976.37,
+			"end": 982.69,
+			"section_id": "42-authority-and-responsibility-graph",
+			"block_index": 0,
+			"text_start": 126,
+			"text_end": 244,
+			"text": "It prevents authority from disappearing into a prompt, service account, orchestration script, or vendor configuration."
+		},
+		{
+			"start": 982.69,
+			"end": 987.17,
+			"section_id": "42-authority-and-responsibility-graph",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 54,
+			"text": "For every production Work Unit, the ARG should answer:"
+		},
+		{
+			"start": 987.17,
+			"end": 989.83,
+			"section_id": "42-authority-and-responsibility-graph",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 47,
+			"text": "What authority and official generated the work?"
+		},
+		{
+			"start": 989.83,
+			"end": 995.97,
+			"section_id": "42-authority-and-responsibility-graph",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 101,
+			"text": "Which employment, tasking, identity, model, tool, data, and credential conditions governed execution?"
+		},
+		{
+			"start": 995.97,
+			"end": 1001.57,
+			"section_id": "42-authority-and-responsibility-graph",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 93,
+			"text": "Which actions and effects occurred, what evidence supports them, and who accepted the result?"
+		},
+		{
+			"start": 1001.57,
+			"end": 1006.45,
+			"section_id": "42-authority-and-responsibility-graph",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 77,
+			"text": "Which change, revocation, performance, or incident altered future employment?"
+		},
+		{
+			"start": 1006.45,
+			"end": 1011.13,
+			"section_id": "42-authority-and-responsibility-graph",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 60,
+			"text": "The WEP narrows employment but does not originate authority."
+		},
+		{
+			"start": 1011.13,
+			"end": 1026.33,
+			"section_id": "42-authority-and-responsibility-graph",
+			"block_index": 6,
+			"text_start": 61,
+			"text_end": 216,
+			"text": "The ARG is a canonical relationship model resolved from policy, ICAM, tasking, ACP, CAF, and acceptance records, not necessarily a monolithic new database."
+		},
+		{
+			"start": 1026.33,
+			"end": 1038.68,
+			"section_id": "42-authority-and-responsibility-graph",
+			"block_index": 6,
+			"text_start": 217,
+			"text_end": 448,
+			"text": "It should be materialized where consequence, oversight, or audit needs justify it and remain traversable from an institutional decision to its contributing work, or from an agent action back to its authority and accepting official."
+		},
+		{
+			"start": 1040.13,
+			"end": 1047.09,
+			"section_id": "43-capacity-ledger",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 101,
+			"text": "The Capacity Ledger links mission demand, accepted Work Units, human burden, platform cost, and risk."
+		},
+		{
+			"start": 1047.09,
+			"end": 1056.83,
+			"section_id": "43-capacity-ledger",
+			"block_index": 0,
+			"text_start": 102,
+			"text_end": 271,
+			"text": "Capacity exists when throughput against a declared quality standard increases without equal or greater supervision, correction, assurance, platform, and incident burden."
+		},
+		{
+			"start": 1056.83,
+			"end": 1066.03,
+			"section_id": "43-capacity-ledger",
+			"block_index": 0,
+			"text_start": 272,
+			"text_end": 414,
+			"text": "For comparable work, the ledger separately reports net human capacity released, cost, quality, timeliness, risk, and newly created throughput."
+		},
+		{
+			"start": 1066.03,
+			"end": 1071.49,
+			"section_id": "43-capacity-ledger",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 86,
+			"text": "Agent-hours, tokens, autonomy percentages, and raw completion are operating telemetry."
+		},
+		{
+			"start": 1071.49,
+			"end": 1073.71,
+			"section_id": "43-capacity-ledger",
+			"block_index": 1,
+			"text_start": 87,
+			"text_end": 124,
+			"text": "They are not force-creation measures."
+		},
+		{
+			"start": 1073.71,
+			"end": 1078.9,
+			"section_id": "43-capacity-ledger",
+			"block_index": 1,
+			"text_start": 125,
+			"text_end": 226,
+			"text": "Reviewer acceptance alone is also insufficient when the product fails a predeclared quality standard."
+		},
+		{
+			"start": 1080.55,
+			"end": 1096.85,
+			"section_id": "44-agent-registry",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 154,
+			"text": "The supporting registry records deployment, lifecycle, owners, identity, WEP, trust scope, approved models and tools, environment, review, and retirement."
+		},
+		{
+			"start": 1096.85,
+			"end": 1100.79,
+			"section_id": "44-agent-registry",
+			"block_index": 0,
+			"text_start": 155,
+			"text_end": 261,
+			"text": "It integrates with ICAM, configuration, authorization, records, financial, and service-management systems."
+		},
+		{
+			"start": 1100.79,
+			"end": 1110.81,
+			"section_id": "44-agent-registry",
+			"block_index": 0,
+			"text_start": 262,
+			"text_end": 391,
+			"text": "Unregistered agents receive no production access; agents without a current WEP or resolvable ARG receive no production Work Unit."
+		},
+		{
+			"start": 1110.81,
+			"end": 1120.6,
+			"section_id": "44-agent-registry",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 143,
+			"text": "The WEP defines employment, the ARG traces authority and acceptance, and the Capacity Ledger determines whether the deployment should continue."
+		},
+		{
+			"start": 1122.32,
+			"end": 1127.22,
+			"section_id": "5-concept-of-operations",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 70,
+			"text": "The CONOPS follows work from demand through acceptance and retirement."
+		},
+		{
+			"start": 1127.22,
+			"end": 1130.32,
+			"section_id": "5-concept-of-operations",
+			"block_index": 0,
+			"text_start": 71,
+			"text_end": 128,
+			"text": "It does not assume that higher autonomy is the objective."
+		},
+		{
+			"start": 1130.32,
+			"end": 1137.49,
+			"section_id": "5-concept-of-operations",
+			"block_index": 0,
+			"text_start": 129,
+			"text_end": 260,
+			"text": "The objective is to create dependable capacity at the lowest operating authority and supervision burden that satisfies the mission."
+		},
+		{
+			"start": 1140.54,
+			"end": 1142.38,
+			"section_id": "51-operating-lifecycle",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 23,
+			"text": "Define demand and work."
+		},
+		{
+			"start": 1142.38,
+			"end": 1149.89,
+			"section_id": "51-operating-lifecycle",
+			"block_index": 0,
+			"text_start": 24,
+			"text_end": 153,
+			"text": "Establish the backlog, mission quality standard, baseline burden, authoritative sources, delegable tasks, and reserved decisions."
+		},
+		{
+			"start": 1151.32,
+			"end": 1153.68,
+			"section_id": "51-operating-lifecycle",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 31,
+			"text": "Design and evaluate employment."
+		},
+		{
+			"start": 1153.68,
+			"end": 1166.11,
+			"section_id": "51-operating-lifecycle",
+			"block_index": 1,
+			"text_start": 32,
+			"text_end": 192,
+			"text": "Create the WEP and ARG; test representative and adversarial Work Units, policy enforcement, evidence, degraded operation, revocation, and rollback in a sandbox."
+		},
+		{
+			"start": 1167.64,
+			"end": 1169.5,
+			"section_id": "51-operating-lifecycle",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 28,
+			"text": "Complete required approvals."
+		},
+		{
+			"start": 1169.5,
+			"end": 1183.91,
+			"section_id": "51-operating-lifecycle",
+			"block_index": 2,
+			"text_start": 29,
+			"text_end": 279,
+			"text": "The mission owner approves employment; designated identity and account authorities provision identity and accounts; system and control owners implement controls; the AO makes authorization decisions; other domain owners act within assigned authority."
+		},
+		{
+			"start": 1185.16,
+			"end": 1187.4,
+			"section_id": "51-operating-lifecycle",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 28,
+			"text": "Assign, execute, and accept."
+		},
+		{
+			"start": 1187.4,
+			"end": 1191.0,
+			"section_id": "51-operating-lifecycle",
+			"block_index": 3,
+			"text_start": 29,
+			"text_end": 90,
+			"text": "A human or approved deterministic rule assigns the Work Unit."
+		},
+		{
+			"start": 1191.0,
+			"end": 1201.63,
+			"section_id": "51-operating-lifecycle",
+			"block_index": 3,
+			"text_start": 91,
+			"text_end": 244,
+			"text": "ACP mediates consequential actions, CAF preserves and evaluates evidence, and the designated human or preauthorized acceptance mechanism closes the work."
+		},
+		{
+			"start": 1202.92,
+			"end": 1204.4,
+			"section_id": "51-operating-lifecycle",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 26,
+			"text": "Measure and review change."
+		},
+		{
+			"start": 1204.4,
+			"end": 1210.2,
+			"section_id": "51-operating-lifecycle",
+			"block_index": 4,
+			"text_start": 27,
+			"text_end": 99,
+			"text": "Record mission, burden, cost, control, workforce, and capacity outcomes."
+		},
+		{
+			"start": 1210.2,
+			"end": 1218.89,
+			"section_id": "51-operating-lifecycle",
+			"block_index": 4,
+			"text_start": 100,
+			"text_end": 227,
+			"text": "Changes to mission, work, models, tools, data, effects, supervision, authority, or permissions enter applicable change control."
+		},
+		{
+			"start": 1220.18,
+			"end": 1221.76,
+			"section_id": "51-operating-lifecycle",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 18,
+			"text": "Suspend or retire."
+		},
+		{
+			"start": 1221.76,
+			"end": 1231.97,
+			"section_id": "51-operating-lifecycle",
+			"block_index": 5,
+			"text_start": 19,
+			"text_end": 197,
+			"text": "Stop tasking, revoke action credentials, freeze or transfer open work, preserve required evidence, complete records and closeout obligations, and archive the employment decision."
+		},
+		{
+			"start": 1233.59,
+			"end": 1237.83,
+			"section_id": "52-operating-states",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 69,
+			"text": "The registry separates lifecycle status from runtime operating state."
+		},
+		{
+			"start": 1237.83,
+			"end": 1246.71,
+			"section_id": "52-operating-states",
+			"block_index": 0,
+			"text_start": 70,
+			"text_end": 205,
+			"text": "Fielding gates authorize lifecycle transitions; operating conditions trigger normal, degraded, suspended, or incident-contained states."
+		},
+		{
+			"start": 1246.71,
+			"end": 1247.38,
+			"section_id": "52-operating-states",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 6,
+			"text": "Normal"
+		},
+		{
+			"start": 1248.71,
+			"end": 1253.5,
+			"section_id": "52-operating-states",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 75,
+			"text": "Required authority, controls, owners, services, and evaluations are current"
+		},
+		{
+			"start": 1254.87,
+			"end": 1258.08,
+			"section_id": "52-operating-states",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 33,
+			"text": "Perform Work Units inside the WEP"
+		},
+		{
+			"start": 1259.53,
+			"end": 1262.65,
+			"section_id": "52-operating-states",
+			"block_index": 8,
+			"text_start": 0,
+			"text_end": 38,
+			"text": "Continue while minimum conditions hold"
+		},
+		{
+			"start": 1262.65,
+			"end": 1263.32,
+			"section_id": "52-operating-states",
+			"block_index": 9,
+			"text_start": 0,
+			"text_end": 8,
+			"text": "Degraded"
+		},
+		{
+			"start": 1264.71,
+			"end": 1268.44,
+			"section_id": "52-operating-states",
+			"block_index": 10,
+			"text_start": 0,
+			"text_end": 69,
+			"text": "A dependency or quality signal weakens without evidence of compromise"
+		},
+		{
+			"start": 1269.89,
+			"end": 1273.74,
+			"section_id": "52-operating-states",
+			"block_index": 11,
+			"text_start": 0,
+			"text_end": 67,
+			"text": "Narrow to the approved profile; continue only with durable evidence"
+		},
+		{
+			"start": 1275.21,
+			"end": 1278.14,
+			"section_id": "52-operating-states",
+			"block_index": 12,
+			"text_start": 0,
+			"text_end": 49,
+			"text": "Restore the dependency and revalidate queued work"
+		},
+		{
+			"start": 1279.15,
+			"end": 1279.82,
+			"section_id": "52-operating-states",
+			"block_index": 13,
+			"text_start": 0,
+			"text_end": 9,
+			"text": "Suspended"
+		},
+		{
+			"start": 1281.53,
+			"end": 1284.94,
+			"section_id": "52-operating-states",
+			"block_index": 14,
+			"text_start": 0,
+			"text_end": 61,
+			"text": "Authority, ownership, controls, or performance become invalid"
+		},
+		{
+			"start": 1286.23,
+			"end": 1290.38,
+			"section_id": "52-operating-states",
+			"block_index": 15,
+			"text_start": 0,
+			"text_end": 65,
+			"text": "Stop tasking and action sessions; revoke credentials; freeze work"
+		},
+		{
+			"start": 1291.97,
+			"end": 1294.02,
+			"section_id": "52-operating-states",
+			"block_index": 16,
+			"text_start": 0,
+			"text_end": 34,
+			"text": "Correct and reauthorize, or retire"
+		},
+		{
+			"start": 1295.49,
+			"end": 1296.26,
+			"section_id": "52-operating-states",
+			"block_index": 17,
+			"text_start": 0,
+			"text_end": 18,
+			"text": "Incident-contained"
+		},
+		{
+			"start": 1297.99,
+			"end": 1302.38,
+			"section_id": "52-operating-states",
+			"block_index": 18,
+			"text_start": 0,
+			"text_end": 79,
+			"text": "Suspected compromise, unauthorized effect, identity misuse, or evidence failure"
+		},
+		{
+			"start": 1304.23,
+			"end": 1307.98,
+			"section_id": "52-operating-states",
+			"block_index": 19,
+			"text_start": 0,
+			"text_end": 66,
+			"text": "Isolate, revoke, preserve evidence, and identify dependent actions"
+		},
+		{
+			"start": 1309.59,
+			"end": 1312.81,
+			"section_id": "52-operating-states",
+			"block_index": 20,
+			"text_start": 0,
+			"text_end": 64,
+			"text": "Complete impact analysis, then suspend pending recovery approval"
+		},
+		{
+			"start": 1312.81,
+			"end": 1318.59,
+			"section_id": "52-operating-states",
+			"block_index": 21,
+			"text_start": 0,
+			"text_end": 97,
+			"text": "An exception pauses and routes the affected action without necessarily changing deployment state."
+		},
+		{
+			"start": 1318.59,
+			"end": 1326.37,
+			"section_id": "52-operating-states",
+			"block_index": 21,
+			"text_start": 98,
+			"text_end": 231,
+			"text": "Every state transition records its trigger, authority, affected work, changed access, preserved evidence, and restoration conditions."
+		},
+		{
+			"start": 1326.37,
+			"end": 1332.46,
+			"section_id": "52-operating-states",
+			"block_index": 21,
+			"text_start": 232,
+			"text_end": 340,
+			"text": "Without a safe degraded profile, degradation becomes suspension; queued actions do not replay automatically."
+		},
+		{
+			"start": 1335.98,
+			"end": 1346.84,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 164,
+			"text": "DoW CIO policy work is an appropriate first mission thread because it is evidence-heavy, source-dependent, reviewable, and naturally compatible with Code-as-Policy."
+		},
+		{
+			"start": 1346.84,
+			"end": 1355.52,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 0,
+			"text_start": 165,
+			"text_end": 305,
+			"text": "The agent increases the speed and completeness of policy analysis without acquiring authority to interpret, issue, waive, or enforce policy."
+		},
+		{
+			"start": 1355.52,
+			"end": 1364.16,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 116,
+			"text": "The WEP authorizes impact assessments, conflict analysis, traceability updates, and non-authoritative policy drafts."
+		},
+		{
+			"start": 1364.16,
+			"end": 1373.68,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 1,
+			"text_start": 117,
+			"text_end": 241,
+			"text": "A DoW CIO policy director owns the mission; a qualified policy lead supervises; an authorized official accepts the analysis."
+		},
+		{
+			"start": 1373.68,
+			"end": 1380.46,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 1,
+			"text_start": 242,
+			"text_end": 345,
+			"text": "The agent may read allowlisted sources and create internal drafts, branches, tasks, and input requests."
+		},
+		{
+			"start": 1380.46,
+			"end": 1392.8,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 1,
+			"text_start": 346,
+			"text_end": 514,
+			"text": "It cannot interpret, issue, sign, publish, rescind, waive, or merge authoritative policy; accept risk; direct Component compliance; or communicate an official position."
+		},
+		{
+			"start": 1392.8,
+			"end": 1395.46,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 39,
+			"text": "The mission thread operates as follows:"
+		},
+		{
+			"start": 1395.46,
+			"end": 1396.62,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 2,
+			"text": "1."
+		},
+		{
+			"start": 1396.62,
+			"end": 1397.53,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 7,
+			"text_start": 3,
+			"text_end": 24,
+			"text": "Intake and assignment"
+		},
+		{
+			"start": 1399.92,
+			"end": 1411.33,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 8,
+			"text_start": 0,
+			"text_end": 126,
+			"text": "Validate an allowlisted event or submission; create an intake candidate; resolve identity, WEP, ARG, policy, model, and budget"
+		},
+		{
+			"start": 1413.44,
+			"end": 1417.13,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 9,
+			"text_start": 0,
+			"text_end": 59,
+			"text": "Confirm priority, scope, accepting official, and assignment"
+		},
+		{
+			"start": 1418.92,
+			"end": 1424.25,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 10,
+			"text_start": 0,
+			"text_end": 73,
+			"text": "Source snapshot and hash, intake decision, active Work Unit, and controls"
+		},
+		{
+			"start": 1424.25,
+			"end": 1425.31,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 11,
+			"text_start": 0,
+			"text_end": 2,
+			"text": "2."
+		},
+		{
+			"start": 1425.31,
+			"end": 1426.72,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 11,
+			"text_start": 3,
+			"text_end": 21,
+			"text": "Scope and retrieve"
+		},
+		{
+			"start": 1428.61,
+			"end": 1436.7,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 12,
+			"text_start": 0,
+			"text_end": 129,
+			"text": "Extract apparent obligations and retrieve the current authorized corpus under access, releasability, version, and freshness rules"
+		},
+		{
+			"start": 1438.49,
+			"end": 1442.24,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 13,
+			"text_start": 0,
+			"text_end": 74,
+			"text": "Determine binding meaning and approve privileged or out-of-scope expansion"
+		},
+		{
+			"start": 1443.67,
+			"end": 1449.17,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 14,
+			"text_start": 0,
+			"text_end": 78,
+			"text": "Corpus manifest, paragraph references, exclusions, uncertainty, and escalation"
+		},
+		{
+			"start": 1449.17,
+			"end": 1450.13,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 15,
+			"text_start": 0,
+			"text_end": 2,
+			"text": "3."
+		},
+		{
+			"start": 1450.13,
+			"end": 1451.24,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 15,
+			"text_start": 3,
+			"text_end": 18,
+			"text": "Analyze impacts"
+		},
+		{
+			"start": 1453.09,
+			"end": 1462.5,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 16,
+			"text_start": 0,
+			"text_end": 136,
+			"text": "Trace requirements to responsibilities, policies, systems, organizations, and actions; test claims, citations, contradictions, and scope"
+		},
+		{
+			"start": 1463.85,
+			"end": 1468.56,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 17,
+			"text_start": 0,
+			"text_end": 68,
+			"text": "Resolve materiality, conflicts, institutional position, and priority"
+		},
+		{
+			"start": 1470.07,
+			"end": 1474.63,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 18,
+			"text_start": 0,
+			"text_end": 68,
+			"text": "Traceability matrix, rationale, confidence, and unresolved questions"
+		},
+		{
+			"start": 1474.63,
+			"end": 1475.25,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 19,
+			"text_start": 0,
+			"text_end": 2,
+			"text": "4."
+		},
+		{
+			"start": 1475.25,
+			"end": 1476.86,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 19,
+			"text_start": 3,
+			"text_end": 19,
+			"text": "Draft and assure"
+		},
+		{
+			"start": 1478.67,
+			"end": 1488.58,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 20,
+			"text_start": 0,
+			"text_end": 128,
+			"text": "Prepare the impact brief, decisions, tasks, and non-authoritative change branch; ACP mediates actions and CAF evaluates evidence"
+		},
+		{
+			"start": 1490.31,
+			"end": 1496.78,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 21,
+			"text_start": 0,
+			"text_end": 96,
+			"text": "Select required legal, cyber, architecture, acquisition, privacy, records, and executive reviews"
+		},
+		{
+			"start": 1498.09,
+			"end": 1503.56,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 22,
+			"text_start": 0,
+			"text_end": 70,
+			"text": "Draft, diff, Action Envelopes, evaluations, provenance, and exceptions"
+		},
+		{
+			"start": 1503.56,
+			"end": 1504.7,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 23,
+			"text_start": 0,
+			"text_end": 2,
+			"text": "5."
+		},
+		{
+			"start": 1504.7,
+			"end": 1506.05,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 23,
+			"text_start": 3,
+			"text_end": 20,
+			"text": "Review and decide"
+		},
+		{
+			"start": 1508.18,
+			"end": 1511.03,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 24,
+			"text_start": 0,
+			"text_end": 59,
+			"text": "Present the version-bound evidence package and alternatives"
+		},
+		{
+			"start": 1512.9,
+			"end": 1522.31,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 25,
+			"text_start": 0,
+			"text_end": 134,
+			"text": "Accept, reject, correct, or return the analysis; separately authorized officials sign, merge, publish, waive, rescind, or issue policy"
+		},
+		{
+			"start": 1524.74,
+			"end": 1528.66,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 26,
+			"text_start": 0,
+			"text_end": 62,
+			"text": "Reviewer role, edits, rationale, approvals, and final artifact"
+		},
+		{
+			"start": 1528.66,
+			"end": 1529.58,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 27,
+			"text_start": 0,
+			"text_end": 2,
+			"text": "6."
+		},
+		{
+			"start": 1529.58,
+			"end": 1531.07,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 27,
+			"text_start": 3,
+			"text_end": 27,
+			"text": "Follow through and close"
+		},
+		{
+			"start": 1532.84,
+			"end": 1540.21,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 28,
+			"text_start": 0,
+			"text_end": 119,
+			"text": "Create approved actions, monitor dependencies, assemble the package, identify candidate records, and update performance"
+		},
+		{
+			"start": 1541.94,
+			"end": 1548.85,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 29,
+			"text_start": 0,
+			"text_end": 103,
+			"text": "Accept closure; validate records treatment; decide scale, constraint, transfer, redesign, or retirement"
+		},
+		{
+			"start": 1550.24,
+			"end": 1556.22,
+			"section_id": "53-worked-mission-thread-policy-impact-agent",
+			"block_index": 30,
+			"text_start": 0,
+			"text_end": 98,
+			"text": "Action results, accepted product, records instruction, cost, performance, and capacity disposition"
+		},
+		{
+			"start": 1559.1,
+			"end": 1562.48,
+			"section_id": "6-control-assurance-and-risk",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 36,
+			"text": "The CONOPS describes how work moves."
+		},
+		{
+			"start": 1562.48,
+			"end": 1569.57,
+			"section_id": "6-control-assurance-and-risk",
+			"block_index": 0,
+			"text_start": 37,
+			"text_end": 141,
+			"text": "ACP and CAF make its authority and evidence enforceable without creating a competing control vocabulary."
+		},
+		{
+			"start": 1571.38,
+			"end": 1575.23,
+			"section_id": "6-control-assurance-and-risk",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 50,
+			"text": "NPE identity, technical-actor chain, and Work Unit"
+		},
+		{
+			"start": 1576.7,
+			"end": 1582.27,
+			"section_id": "6-control-assurance-and-risk",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 97,
+			"text": "Distinguish the deployment, sponsor, runtime principal, assignment, expected outcome, and closure"
+		},
+		{
+			"start": 1583.78,
+			"end": 1586.75,
+			"section_id": "6-control-assurance-and-risk",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 42,
+			"text": "Who acted, for whom, on what bounded task?"
+		},
+		{
+			"start": 1588.32,
+			"end": 1590.53,
+			"section_id": "6-control-assurance-and-risk",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 38,
+			"text": "Trust Scope Manifest and policy bundle"
+		},
+		{
+			"start": 1592.06,
+			"end": 1597.37,
+			"section_id": "6-control-assurance-and-risk",
+			"block_index": 8,
+			"text_start": 0,
+			"text_end": 80,
+			"text": "Encode authority, environment, consequence, tools, data, budgets, and escalation"
+		},
+		{
+			"start": 1598.72,
+			"end": 1601.37,
+			"section_id": "6-control-assurance-and-risk",
+			"block_index": 9,
+			"text_start": 0,
+			"text_end": 53,
+			"text": "What may this agent attempt under current conditions?"
+		},
+		{
+			"start": 1603.1,
+			"end": 1603.73,
+			"section_id": "6-control-assurance-and-risk",
+			"block_index": 10,
+			"text_start": 0,
+			"text_end": 15,
+			"text": "Action Envelope"
+		},
+		{
+			"start": 1605.28,
+			"end": 1610.61,
+			"section_id": "6-control-assurance-and-risk",
+			"block_index": 11,
+			"text_start": 0,
+			"text_end": 93,
+			"text": "Represent a proposed or completed tool use, communication, state change, or artifact creation"
+		},
+		{
+			"start": 1611.98,
+			"end": 1616.47,
+			"section_id": "6-control-assurance-and-risk",
+			"block_index": 12,
+			"text_start": 0,
+			"text_end": 76,
+			"text": "What was attempted, under what policy, with what expected and actual effect?"
+		},
+		{
+			"start": 1618.04,
+			"end": 1619.31,
+			"section_id": "6-control-assurance-and-risk",
+			"block_index": 13,
+			"text_start": 0,
+			"text_end": 23,
+			"text": "Model Assurance Profile"
+		},
+		{
+			"start": 1620.68,
+			"end": 1626.11,
+			"section_id": "6-control-assurance-and-risk",
+			"block_index": 14,
+			"text_start": 0,
+			"text_end": 89,
+			"text": "Bind approved model endpoints, data boundaries, usage modes, evaluations, and limitations"
+		},
+		{
+			"start": 1627.44,
+			"end": 1631.01,
+			"section_id": "6-control-assurance-and-risk",
+			"block_index": 15,
+			"text_start": 0,
+			"text_end": 66,
+			"text": "Was this model approved for this Work Unit, environment, and data?"
+		},
+		{
+			"start": 1632.6,
+			"end": 1633.19,
+			"section_id": "6-control-assurance-and-risk",
+			"block_index": 16,
+			"text_start": 0,
+			"text_end": 15,
+			"text": "Evidence Ledger"
+		},
+		{
+			"start": 1634.2,
+			"end": 1640.69,
+			"section_id": "6-control-assurance-and-risk",
+			"block_index": 17,
+			"text_start": 0,
+			"text_end": 88,
+			"text": "Preserve sources, actions, outputs, exceptions, evaluations, approvals, and dispositions"
+		},
+		{
+			"start": 1641.84,
+			"end": 1644.7,
+			"section_id": "6-control-assurance-and-risk",
+			"block_index": 18,
+			"text_start": 0,
+			"text_end": 55,
+			"text": "Can the organization reconstruct and defend the result?"
+		},
+		{
+			"start": 1646.36,
+			"end": 1654.54,
+			"section_id": "61-effective-authority",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 119,
+			"text": "Agent employment intersects mission tasking, access, system authorization, data use, records, privacy, and acquisition."
+		},
+		{
+			"start": 1654.54,
+			"end": 1664.7,
+			"section_id": "61-effective-authority",
+			"block_index": 0,
+			"text_start": 120,
+			"text_end": 274,
+			"text": "A mission owner can assign work but cannot independently grant access, accept cyber risk, alter a records schedule, approve a PIA, or bind the Government."
+		},
+		{
+			"start": 1664.7,
+			"end": 1670.86,
+			"section_id": "61-effective-authority",
+			"block_index": 0,
+			"text_start": 275,
+			"text_end": 404,
+			"text": "Machine authority is therefore a control-plane abstraction for bounded technical permissions under retained Government authority."
+		},
+		{
+			"start": 1670.86,
+			"end": 1691.96,
+			"section_id": "61-effective-authority",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 213,
+			"text": "Effective Technical Permission = Applicable Authority and Mission Rules ∩ Approved Tasking ∩ WEP ∩ System Authorization ∩ Trust Scope Manifest ∩ Work Unit ∩ Data-Use and Information-Handling Rules ∩ Runtime Policy"
+		},
+		{
+			"start": 1691.96,
+			"end": 1695.62,
+			"section_id": "61-effective-authority",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 67,
+			"text": "The first two terms establish the institutional basis for the work."
+		},
+		{
+			"start": 1695.62,
+			"end": 1700.29,
+			"section_id": "61-effective-authority",
+			"block_index": 2,
+			"text_start": 68,
+			"text_end": 147,
+			"text": "The remaining terms constrain technical execution; none can enlarge that basis."
+		},
+		{
+			"start": 1701.34,
+			"end": 1702.35,
+			"section_id": "61-effective-authority",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 23,
+			"text": "Three invariants apply:"
+		},
+		{
+			"start": 1703.5,
+			"end": 1710.77,
+			"section_id": "61-effective-authority",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 132,
+			"text": "Every consequential action resolves to authoritative mission rules and an accountable official; an agent cannot originate authority."
+		},
+		{
+			"start": 1712.06,
+			"end": 1718.91,
+			"section_id": "61-effective-authority",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 117,
+			"text": "Technical permissions narrow downstream, never expand, and revocation propagates to dependent actions and Work Units."
+		},
+		{
+			"start": 1720.32,
+			"end": 1728.97,
+			"section_id": "61-effective-authority",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 150,
+			"text": "Generation and acceptance remain separate; the producing identity cannot represent that an official accepted, signed, certified, or issued the result."
+		},
+		{
+			"start": 1731.71,
+			"end": 1734.29,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 41,
+			"text": "A single autonomy ladder is insufficient."
+		},
+		{
+			"start": 1734.29,
+			"end": 1741.49,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 0,
+			"text_start": 42,
+			"text_end": 142,
+			"text": "Autonomy, consequence, data sensitivity, reversibility, exposure, and human control are independent."
+		},
+		{
+			"start": 1741.49,
+			"end": 1751.35,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 0,
+			"text_start": 143,
+			"text_end": 315,
+			"text": "A drafting agent can mishandle highly sensitive data; a deterministic workflow can make an irreversible change; an adaptive agent can operate safely in a read-only sandbox."
+		},
+		{
+			"start": 1751.35,
+			"end": 1755.14,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 42,
+			"text": "Each WEP therefore contains a risk vector:"
+		},
+		{
+			"start": 1756.19,
+			"end": 1757.32,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 17,
+			"text": "Planning latitude"
+		},
+		{
+			"start": 1759.17,
+			"end": 1764.66,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 93,
+			"text": "Human-selected steps, predefined sequence, bounded multistep planning, or adaptive replanning"
+		},
+		{
+			"start": 1766.19,
+			"end": 1767.5,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 19,
+			"text": "Delegation topology"
+		},
+		{
+			"start": 1769.21,
+			"end": 1776.42,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 108,
+			"text": "Single agent, fixed approved subagent, bounded team, or dynamic selection; include depth and resource limits"
+		},
+		{
+			"start": 1777.43,
+			"end": 1778.3,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 8,
+			"text_start": 0,
+			"text_end": 11,
+			"text": "Effect type"
+		},
+		{
+			"start": 1779.97,
+			"end": 1791.17,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 9,
+			"text_start": 0,
+			"text_end": 156,
+			"text": "Read; draft or recommend; internal reversible workflow; authoritative state change; external communication; financial or legal commitment; reserved decision"
+		},
+		{
+			"start": 1791.17,
+			"end": 1791.82,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 10,
+			"text_start": 0,
+			"text_end": 11,
+			"text": "Consequence"
+		},
+		{
+			"start": 1793.59,
+			"end": 1802.23,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 11,
+			"text_start": 0,
+			"text_end": 86,
+			"text": "Negligible, limited, material, or mission-, safety-, statutory-, or strategic-critical"
+		},
+		{
+			"start": 1802.23,
+			"end": 1803.14,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 12,
+			"text_start": 0,
+			"text_end": 13,
+			"text": "Reversibility"
+		},
+		{
+			"start": 1804.77,
+			"end": 1810.52,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 13,
+			"text_start": 0,
+			"text_end": 93,
+			"text": "No persistent effect, automated rollback, bounded human recovery, or effectively irreversible"
+		},
+		{
+			"start": 1811.59,
+			"end": 1812.5,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 14,
+			"text_start": 0,
+			"text_end": 13,
+			"text": "Data boundary"
+		},
+		{
+			"start": 1814.87,
+			"end": 1823.54,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 15,
+			"text_start": 0,
+			"text_end": 111,
+			"text": "Classification, CUI/privacy category, releasability, enclave, approved model boundary, residency, and retention"
+		},
+		{
+			"start": 1825.03,
+			"end": 1825.36,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 16,
+			"text_start": 0,
+			"text_end": 8,
+			"text": "Exposure"
+		},
+		{
+			"start": 1826.75,
+			"end": 1833.55,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 17,
+			"text_start": 0,
+			"text_end": 81,
+			"text": "Internal system, enterprise internal, partner, public, cross-domain, or contested"
+		},
+		{
+			"start": 1833.55,
+			"end": 1834.66,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 18,
+			"text_start": 0,
+			"text_end": 13,
+			"text": "Human control"
+		},
+		{
+			"start": 1836.13,
+			"end": 1843.1,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 19,
+			"text_start": 0,
+			"text_end": 110,
+			"text": "Human-performed effect, full review, prior approval, or exception-only supervision inside an approved envelope"
+		},
+		{
+			"start": 1843.1,
+			"end": 1847.82,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 20,
+			"text_start": 0,
+			"text_end": 68,
+			"text": "A handling tier may prioritize intake but cannot replace the vector."
+		},
+		{
+			"start": 1847.82,
+			"end": 1852.36,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 20,
+			"text_start": 69,
+			"text_end": 148,
+			"text": "Each subordinate agent needs a distinct identity and resolvable authority path."
+		},
+		{
+			"start": 1852.36,
+			"end": 1857.82,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 20,
+			"text_start": 149,
+			"text_end": 234,
+			"text": "Reserved or effectively irreversible decisions cannot use exception-only supervision."
+		},
+		{
+			"start": 1857.82,
+			"end": 1866.54,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 20,
+			"text_start": 235,
+			"text_end": 361,
+			"text": "Controlled, external, or cross-domain operation needs an approved data, model, tool, environment, release, and retention path."
+		},
+		{
+			"start": 1866.54,
+			"end": 1868.75,
+			"section_id": "62-multidimensional-risk-classification",
+			"block_index": 20,
+			"text_start": 362,
+			"text_end": 403,
+			"text": "Model confidence never expands authority."
+		},
+		{
+			"start": 1871.91,
+			"end": 1877.95,
+			"section_id": "63-identity-credentials-and-communications",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 99,
+			"text": "Logical identity, deployment identity, runtime credentials, and the assigning sponsor are distinct."
+		},
+		{
+			"start": 1877.95,
+			"end": 1885.89,
+			"section_id": "63-identity-credentials-and-communications",
+			"block_index": 0,
+			"text_start": 100,
+			"text_end": 233,
+			"text": "Logical identity preserves accountability; deployment identity separates instances; runtime credentials should be scoped and rotated."
+		},
+		{
+			"start": 1885.89,
+			"end": 1904.61,
+			"section_id": "63-identity-credentials-and-communications",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 226,
+			"text": "When an NPE acts as a general, IT-privileged, or functional-privileged user, DoDI 8520.04 requires its own identity, credentials provisioned through the DoD PKI NPE issuance portal, and a unique network or application account."
+		},
+		{
+			"start": 1904.61,
+			"end": 1907.75,
+			"section_id": "63-identity-credentials-and-communications",
+			"block_index": 1,
+			"text_start": 227,
+			"text_end": 276,
+			"text": "Its identifier must not map to a person identity."
+		},
+		{
+			"start": 1907.75,
+			"end": 1910.75,
+			"section_id": "63-identity-credentials-and-communications",
+			"block_index": 1,
+			"text_start": 277,
+			"text_end": 313,
+			"text": "A service account is an NPE account."
+		},
+		{
+			"start": 1910.75,
+			"end": 1922.91,
+			"section_id": "63-identity-credentials-and-communications",
+			"block_index": 1,
+			"text_start": 314,
+			"text_end": 516,
+			"text": "An approved workload identity or short-lived-token pattern may supplement these controls, but it does not replace requirements applicable to an NPE acting as a user or permit reuse of human credentials."
+		},
+		{
+			"start": 1922.91,
+			"end": 1925.03,
+			"section_id": "63-identity-credentials-and-communications",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 22,
+			"text": "Email is not identity."
+		},
+		{
+			"start": 1925.03,
+			"end": 1939.68,
+			"section_id": "63-identity-credentials-and-communications",
+			"block_index": 2,
+			"text_start": 23,
+			"text_end": 227,
+			"text": "A machine-labeled service endpoint is warranted only when the WEP requires messaging under DoDI 8170.01; consequential messages disclose the service identity and sponsor and never impersonate an official."
+		},
+		{
+			"start": 1942.81,
+			"end": 1945.43,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 39,
+			"text": "No single office owns agent employment."
+		},
+		{
+			"start": 1945.43,
+			"end": 1956.23,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 0,
+			"text_start": 40,
+			"text_end": 197,
+			"text": "Production use requires concurrent decisions across mission, AI, architecture, identity, cybersecurity, records, privacy, acquisition, and workforce domains."
+		},
+		{
+			"start": 1956.23,
+			"end": 1960.74,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 0,
+			"text_start": 198,
+			"text_end": 279,
+			"text": "Each decision remains with the official or owner already assigned that authority."
+		},
+		{
+			"start": 1962.01,
+			"end": 1964.28,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 7,
+			"text": "DoW CIO"
+		},
+		{
+			"start": 1966.53,
+			"end": 1987.36,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 296,
+			"text": "Information-enterprise architecture and standards; ICAM policy, standards, and enterprise authoritative-attribute-service approval; cybersecurity policy and oversight; Senior Agency Official for Records Management (SAORM) functions; IT investment; IT/cyber workforce matters; and CIO-owned pilots"
+		},
+		{
+			"start": 1988.91,
+			"end": 1998.16,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 130,
+			"text": "Does not own AI assurance, Component records implementation, procurement, human-capital policy, mission functions, or AO decisions"
+		},
+		{
+			"start": 1999.17,
+			"end": 2001.96,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 4,
+			"text": "CDAO"
+		},
+		{
+			"start": 2003.31,
+			"end": 2014.78,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 8,
+			"text_start": 0,
+			"text_end": 138,
+			"text": "AI and data policy, adoption, evaluation, assurance, enabling services, selective scaling, and PSP enablers and metrics under DoDD 5105.89"
+		},
+		{
+			"start": 2017.39,
+			"end": 2024.32,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 9,
+			"text_start": 0,
+			"text_end": 70,
+			"text": "Coordinates with CIO, A&S, and P&R without replacing their authorities"
+		},
+		{
+			"start": 2025.61,
+			"end": 2028.1,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 10,
+			"text_start": 0,
+			"text_end": 30,
+			"text": "PSP program leader and sponsor"
+		},
+		{
+			"start": 2030.01,
+			"end": 2036.96,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 11,
+			"text_start": 0,
+			"text_end": 112,
+			"text": "Deliver the Enterprise Agents PSP, demonstrate transition-partner use, report progress, and develop the playbook"
+		},
+		{
+			"start": 2038.51,
+			"end": 2048.68,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 12,
+			"text_start": 0,
+			"text_end": 93,
+			"text": "PSP status does not displace mission, contracting, privacy, records, ICAM, or RMF authorities"
+		},
+		{
+			"start": 2050.24,
+			"end": 2052.67,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 13,
+			"text_start": 0,
+			"text_end": 8,
+			"text": "USW(R&E)"
+		},
+		{
+			"start": 2054.32,
+			"end": 2062.31,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 14,
+			"text_start": 0,
+			"text_end": 108,
+			"text": "Operate the Barrier Removal Board; coordinate AI/data/analytics records policy and tagging guidance with CIO"
+		},
+		{
+			"start": 2063.52,
+			"end": 2066.35,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 15,
+			"text_start": 0,
+			"text_end": 51,
+			"text": "Acts only within assigned and delegated authorities"
+		},
+		{
+			"start": 2068.04,
+			"end": 2072.23,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 16,
+			"text_start": 0,
+			"text_end": 46,
+			"text": "USW(P&R) and Component human-capital officials"
+		},
+		{
+			"start": 2073.9,
+			"end": 2079.53,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 17,
+			"text_start": 0,
+			"text_end": 86,
+			"text": "Human-capital policy, labor relations, training, role design, and workforce transition"
+		},
+		{
+			"start": 2080.82,
+			"end": 2087.23,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 18,
+			"text_start": 0,
+			"text_end": 84,
+			"text": "Agents are not billets, employees, FTEs, end strength, or members of the Total Force"
+		},
+		{
+			"start": 2088.74,
+			"end": 2091.53,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 19,
+			"text_start": 0,
+			"text_end": 8,
+			"text": "USW(A&S)"
+		},
+		{
+			"start": 2092.96,
+			"end": 2099.13,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 20,
+			"text_start": 0,
+			"text_end": 91,
+			"text": "Acquisition, procurement, and intellectual-property policy and oversight under DoDD 5135.02"
+		},
+		{
+			"start": 2102.04,
+			"end": 2105.63,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 21,
+			"text_start": 0,
+			"text_end": 70,
+			"text": "Does not own mission requirements or bind the Government contractually"
+		},
+		{
+			"start": 2106.92,
+			"end": 2109.13,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 22,
+			"text_start": 0,
+			"text_end": 37,
+			"text": "Program manager or requirements owner"
+		},
+		{
+			"start": 2110.66,
+			"end": 2118.18,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 23,
+			"text_start": 0,
+			"text_end": 90,
+			"text": "Requirements, acquisition and IP strategy, data-rights needs, portability, and sustainment"
+		},
+		{
+			"start": 2118.18,
+			"end": 2120.34,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 24,
+			"text_start": 0,
+			"text_end": 26,
+			"text": "Cannot bind the Government"
+		},
+		{
+			"start": 2120.34,
+			"end": 2121.75,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 25,
+			"text_start": 0,
+			"text_end": 19,
+			"text": "Contracting officer"
+		},
+		{
+			"start": 2123.4,
+			"end": 2127.35,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 26,
+			"text_start": 0,
+			"text_end": 68,
+			"text": "Execute solicitation and contract actions within delegated authority"
+		},
+		{
+			"start": 2128.62,
+			"end": 2135.86,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 27,
+			"text_start": 0,
+			"text_end": 68,
+			"text": "May bind the Government only within that authority under FAR 1.602-1"
+		},
+		{
+			"start": 2135.86,
+			"end": 2137.35,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 28,
+			"text_start": 0,
+			"text_end": 25,
+			"text": "Mission or business owner"
+		},
+		{
+			"start": 2139.14,
+			"end": 2147.36,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 29,
+			"text_start": 0,
+			"text_end": 122,
+			"text": "Select work, define acceptance, appoint supervisors, remain accountable for mission use, and recommend scale or retirement"
+		},
+		{
+			"start": 2147.36,
+			"end": 2157.29,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 30,
+			"text_start": 0,
+			"text_end": 138,
+			"text": "Cannot independently grant access, authorize a system, alter records schedules, approve PIAs, issue legal opinions, or bind the Government"
+		},
+		{
+			"start": 2158.48,
+			"end": 2159.43,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 31,
+			"text_start": 0,
+			"text_end": 20,
+			"text": "Authorizing Official"
+		},
+		{
+			"start": 2161.02,
+			"end": 2167.72,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 32,
+			"text_start": 0,
+			"text_end": 97,
+			"text": "Determine whether system risk is acceptable and approve, deny, condition, or revoke authorization"
+		},
+		{
+			"start": 2167.72,
+			"end": 2172.27,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 33,
+			"text_start": 0,
+			"text_end": 76,
+			"text": "Must be Government personnel; the authorization decision cannot be delegated"
+		},
+		{
+			"start": 2173.6,
+			"end": 2176.19,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 34,
+			"text_start": 0,
+			"text_end": 52,
+			"text": "System owner, program manager, and control providers"
+		},
+		{
+			"start": 2178.02,
+			"end": 2182.57,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 35,
+			"text_start": 0,
+			"text_end": 81,
+			"text": "Implement controls, authorization evidence, change management, and system posture"
+		},
+		{
+			"start": 2183.78,
+			"end": 2186.49,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 36,
+			"text_start": 0,
+			"text_end": 31,
+			"text": "Do not assume the AO's decision"
+		},
+		{
+			"start": 2187.7,
+			"end": 2190.41,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 37,
+			"text_start": 0,
+			"text_end": 35,
+			"text": "Privacy officials and Component CIO"
+		},
+		{
+			"start": 2192.3,
+			"end": 2202.56,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 38,
+			"text_start": 0,
+			"text_end": 138,
+			"text": "Administer privacy controls and review privacy impact assessments (PIAs); the Component CIO or designated reviewing official approves PIAs"
+		},
+		{
+			"start": 2202.56,
+			"end": 2207.93,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 39,
+			"text_start": 0,
+			"text_end": 72,
+			"text": "Privacy review is distinct from cyber, records, and legal determinations"
+		},
+		{
+			"start": 2207.93,
+			"end": 2213.28,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 40,
+			"text_start": 0,
+			"text_end": 41,
+			"text": "DoW/Component SAORMs and records officers"
+		},
+		{
+			"start": 2214.93,
+			"end": 2220.62,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 41,
+			"text_start": 0,
+			"text_end": 97,
+			"text": "Establish and implement records programs, schedules, capture, retention, and disposition controls"
+		},
+		{
+			"start": 2221.91,
+			"end": 2227.39,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 42,
+			"text_start": 0,
+			"text_end": 93,
+			"text": "New or changed schedules require National Archives and Records Administration (NARA) approval"
+		},
+		{
+			"start": 2227.39,
+			"end": 2230.86,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 43,
+			"text_start": 0,
+			"text_end": 42,
+			"text": "General Counsel (GC) and servicing counsel"
+		},
+		{
+			"start": 2232.51,
+			"end": 2238.68,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 44,
+			"text_start": 0,
+			"text_end": 104,
+			"text": "Provide legal advice; GC establishes the Department's determinative legal position within assigned scope"
+		},
+		{
+			"start": 2239.91,
+			"end": 2245.44,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 45,
+			"text_start": 0,
+			"text_end": 90,
+			"text": "Counsel does not own mission, privacy-program, records-program, or authorization decisions"
+		},
+		{
+			"start": 2246.51,
+			"end": 2247.12,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 46,
+			"text_start": 0,
+			"text_end": 15,
+			"text": "Technical owner"
+		},
+		{
+			"start": 2248.73,
+			"end": 2255.04,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 47,
+			"text_start": 0,
+			"text_end": 110,
+			"text": "Operate the platform and implement approved controls, access, evidence, incident response, and decommissioning"
+		},
+		{
+			"start": 2256.31,
+			"end": 2260.01,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 48,
+			"text_start": 0,
+			"text_end": 72,
+			"text": "Technical configuration cannot enlarge mission or governmental authority"
+		},
+		{
+			"start": 2260.01,
+			"end": 2267.93,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 49,
+			"text_start": 0,
+			"text_end": 134,
+			"text": "Existing architecture, authorization, portfolio, acquisition, records, privacy, and workforce governance should carry these decisions."
+		},
+		{
+			"start": 2267.93,
+			"end": 2274.43,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 49,
+			"text_start": 135,
+			"text_end": 258,
+			"text": "A new standing board is warranted only where a specific unresolved decision cannot be exercised through existing authority."
+		},
+		{
+			"start": 2274.43,
+			"end": 2287.07,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 50,
+			"text_start": 0,
+			"text_end": 228,
+			"text": "Suspension and retirement remain distributed: mission tasking stops; access and authorization are addressed by their owners; records, privacy, legal, acquisition, data, and technical closeout follow their governing requirements."
+		},
+		{
+			"start": 2287.07,
+			"end": 2293.56,
+			"section_id": "7-decision-rights-and-institutional-ownership",
+			"block_index": 50,
+			"text_start": 229,
+			"text_end": 334,
+			"text": "Retirement never authorizes destruction contrary to an approved schedule, hold, freeze, or investigation."
+		},
+		{
+			"start": 2300.78,
+			"end": 2309.28,
+			"section_id": "81-evidence-is-not-the-same-as-a-federal-record",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 145,
+			"text": "The Evidence Ledger supports accountability, but not every prompt, retrieval, intermediate, or telemetry event is automatically a Federal record."
+		},
+		{
+			"start": 2309.28,
+			"end": 2315.68,
+			"section_id": "81-evidence-is-not-the-same-as-a-federal-record",
+			"block_index": 0,
+			"text_start": 146,
+			"text_end": 242,
+			"text": "Status depends on content, function, use, evidentiary value, and approved disposition authority."
+		},
+		{
+			"start": 2315.68,
+			"end": 2336.84,
+			"section_id": "81-evidence-is-not-the-same-as-a-federal-record",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 190,
+			"text": "Under DoWI 5015.02, DoW CIO is the Department's SAORM; Components implement approved programs and schedules; and USW(R&E) coordinates AI-related records policy and tagging guidance with CIO."
+		},
+		{
+			"start": 2336.84,
+			"end": 2345.72,
+			"section_id": "81-evidence-is-not-the-same-as-a-federal-record",
+			"block_index": 1,
+			"text_start": 191,
+			"text_end": 311,
+			"text": "The WEP separates record copies from supporting evidence, telemetry, transients, privileged material, and incident data."
+		},
+		{
+			"start": 2345.72,
+			"end": 2352.07,
+			"section_id": "81-evidence-is-not-the-same-as-a-federal-record",
+			"block_index": 1,
+			"text_start": 312,
+			"text_end": 392,
+			"text": "Records, classification, CUI, privacy, and cyber determinations remain distinct."
+		},
+		{
+			"start": 2356.66,
+			"end": 2362.54,
+			"section_id": "82-privacy-and-cybersecurity-remain-independent-control-domains",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 102,
+			"text": "Privacy obligations arise from processing personally identifiable information (PII), not agent status."
+		},
+		{
+			"start": 2362.54,
+			"end": 2375.59,
+			"section_id": "82-privacy-and-cybersecurity-remain-independent-control-domains",
+			"block_index": 0,
+			"text_start": 103,
+			"text_end": 269,
+			"text": "The program manager or designee assesses PIA need with security, privacy, and records officials; the Component CIO or designated official approves under DoDI 5400.16."
+		},
+		{
+			"start": 2376.64,
+			"end": 2385.64,
+			"section_id": "82-privacy-and-cybersecurity-remain-independent-control-domains",
+			"block_index": 0,
+			"text_start": 270,
+			"text_end": 432,
+			"text": "System of records notice (SORN) analysis applies when information is retrieved by a personal identifier and existing coverage is inadequate or materially changed."
+		},
+		{
+			"start": 2385.64,
+			"end": 2390.42,
+			"section_id": "82-privacy-and-cybersecurity-remain-independent-control-domains",
+			"block_index": 0,
+			"text_start": 433,
+			"text_end": 477,
+			"text": "DoDI 5400.11 supplies the broader framework."
+		},
+		{
+			"start": 2390.42,
+			"end": 2394.72,
+			"section_id": "82-privacy-and-cybersecurity-remain-independent-control-domains",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 75,
+			"text": "An agent capability must be placed within a defined authorization boundary."
+		},
+		{
+			"start": 2394.72,
+			"end": 2409.22,
+			"section_id": "82-privacy-and-cybersecurity-remain-independent-control-domains",
+			"block_index": 1,
+			"text_start": 76,
+			"text_end": 322,
+			"text": "A component, technology, or external service below the system level does not require a separate ATO solely because it is an agent, but it must complete applicable Assess Only procedures and change control within the system authorization boundary."
+		},
+		{
+			"start": 2409.22,
+			"end": 2414.06,
+			"section_id": "82-privacy-and-cybersecurity-remain-independent-control-domains",
+			"block_index": 1,
+			"text_start": 323,
+			"text_end": 415,
+			"text": "If the capability constitutes a system, it follows the full Risk Management Framework (RMF)."
+		},
+		{
+			"start": 2414.06,
+			"end": 2424.34,
+			"section_id": "82-privacy-and-cybersecurity-remain-independent-control-domains",
+			"block_index": 1,
+			"text_start": 416,
+			"text_end": 581,
+			"text": "The system owner processes and documents the change; the AO determines whether resulting risk is acceptable and whether authorization or reauthorization is required."
+		},
+		{
+			"start": 2424.34,
+			"end": 2436.55,
+			"section_id": "82-privacy-and-cybersecurity-remain-independent-control-domains",
+			"block_index": 1,
+			"text_start": 582,
+			"text_end": 789,
+			"text": "Production patterns should combine attributable least-privilege identity, externalized policy enforcement, approved models and tools, isolation, provenance, evaluation, revocation, containment, and rollback."
+		},
+		{
+			"start": 2439.33,
+			"end": 2465.31,
+			"section_id": "83-acquisition-and-portability",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 435,
+			"text": "Solicitations should require vendor-neutral outcomes rather than compatibility with a privately defined architecture: capability and change disclosure; Government-controlled identity, policy, suspension, and evidence export; portable configuration and lifecycle data; open interfaces; data-use limits; and rights sufficient for mission use, audit, competition, modernization, incident response, records, provider exit, and sustainment."
+		},
+		{
+			"start": 2465.31,
+			"end": 2472.11,
+			"section_id": "83-acquisition-and-portability",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 120,
+			"text": "The Government should not assert blanket ownership of vendor models, background intellectual property, or all telemetry."
+		},
+		{
+			"start": 2472.11,
+			"end": 2480.74,
+			"section_id": "83-acquisition-and-portability",
+			"block_index": 1,
+			"text_start": 121,
+			"text_end": 269,
+			"text": "The program and contracting officer should acquire the deliverables and license rights needed to control and sustain the mission under DoDI 5010.44."
+		},
+		{
+			"start": 2485.15,
+			"end": 2489.93,
+			"section_id": "9-mission-performance-and-workforce-legitimacy",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 94,
+			"text": "Agent employment succeeds only when mission performance improves after full burden is counted."
+		},
+		{
+			"start": 2489.93,
+			"end": 2497.56,
+			"section_id": "9-mission-performance-and-workforce-legitimacy",
+			"block_index": 0,
+			"text_start": 95,
+			"text_end": 204,
+			"text": "Agent count, uptime, tokens, operating hours, autonomy, and raw completion do not demonstrate force creation."
+		},
+		{
+			"start": 2499.06,
+			"end": 2510.42,
+			"section_id": "91-measurement-model",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 149,
+			"text": "Before a pilot, establish a baseline for each comparable Work Unit class: quality, time, human effort, backlog, cost, error, review, and consequence."
+		},
+		{
+			"start": 2510.42,
+			"end": 2515.47,
+			"section_id": "91-measurement-model",
+			"block_index": 0,
+			"text_start": 150,
+			"text_end": 240,
+			"text": "Previously deferred work is newly created throughput, not assumed human capacity released."
+		},
+		{
+			"start": 2516.76,
+			"end": 2517.71,
+			"section_id": "91-measurement-model",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 14,
+			"text": "Mission output"
+		},
+		{
+			"start": 2519.26,
+			"end": 2527.05,
+			"section_id": "91-measurement-model",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 105,
+			"text": "Assigned, accepted, rejected, unresolved, cycle time, backlog, decision latency, and degraded performance"
+		},
+		{
+			"start": 2528.22,
+			"end": 2528.97,
+			"section_id": "91-measurement-model",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 7,
+			"text": "Quality"
+		},
+		{
+			"start": 2530.38,
+			"end": 2536.63,
+			"section_id": "91-measurement-model",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 102,
+			"text": "Source completeness, material correction, first-pass acceptance, escaped defects, and mission criteria"
+		},
+		{
+			"start": 2538.28,
+			"end": 2538.93,
+			"section_id": "91-measurement-model",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 12,
+			"text": "Human burden"
+		},
+		{
+			"start": 2540.42,
+			"end": 2546.67,
+			"section_id": "91-measurement-model",
+			"block_index": 8,
+			"text_start": 0,
+			"text_end": 84,
+			"text": "Supervisor, SME, correction, escalation, and incident minutes per accepted Work Unit"
+		},
+		{
+			"start": 2547.88,
+			"end": 2548.55,
+			"section_id": "91-measurement-model",
+			"block_index": 9,
+			"text_start": 0,
+			"text_end": 4,
+			"text": "Cost"
+		},
+		{
+			"start": 2549.92,
+			"end": 2558.29,
+			"section_id": "91-measurement-model",
+			"block_index": 10,
+			"text_start": 0,
+			"text_end": 99,
+			"text": "Models, compute, licenses, tools, engineering, operations, assurance, review, rework, and incidents"
+		},
+		{
+			"start": 2559.5,
+			"end": 2560.13,
+			"section_id": "91-measurement-model",
+			"block_index": 11,
+			"text_start": 0,
+			"text_end": 7,
+			"text": "Control"
+		},
+		{
+			"start": 2561.56,
+			"end": 2569.57,
+			"section_id": "91-measurement-model",
+			"block_index": 12,
+			"text_start": 0,
+			"text_end": 113,
+			"text": "Blocked or unauthorized actions, scope violations, evidence gaps, exceptions, reversals, revocation, and rollback"
+		},
+		{
+			"start": 2571.12,
+			"end": 2571.45,
+			"section_id": "91-measurement-model",
+			"block_index": 13,
+			"text_start": 0,
+			"text_end": 9,
+			"text": "Workforce"
+		},
+		{
+			"start": 2572.78,
+			"end": 2580.0,
+			"section_id": "91-measurement-model",
+			"block_index": 14,
+			"text_start": 0,
+			"text_end": 94,
+			"text": "Burden reduction, supervisor load, training, workload change, challenge use, and role redesign"
+		},
+		{
+			"start": 2580.0,
+			"end": 2582.34,
+			"section_id": "91-measurement-model",
+			"block_index": 15,
+			"text_start": 0,
+			"text_end": 45,
+			"text": "Targets derive from baseline and consequence."
+		},
+		{
+			"start": 2582.34,
+			"end": 2588.72,
+			"section_id": "91-measurement-model",
+			"block_index": 15,
+			"text_start": 46,
+			"text_end": 147,
+			"text": "Scale requires sustained capacity, required quality, acceptable control, and supportable supervision."
+		},
+		{
+			"start": 2588.72,
+			"end": 2592.91,
+			"section_id": "91-measurement-model",
+			"block_index": 15,
+			"text_start": 148,
+			"text_end": 224,
+			"text": "Volume that transfers equal or greater burden to validators is not capacity."
+		},
+		{
+			"start": 2595.74,
+			"end": 2601.98,
+			"section_id": "92-supervision-as-a-designed-function",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 94,
+			"text": "Supervision manages Work Units, exceptions, evidence, performance, and scope, not every token."
+		},
+		{
+			"start": 2601.98,
+			"end": 2615.48,
+			"section_id": "92-supervision-as-a-designed-function",
+			"block_index": 0,
+			"text_start": 95,
+			"text_end": 306,
+			"text": "The WEP defines supervisor qualifications and capacity, independence, review and approval modes, exception limits, accepting officials, and conditions for narrowing, reassignment, suspension, or reauthorization."
+		},
+		{
+			"start": 2615.48,
+			"end": 2617.7,
+			"section_id": "92-supervision-as-a-designed-function",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 30,
+			"text": "Supervisor capacity is finite."
+		},
+		{
+			"start": 2617.7,
+			"end": 2626.11,
+			"section_id": "92-supervision-as-a-designed-function",
+			"block_index": 1,
+			"text_start": 31,
+			"text_end": 175,
+			"text": "Supervision, evaluation, workflow ownership, policy stewardship, and control-plane operations require explicit training and workload allocation."
+		},
+		{
+			"start": 2629.08,
+			"end": 2631.38,
+			"section_id": "93-human-capital-and-workforce-legitimacy",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 30,
+			"text": "Workers are rational to worry."
+		},
+		{
+			"start": 2631.38,
+			"end": 2644.58,
+			"section_id": "93-human-capital-and-workforce-legitimacy",
+			"block_index": 0,
+			"text_start": 31,
+			"text_end": 276,
+			"text": "Agent rollout can reduce low-value burden, but it can also create opaque surveillance, hidden displacement through delayed hiring or billet pressure, uneven access to augmentation, new validation burdens, and silent increases in expected output."
+		},
+		{
+			"start": 2644.58,
+			"end": 2646.76,
+			"section_id": "93-human-capital-and-workforce-legitimacy",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 30,
+			"text": "The answer is not reassurance."
+		},
+		{
+			"start": 2646.76,
+			"end": 2648.06,
+			"section_id": "93-human-capital-and-workforce-legitimacy",
+			"block_index": 1,
+			"text_start": 31,
+			"text_end": 58,
+			"text": "It is operating discipline:"
+		},
+		{
+			"start": 2648.06,
+			"end": 2659.08,
+			"section_id": "93-human-capital-and-workforce-legitimacy",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 179,
+			"text": "Notify affected personnel when agents materially influence workload, assignment, performance context, or authoritative products; do not silently ratchet productivity expectations."
+		},
+		{
+			"start": 2659.08,
+			"end": 2666.72,
+			"section_id": "93-human-capital-and-workforce-legitimacy",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 126,
+			"text": "Provide paths into supervision, evaluation, workflow design, platform operations, records stewardship, and policy engineering."
+		},
+		{
+			"start": 2666.72,
+			"end": 2676.16,
+			"section_id": "93-human-capital-and-workforce-legitimacy",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 169,
+			"text": "Preserve challenge, correction, and attribution mechanisms; never use agent output as the sole basis for personnel, disciplinary, adjudicative, or opportunity decisions."
+		},
+		{
+			"start": 2676.16,
+			"end": 2685.5,
+			"section_id": "93-human-capital-and-workforce-legitimacy",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 137,
+			"text": "Review surveillance, privacy, accessibility, equal-opportunity, labor, due-process, and workforce-transition implications before scaling."
+		},
+		{
+			"start": 2685.5,
+			"end": 2690.58,
+			"section_id": "93-human-capital-and-workforce-legitimacy",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 101,
+			"text": "Agent capacity belongs in mission and resource planning, but not as a fictional headcount equivalent."
+		},
+		{
+			"start": 2690.58,
+			"end": 2699.45,
+			"section_id": "93-human-capital-and-workforce-legitimacy",
+			"block_index": 6,
+			"text_start": 102,
+			"text_end": 255,
+			"text": "The useful planning question is how much accepted work the mixed human-agent system can perform at a defined quality, cost, risk, and supervision burden."
+		},
+		{
+			"start": 2700.87,
+			"end": 2709.51,
+			"section_id": "10-fielding-strategy",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 129,
+			"text": "The Department's AI strategy emphasizes speed, experimentation, accountable teams, measurable outcomes, and reimagined workflows."
+		},
+		{
+			"start": 2709.51,
+			"end": 2715.11,
+			"section_id": "10-fielding-strategy",
+			"block_index": 0,
+			"text_start": 130,
+			"text_end": 228,
+			"text": "Governance must therefore operate as a paved road, not a sequence of open-ended committee reviews."
+		},
+		{
+			"start": 2715.11,
+			"end": 2722.39,
+			"section_id": "10-fielding-strategy",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 124,
+			"text": "Fielding gates organize evidence and lifecycle-transition decisions; they do not create, consolidate, or transfer authority."
+		},
+		{
+			"start": 2722.39,
+			"end": 2726.25,
+			"section_id": "10-fielding-strategy",
+			"block_index": 1,
+			"text_start": 125,
+			"text_end": 187,
+			"text": "Each official acts only within the official's assigned domain."
+		},
+		{
+			"start": 2726.25,
+			"end": 2727.59,
+			"section_id": "10-fielding-strategy",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 2,
+			"text": "0."
+		},
+		{
+			"start": 2727.59,
+			"end": 2728.44,
+			"section_id": "10-fielding-strategy",
+			"block_index": 5,
+			"text_start": 3,
+			"text_end": 13,
+			"text": "Nomination"
+		},
+		{
+			"start": 2731.19,
+			"end": 2738.5,
+			"section_id": "10-fielding-strategy",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 106,
+			"text": "Demand, baseline, eligible work, reserved decisions, and benefit→reject, redesign, or sponsor sandbox work"
+		},
+		{
+			"start": 2740.07,
+			"end": 2742.77,
+			"section_id": "10-fielding-strategy",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 36,
+			"text": "Mission owner or prospective sponsor"
+		},
+		{
+			"start": 2742.77,
+			"end": 2743.83,
+			"section_id": "10-fielding-strategy",
+			"block_index": 8,
+			"text_start": 0,
+			"text_end": 2,
+			"text": "1."
+		},
+		{
+			"start": 2743.83,
+			"end": 2744.64,
+			"section_id": "10-fielding-strategy",
+			"block_index": 8,
+			"text_start": 3,
+			"text_end": 10,
+			"text": "Sandbox"
+		},
+		{
+			"start": 2746.63,
+			"end": 2759.4,
+			"section_id": "10-fielding-strategy",
+			"block_index": 9,
+			"text_start": 0,
+			"text_end": 131,
+			"text": "Draft WEP/ARG, NPE design, evaluation set, threat and data/tool boundaries, evidence profile, and budget→approve bounded evaluation"
+		},
+		{
+			"start": 2761.17,
+			"end": 2764.83,
+			"section_id": "10-fielding-strategy",
+			"block_index": 10,
+			"text_start": 0,
+			"text_end": 47,
+			"text": "Mission, technical, and sandbox resource owners"
+		},
+		{
+			"start": 2764.83,
+			"end": 2766.03,
+			"section_id": "10-fielding-strategy",
+			"block_index": 11,
+			"text_start": 0,
+			"text_end": 2,
+			"text": "2."
+		},
+		{
+			"start": 2766.03,
+			"end": 2766.76,
+			"section_id": "10-fielding-strategy",
+			"block_index": 11,
+			"text_start": 3,
+			"text_end": 16,
+			"text": "Bounded pilot"
+		},
+		{
+			"start": 2768.79,
+			"end": 2794.18,
+			"section_id": "10-fielding-strategy",
+			"block_index": 12,
+			"text_start": 0,
+			"text_end": 379,
+			"text": "Approved bounded-pilot WEP and resolvable ARG; active pilot identity and trust scope; named supervisor and accepting official; representative and adversarial evaluation results; complete evidence; tested enforcement, revocation, containment, rollback, and records handling→approve a bounded real-work pilot within applicable domain approvals and the system authorization boundary"
+		},
+		{
+			"start": 2796.11,
+			"end": 2802.19,
+			"section_id": "10-fielding-strategy",
+			"block_index": 13,
+			"text_start": 0,
+			"text_end": 86,
+			"text": "Mission owner and affected system, data, records, privacy, and authorization officials"
+		},
+		{
+			"start": 2802.19,
+			"end": 2803.25,
+			"section_id": "10-fielding-strategy",
+			"block_index": 14,
+			"text_start": 0,
+			"text_end": 2,
+			"text": "3."
+		},
+		{
+			"start": 2803.25,
+			"end": 2804.2,
+			"section_id": "10-fielding-strategy",
+			"block_index": 14,
+			"text_start": 3,
+			"text_end": 21,
+			"text": "Limited production"
+		},
+		{
+			"start": 2806.03,
+			"end": 2821.82,
+			"section_id": "10-fielding-strategy",
+			"block_index": 15,
+			"text_start": 0,
+			"text_end": 186,
+			"text": "Approved WEP/ARG, risk vector, degraded profile, state authority, identity, trust, acceptance, supervision, incident, sustainment, and authorization disposition→permit bounded production"
+		},
+		{
+			"start": 2823.55,
+			"end": 2831.15,
+			"section_id": "10-fielding-strategy",
+			"block_index": 16,
+			"text_start": 0,
+			"text_end": 103,
+			"text": "Mission owner; system owner and AO as applicable; technical, sustainment, and affected domain officials"
+		},
+		{
+			"start": 2831.15,
+			"end": 2832.43,
+			"section_id": "10-fielding-strategy",
+			"block_index": 17,
+			"text_start": 0,
+			"text_end": 2,
+			"text": "4."
+		},
+		{
+			"start": 2832.43,
+			"end": 2832.76,
+			"section_id": "10-fielding-strategy",
+			"block_index": 17,
+			"text_start": 3,
+			"text_end": 8,
+			"text": "Scale"
+		},
+		{
+			"start": 2834.53,
+			"end": 2844.1,
+			"section_id": "10-fielding-strategy",
+			"block_index": 18,
+			"text_start": 0,
+			"text_end": 119,
+			"text": "Sustained capacity, quality, control, supervision, cost, workforce effect, and portability→expand volume inside the WEP"
+		},
+		{
+			"start": 2845.89,
+			"end": 2850.91,
+			"section_id": "10-fielding-strategy",
+			"block_index": 19,
+			"text_start": 0,
+			"text_end": 83,
+			"text": "Existing owners for unchanged boundaries; affected officials for changed boundaries"
+		},
+		{
+			"start": 2850.91,
+			"end": 2852.15,
+			"section_id": "10-fielding-strategy",
+			"block_index": 20,
+			"text_start": 0,
+			"text_end": 3,
+			"text": "5A."
+		},
+		{
+			"start": 2852.15,
+			"end": 2852.92,
+			"section_id": "10-fielding-strategy",
+			"block_index": 20,
+			"text_start": 4,
+			"text_end": 11,
+			"text": "Renewal"
+		},
+		{
+			"start": 2854.55,
+			"end": 2868.02,
+			"section_id": "10-fielding-strategy",
+			"block_index": 21,
+			"text_start": 0,
+			"text_end": 131,
+			"text": "Current demand, ownership, WEP/ARG, authorization, models, tools, records, economics, and risk→renew, amend, constrain, or transfer"
+		},
+		{
+			"start": 2869.77,
+			"end": 2874.04,
+			"section_id": "10-fielding-strategy",
+			"block_index": 22,
+			"text_start": 0,
+			"text_end": 66,
+			"text": "Mission owner and officials responsible for renewed determinations"
+		},
+		{
+			"start": 2874.04,
+			"end": 2875.12,
+			"section_id": "10-fielding-strategy",
+			"block_index": 23,
+			"text_start": 0,
+			"text_end": 3,
+			"text": "5B."
+		},
+		{
+			"start": 2875.12,
+			"end": 2875.97,
+			"section_id": "10-fielding-strategy",
+			"block_index": 23,
+			"text_start": 4,
+			"text_end": 14,
+			"text": "Retirement"
+		},
+		{
+			"start": 2878.04,
+			"end": 2888.51,
+			"section_id": "10-fielding-strategy",
+			"block_index": 24,
+			"text_start": 0,
+			"text_end": 158,
+			"text": "Stop tasking, resolve open work, revoke access, export evidence, validate records and holds, and close vendor, data, and system obligations→retire and archive"
+		},
+		{
+			"start": 2890.2,
+			"end": 2893.6,
+			"section_id": "10-fielding-strategy",
+			"block_index": 25,
+			"text_start": 0,
+			"text_end": 56,
+			"text": "Mission/program owner and responsible closeout officials"
+		},
+		{
+			"start": 2893.6,
+			"end": 2905.47,
+			"section_id": "10-fielding-strategy",
+			"block_index": 26,
+			"text_start": 0,
+			"text_end": 157,
+			"text": "New users, Components, work classes, data, systems, effects, models, tools, or subordinate agents require an amended WEP and the corresponding domain review."
+		},
+		{
+			"start": 2909.4,
+			"end": 2912.99,
+			"section_id": "101-initial-dow-cio-demonstration",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 72,
+			"text": "The first demonstration should pair two complementary Work Unit classes:"
+		},
+		{
+			"start": 2914.22,
+			"end": 2917.51,
+			"section_id": "101-initial-dow-cio-demonstration",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 63,
+			"text": "Policy-impact analysis, using the mission thread in this paper."
+		},
+		{
+			"start": 2918.98,
+			"end": 2929.3,
+			"section_id": "101-initial-dow-cio-demonstration",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 192,
+			"text": "Continuous-monitoring and authorization-evidence review, focused on evidence currency, traceability, missing artifacts, contradictions, and exception preparation while preserving AO authority."
+		},
+		{
+			"start": 2929.3,
+			"end": 2946.34,
+			"section_id": "101-initial-dow-cio-demonstration",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 196,
+			"text": "Together, they test authoritative sources, Code-as-Policy, ICAM, controlled unclassified information (CUI), tool mediation, CAF evidence, human acceptance, records, RMF, supervision, and capacity."
+		},
+		{
+			"start": 2946.34,
+			"end": 2963.28,
+			"section_id": "101-initial-dow-cio-demonstration",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 231,
+			"text": "The team requires mission owners, supervisors, accepting officials, a PSP liaison, CDAO evaluation support, platform and system owners, security and AO representation, and domain officials only for decisions within their authority."
+		},
+		{
+			"start": 2963.28,
+			"end": 2968.01,
+			"section_id": "101-initial-dow-cio-demonstration",
+			"block_index": 4,
+			"text_start": 232,
+			"text_end": 331,
+			"text": "It should use existing services and boundaries rather than wait for universal enterprise machinery."
+		},
+		{
+			"start": 2969.58,
+			"end": 2973.6,
+			"section_id": "102-scaling-rules",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 54,
+			"text": "Scaling changes employment, not merely infrastructure."
+		},
+		{
+			"start": 2973.6,
+			"end": 2994.28,
+			"section_id": "102-scaling-rules",
+			"block_index": 0,
+			"text_start": 55,
+			"text_end": 305,
+			"text": "Standardize WEP, ARG, Work Unit, evidence, and capacity schemas; NPE/PKI and non-human credential patterns; reusable model, tool, data, evaluation, and evidence profiles; policy and containment interfaces; and portable contract and exit requirements."
+		},
+		{
+			"start": 2994.28,
+			"end": 2997.42,
+			"section_id": "102-scaling-rules",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 47,
+			"text": "Broad isolated experimentation should continue."
+		},
+		{
+			"start": 2997.42,
+			"end": 3005.93,
+			"section_id": "102-scaling-rules",
+			"block_index": 1,
+			"text_start": 48,
+			"text_end": 203,
+			"text": "Promotion should be fast when reusable patterns satisfy a gate; the control plane reduces review through repeatability, not by hiding consequential action."
+		},
+		{
+			"start": 3007.46,
+			"end": 3014.72,
+			"section_id": "conclusion",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 134,
+			"text": "Agents do not become workforce capacity because an organization inventories them, assigns them names, or counts their operating hours."
+		},
+		{
+			"start": 3014.72,
+			"end": 3016.68,
+			"section_id": "conclusion",
+			"block_index": 0,
+			"text_start": 135,
+			"text_end": 168,
+			"text": "Registration is asset management."
+		},
+		{
+			"start": 3016.68,
+			"end": 3018.88,
+			"section_id": "conclusion",
+			"block_index": 0,
+			"text_start": 169,
+			"text_end": 202,
+			"text": "Tool mediation is access control."
+		},
+		{
+			"start": 3018.88,
+			"end": 3020.46,
+			"section_id": "conclusion",
+			"block_index": 0,
+			"text_start": 203,
+			"text_end": 224,
+			"text": "Logging is assurance."
+		},
+		{
+			"start": 3020.46,
+			"end": 3023.4,
+			"section_id": "conclusion",
+			"block_index": 0,
+			"text_start": 225,
+			"text_end": 272,
+			"text": "Each is necessary; none establishes employment."
+		},
+		{
+			"start": 3023.4,
+			"end": 3034.44,
+			"section_id": "conclusion",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 181,
+			"text": "Force creation begins when the institution decomposes mission demand, assigns bounded work, preserves authority, accepts the result, and demonstrates net capacity after full burden."
+		},
+		{
+			"start": 3034.44,
+			"end": 3041.06,
+			"section_id": "conclusion",
+			"block_index": 1,
+			"text_start": 182,
+			"text_end": 275,
+			"text": "It ends when ownership, authority, need, performance, or trust no longer justifies operation."
+		},
+		{
+			"start": 3041.06,
+			"end": 3055.72,
+			"section_id": "conclusion",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 188,
+			"text": "DoW CIO should serve as a transition partner for the Enterprise Agents PSP, with CDAO evaluation and enabling support, to field the policy-impact and authorization-evidence demonstrations."
+		},
+		{
+			"start": 3055.72,
+			"end": 3071.72,
+			"section_id": "conclusion",
+			"block_index": 2,
+			"text_start": 189,
+			"text_end": 430,
+			"text": "The demonstrations should use common WEP, ARG, Work Unit, and Capacity Ledger schemas while maintaining separate approved employment profiles, authority relationships, baselines, and ledger partitions for each deployment and Work Unit class."
+		},
+		{
+			"start": 3071.72,
+			"end": 3086.2,
+			"section_id": "conclusion",
+			"block_index": 2,
+			"text_start": 431,
+			"text_end": 579,
+			"text": "The PSP leader and sponsor, USW(R&E), and applicable mission, P&R, A&S, AO, privacy, records, and legal authorities retain their assigned decisions."
+		},
+		{
+			"start": 3086.2,
+			"end": 3096.4,
+			"section_id": "conclusion",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 164,
+			"text": "Progress is accepted work, lower decision latency and review burden, improved evidence, controlled risk, and net capacity, not agents deployed or autonomy achieved."
+		},
+		{
+			"start": 3096.4,
+			"end": 3099.34,
+			"section_id": "conclusion",
+			"block_index": 3,
+			"text_start": 165,
+			"text_end": 196,
+			"text": "ACP defines permitted attempts."
+		},
+		{
+			"start": 3099.34,
+			"end": 3102.06,
+			"section_id": "conclusion",
+			"block_index": 3,
+			"text_start": 197,
+			"text_end": 227,
+			"text": "CAF establishes what occurred."
+		},
+		{
+			"start": 3102.06,
+			"end": 3109.67,
+			"section_id": "conclusion",
+			"block_index": 3,
+			"text_start": 228,
+			"text_end": 379,
+			"text": "The operating concept determines why the agent is working, for whom, under whose authority, and whether it has earned a larger place in the enterprise."
+		},
+		{
+			"start": 3113.68,
+			"end": 3115.98,
+			"section_id": "appendix-a-illustrative-workforce-employment-profile",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 38,
+			"text": "The following profile is illustrative."
+		},
+		{
+			"start": 3115.98,
+			"end": 3128.87,
+			"section_id": "appendix-a-illustrative-workforce-employment-profile",
+			"block_index": 0,
+			"text_start": 39,
+			"text_end": 201,
+			"text": "WEP, ARG, Work Unit, Trust Scope Manifest, Action Envelope, Evidence Ledger, and Agent Persona are proposed architecture constructs, not established policy terms."
+		},
+		{
+			"start": 3154.74,
+			"end": 3161.63,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 125,
+			"text": "The operating concept should use open, modular interfaces and map to applicable standards rather than hard-code one platform."
+		},
+		{
+			"start": 3162.94,
+			"end": 3163.97,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 17,
+			"text": "Workload identity"
+		},
+		{
+			"start": 3165.52,
+			"end": 3180.31,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 150,
+			"text": "DoD ICAM and NPE patterns; credentials through the DoD PKI NPE issuance portal when the workload acts as a user; SPIFFE only where separately approved"
+		},
+		{
+			"start": 3181.82,
+			"end": 3189.95,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 102,
+			"text": "Unique and attributable identity; workload patterns do not replace applicable DoD PKI NPE requirements"
+		},
+		{
+			"start": 3191.11,
+			"end": 3193.04,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 26,
+			"text": "Tasking and token exchange"
+		},
+		{
+			"start": 3195.59,
+			"end": 3200.62,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 8,
+			"text_start": 0,
+			"text_end": 56,
+			"text": "OAuth 2.0 Token Exchange (RFC 8693); on-behalf-of claims"
+		},
+		{
+			"start": 3202.17,
+			"end": 3206.32,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 9,
+			"text_start": 0,
+			"text_end": 70,
+			"text": "Traceable subject/actor technical chain without human credential reuse"
+		},
+		{
+			"start": 3207.45,
+			"end": 3208.82,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 10,
+			"text_start": 0,
+			"text_end": 26,
+			"text": "Fine-grained authorization"
+		},
+		{
+			"start": 3211.15,
+			"end": 3215.18,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 11,
+			"text_start": 0,
+			"text_end": 73,
+			"text": "External policy decision and enforcement; OpenID AuthZEN where applicable"
+		},
+		{
+			"start": 3216.55,
+			"end": 3221.27,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 12,
+			"text_start": 0,
+			"text_end": 61,
+			"text": "Deterministic, testable authorization outside model reasoning"
+		},
+		{
+			"start": 3221.27,
+			"end": 3222.54,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 13,
+			"text_start": 0,
+			"text_end": 18,
+			"text": "Tool authorization"
+		},
+		{
+			"start": 3224.31,
+			"end": 3229.7,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 14,
+			"text_start": 0,
+			"text_end": 97,
+			"text": "Approved API gateways and the Model Context Protocol authorization specification where applicable"
+		},
+		{
+			"start": 3231.13,
+			"end": 3235.9,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 15,
+			"text_start": 0,
+			"text_end": 77,
+			"text": "Per-tool, per-action, per-resource authorization with revocation and evidence"
+		},
+		{
+			"start": 3236.91,
+			"end": 3238.54,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 16,
+			"text_start": 0,
+			"text_end": 22,
+			"text": "Agent interoperability"
+		},
+		{
+			"start": 3240.43,
+			"end": 3243.16,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 17,
+			"text_start": 0,
+			"text_end": 49,
+			"text": "Agent2Agent protocol or equivalent open interface"
+		},
+		{
+			"start": 3244.83,
+			"end": 3249.45,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 18,
+			"text_start": 0,
+			"text_end": 89,
+			"text": "Discoverable capabilities, distinct identities, bounded delegation, and portable messages"
+		},
+		{
+			"start": 3249.45,
+			"end": 3251.98,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 19,
+			"text_start": 0,
+			"text_end": 8,
+			"text": "Evidence"
+		},
+		{
+			"start": 3253.65,
+			"end": 3257.48,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 20,
+			"text_start": 0,
+			"text_end": 73,
+			"text": "Signed, versioned, exportable Action Envelopes and Evidence Ledger events"
+		},
+		{
+			"start": 3258.93,
+			"end": 3262.86,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 21,
+			"text_start": 0,
+			"text_end": 70,
+			"text": "Reconstruction across vendors, models, tools, and hosting environments"
+		},
+		{
+			"start": 3264.33,
+			"end": 3265.26,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 22,
+			"text_start": 0,
+			"text_end": 25,
+			"text": "Software and architecture"
+		},
+		{
+			"start": 3267.11,
+			"end": 3271.7,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 23,
+			"text_start": 0,
+			"text_end": 72,
+			"text": "Modular open systems approach; containerized and API-mediated deployment"
+		},
+		{
+			"start": 3273.39,
+			"end": 3278.05,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 24,
+			"text_start": 0,
+			"text_end": 74,
+			"text": "Replaceable models, tools, registries, policy engines, and evidence stores"
+		},
+		{
+			"start": 3278.05,
+			"end": 3281.65,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 25,
+			"text_start": 0,
+			"text_end": 66,
+			"text": "These are candidate implementation mappings, not blanket mandates."
+		},
+		{
+			"start": 3281.65,
+			"end": 3289.34,
+			"section_id": "appendix-b-minimum-portability-and-standards-map",
+			"block_index": 25,
+			"text_start": 67,
+			"text_end": 218,
+			"text": "Suitability depends on the authorization boundary, classification, interoperability need, operational environment, and applicable Department standards."
+		}
+	]
+}

@@ -1,9 +1,12 @@
 ---
-title: "The Agentic Information Enterprise: A DoW CIO Operating Concept for Governed Workforce Creation"
-description: "A DoW CIO operating concept for assigning, supervising, assuring, measuring, and scaling governed non-person agent capacity across the DoD Information Enterprise."
+title: 'The Agentic Information Enterprise: A DoW CIO Operating Concept for Governed Workforce Creation'
+description: 'A DoW CIO operating concept for assigning, supervising, assuring, measuring, and scaling governed non-person agent capacity across the DoD Information Enterprise.'
 date: 2026-08-21T12:00:00-04:00
 status: published
 pdfPath: /papers/agentic-information-enterprise.pdf
+narrationPath: /audio/writing/agentic-information-enterprise-narration.m4a
+narrationDurationSeconds: 3292.34
+narrationCuesPath: /narration/writing/agentic-information-enterprise.json
 tags:
   - agentic-ai
   - workforce

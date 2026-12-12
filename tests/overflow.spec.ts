@@ -9,6 +9,7 @@ const paths = [
 	'/writing/agentic-force-creation/',
 	'/writing/acp-ra/',
 	'/writing/caf-ra/',
+	'/writing/agentic-information-enterprise/',
 	'/courses/',
 	'/courses/proposals-101/',
 	'/courses/governed-agentic-systems-101/',
