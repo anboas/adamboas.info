@@ -328,6 +328,7 @@ test.describe('writing controls regression', () => {
 			{ slug: 'acp-ra', sentences: 723 },
 			{ slug: 'caf-ra', sentences: 382 },
 			{ slug: 'capacity-to-absorb-change', sentences: 110 },
+			{ slug: 'agentic-information-enterprise', sentences: 469 },
 		]) {
 			await page.goto(`${BASE}/writing/${paper.slug}/`, { waitUntil: 'networkidle' });
 			const narration = page.locator('[data-writing-audio-kind="author-narration"]');
@@ -403,6 +404,53 @@ test.describe('writing controls regression', () => {
 		);
 
 		const pdf = await page.request.get(`${BASE}/papers/capacity-to-absorb-change.pdf`);
+		expect(pdf.ok()).toBeTruthy();
+		expect(pdf.headers()['content-type']).toContain('application/pdf');
+
+		const overflow = await page.evaluate(
+			() => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+		);
+		expect(overflow).toBeLessThanOrEqual(1);
+	});
+
+	test('Agentic Information Enterprise publishes synchronized Narration and mobile containment', async ({ page }) => {
+		await page.setViewportSize({ width: 390, height: 844 });
+
+		await page.goto(`${BASE}/writing/`, { waitUntil: 'networkidle' });
+		await expect(page.locator('a[href="/writing/agentic-information-enterprise/"]').first()).toBeVisible();
+
+		const response = await page.goto(`${BASE}/writing/agentic-information-enterprise/`, {
+			waitUntil: 'networkidle',
+		});
+		expect(response?.ok()).toBeTruthy();
+		await expect(page.locator('h1')).toHaveText(
+			'The Agentic Information Enterprise: A DoW CIO Operating Concept for Governed Workforce Creation',
+		);
+		await expect(page.locator('[id="4-the-workforce-operating-model"]')).toBeVisible();
+		await expect(page.locator('#appendix-b-minimum-portability-and-standards-map')).toBeVisible();
+		await expect(page.locator('a[href="/papers/agentic-information-enterprise.pdf"]')).toBeVisible();
+
+		const narration = page.locator('[data-writing-audio-kind="author-narration"]');
+		await expect(narration).toHaveCount(1);
+		await expect(narration).toContainText('Narration');
+		await expect(narration).toContainText('Read by Adam Boas');
+		await expect(narration).toContainText('54:52');
+		await expect(narration).not.toContainText(/AI-generated|synthetic/i);
+		await expect(narration).toHaveAttribute('data-narration-sync-state', 'ready');
+		await expect(narration).toHaveAttribute('data-narration-sentence-count', '469');
+		await expect(narration.locator('[data-narration-section-select] option')).toHaveCount(33);
+		expect(await narration.locator('source').getAttribute('src')).toMatch(
+			/\/audio\/writing\/agentic-information-enterprise-narration\.m4a$/,
+		);
+
+		const cueResponse = await page.request.get(`${BASE}/narration/writing/agentic-information-enterprise.json`);
+		expect(cueResponse.ok()).toBeTruthy();
+		const cuePayload = await cueResponse.json();
+		expect(cuePayload.schema_version).toBe('2.0');
+		expect(cuePayload.cues).toHaveLength(33);
+		expect(cuePayload.sentences).toHaveLength(469);
+
+		const pdf = await page.request.get(`${BASE}/papers/agentic-information-enterprise.pdf`);
 		expect(pdf.ok()).toBeTruthy();
 		expect(pdf.headers()['content-type']).toContain('application/pdf');
 

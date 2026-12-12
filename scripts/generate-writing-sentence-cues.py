@@ -73,6 +73,15 @@ CONFIGS = (
         stop_id="references",
         mode="html",
     ),
+    Config(
+        slug="agentic-information-enterprise",
+        artifact_dir="agentic-information-enterprise-author-narration",
+        alignment_file="aie-alignment.json",
+        script_module="agentic-information-enterprise-author-narration/build_narration.py",
+        start_id="executive-summary",
+        stop_id="references",
+        mode="html",
+    ),
 )
 
 
@@ -564,7 +573,17 @@ def align_span(
 ) -> tuple[float, float, float] | None:
     matches = [index for index in range(script_start, script_end) if index in direct]
     if not matches:
-        return None
+        previous = max((index for index in direct if index < script_start), default=None)
+        following = min((index for index in direct if index >= script_end), default=None)
+        if previous is None or following is None:
+            return None
+        previous_word = token_to_word[direct[previous]]
+        following_word = token_to_word[direct[following]]
+        start = float(heard_words[previous_word]["end"])
+        end = float(heard_words[following_word]["start"])
+        if end <= start + 0.08:
+            return None
+        return start, end, 0.6
     first_script = matches[0]
     last_script = matches[-1]
     first_word = token_to_word[direct[first_script]]
@@ -769,9 +788,12 @@ def main() -> None:
         default=Path("/home/anboas/clawd/artifacts/narration-highlighting"),
     )
     parser.add_argument("--write", action="store_true")
+    parser.add_argument("--slug", choices=[config.slug for config in CONFIGS])
     args = parser.parse_args()
 
     for config in CONFIGS:
+        if args.slug and config.slug != args.slug:
+            continue
         payload, stats = build_sentence_cues(config, args.site_root, args.artifacts_root, args.alignments_root)
         output = args.site_root / "public" / "narration" / "writing" / f"{config.slug}.json"
         if args.write:
