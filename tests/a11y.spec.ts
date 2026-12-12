@@ -8,6 +8,7 @@ const pages = [
 	'/strategic-work/',
 	'/writing/',
 	'/writing/agentic-force-creation/',
+	'/writing/caf-ra/',
 	'/writing/autonomous-mission-engineering/',
 	'/writing/capacity-to-absorb-change/',
 	'/courses/',

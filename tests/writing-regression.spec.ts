@@ -170,6 +170,58 @@ test.describe('writing controls regression', () => {
 		expect(articleSchema.associatedMedia[1]).not.toHaveProperty('syntheticVoice');
 	});
 
+	test('CAF-RA publishes distinct Podcast and Narration tracks', async ({ page }) => {
+		await page.setViewportSize({ width: 390, height: 844 });
+		await page.goto(`${BASE}/writing/caf-ra/`, { waitUntil: 'networkidle' });
+
+		const podcast = page.locator('[data-writing-audio-kind="podcast"]');
+		const narration = page.locator('[data-writing-audio-kind="author-narration"]');
+		await expect(podcast).toHaveCount(1);
+		await expect(podcast).toContainText('NotebookLM Podcast');
+		await expect(podcast).toContainText('AI-generated conversation');
+		await expect(narration).toHaveCount(1);
+		await expect(narration).toContainText('Narration');
+		await expect(narration).toContainText('Read by Adam Boas');
+		await expect(narration).toContainText('50:56');
+		await expect(narration).not.toContainText(/AI-generated|synthetic/i);
+
+		const podcastSource = await podcast.locator('source').getAttribute('src');
+		const narrationSource = await narration.locator('source').getAttribute('src');
+		expect(podcastSource).toMatch(/\/audio\/writing\/caf-ra\.m4a$/);
+		expect(narrationSource).toMatch(/\/audio\/writing\/caf-ra-narration\.m4a$/);
+
+		const viewportWidth = page.viewportSize()?.width ?? 0;
+		for (const selector of [
+			'[data-writing-audio-kind="author-narration"]',
+			'[data-writing-audio-kind="author-narration"] > div',
+			'[data-writing-audio-kind="author-narration"] a[download]',
+			'[data-writing-audio-kind="author-narration"] audio',
+		]) {
+			const box = await page.locator(selector).boundingBox();
+			expect(box, `${selector} should have a measurable mobile box`).not.toBeNull();
+			expect(box!.x, `${selector} should stay inside the left viewport edge`).toBeGreaterThanOrEqual(0);
+			expect(box!.x + box!.width, `${selector} should stay inside the right viewport edge`).toBeLessThanOrEqual(
+				viewportWidth + 1,
+			);
+		}
+
+		const manifestResponse = await page.request.get(`${BASE}/writing/manifest.json`);
+		expect(manifestResponse.ok()).toBeTruthy();
+		const manifest = await manifestResponse.json();
+		const entry = manifest.entries.find((value: { id: string }) => value.id === 'caf-ra');
+		expect(entry.has_podcast).toBe(true);
+		expect(entry.has_author_narration).toBe(true);
+		expect(entry.audio_tracks).toHaveLength(2);
+		expect(entry.audio_tracks[1]).toMatchObject({
+			kind: 'author-narration',
+			label: 'Narration',
+			description: 'Read by Adam Boas',
+			duration_seconds: 3056.46,
+			voice: 'Adam Boas',
+		});
+		expect(entry.audio_tracks[1]).not.toHaveProperty('synthetic_voice');
+	});
+
 	test('capacity paper publishes its canonical HTML, PDF, and mobile layout', async ({ page }) => {
 		await page.setViewportSize({ width: 390, height: 844 });
 
