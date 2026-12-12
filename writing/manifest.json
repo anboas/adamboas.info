@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.3",
-  "generated_at": "2026-12-12T17:53:00.391Z",
+  "schema_version": "1.4",
+  "generated_at": "2026-12-12T18:40:39.842Z",
   "count": 15,
   "entries": [
     {
@@ -26,6 +26,8 @@
       "has_podcast": false,
       "has_author_narration": true,
       "has_synchronized_author_narration": true,
+      "has_sentence_synchronized_author_narration": true,
+      "author_narration_sync_granularity": "sentence",
       "podcast_url": null,
       "author_narration_url": "https://anboas.github.io/adamboas-media/audio/writing/autonomous-mission-engineering-narration.m4a",
       "author_narration_cues_url": "https://www.adamboas.com/narration/writing/autonomous-mission-engineering.json",
@@ -37,7 +39,8 @@
           "url": "https://anboas.github.io/adamboas-media/audio/writing/autonomous-mission-engineering-narration.m4a",
           "duration_seconds": 2092.85,
           "voice": "Adam Boas",
-          "cues_url": "https://www.adamboas.com/narration/writing/autonomous-mission-engineering.json"
+          "cues_url": "https://www.adamboas.com/narration/writing/autonomous-mission-engineering.json",
+          "sync_granularity": "sentence"
         }
       ],
       "pdf_url": "https://www.adamboas.com/papers/autonomous-mission-engineering.pdf"
@@ -65,6 +68,8 @@
       "has_podcast": false,
       "has_author_narration": false,
       "has_synchronized_author_narration": false,
+      "has_sentence_synchronized_author_narration": false,
+      "author_narration_sync_granularity": null,
       "podcast_url": null,
       "author_narration_url": null,
       "author_narration_cues_url": null,
@@ -97,6 +102,8 @@
       "has_podcast": false,
       "has_author_narration": false,
       "has_synchronized_author_narration": false,
+      "has_sentence_synchronized_author_narration": false,
+      "author_narration_sync_granularity": null,
       "podcast_url": null,
       "author_narration_url": null,
       "author_narration_cues_url": null,
@@ -125,6 +132,8 @@
       "has_podcast": false,
       "has_author_narration": false,
       "has_synchronized_author_narration": false,
+      "has_sentence_synchronized_author_narration": false,
+      "author_narration_sync_granularity": null,
       "podcast_url": null,
       "author_narration_url": null,
       "author_narration_cues_url": null,
@@ -152,6 +161,8 @@
       "has_podcast": false,
       "has_author_narration": false,
       "has_synchronized_author_narration": false,
+      "has_sentence_synchronized_author_narration": false,
+      "author_narration_sync_granularity": null,
       "podcast_url": null,
       "author_narration_url": null,
       "author_narration_cues_url": null,
@@ -178,6 +189,8 @@
       "has_podcast": false,
       "has_author_narration": false,
       "has_synchronized_author_narration": false,
+      "has_sentence_synchronized_author_narration": false,
+      "author_narration_sync_granularity": null,
       "podcast_url": null,
       "author_narration_url": null,
       "author_narration_cues_url": null,
@@ -205,6 +218,8 @@
       "has_podcast": false,
       "has_author_narration": false,
       "has_synchronized_author_narration": false,
+      "has_sentence_synchronized_author_narration": false,
+      "author_narration_sync_granularity": null,
       "podcast_url": null,
       "author_narration_url": null,
       "author_narration_cues_url": null,
@@ -232,6 +247,8 @@
       "has_podcast": true,
       "has_author_narration": false,
       "has_synchronized_author_narration": false,
+      "has_sentence_synchronized_author_narration": false,
+      "author_narration_sync_granularity": null,
       "podcast_url": "https://anboas.github.io/adamboas-media/audio/writing/2026-04-18-the-next-ai-bottleneck-is-delegated-authority.m4a",
       "author_narration_url": null,
       "author_narration_cues_url": null,
@@ -243,7 +260,8 @@
           "url": "https://anboas.github.io/adamboas-media/audio/writing/2026-04-18-the-next-ai-bottleneck-is-delegated-authority.m4a",
           "duration_seconds": 1208.483,
           "voice": null,
-          "cues_url": null
+          "cues_url": null,
+          "sync_granularity": null
         }
       ],
       "pdf_url": "https://www.adamboas.com/memos/2026-04-18-the-next-ai-bottleneck-is-delegated-authority.pdf"
@@ -271,6 +289,8 @@
       "has_podcast": true,
       "has_author_narration": true,
       "has_synchronized_author_narration": true,
+      "has_sentence_synchronized_author_narration": true,
+      "author_narration_sync_granularity": "sentence",
       "podcast_url": "https://anboas.github.io/adamboas-media/audio/writing/caf-ra.m4a",
       "author_narration_url": "https://anboas.github.io/adamboas-media/audio/writing/caf-ra-narration.m4a",
       "author_narration_cues_url": "https://www.adamboas.com/narration/writing/caf-ra.json",
@@ -282,7 +302,8 @@
           "url": "https://anboas.github.io/adamboas-media/audio/writing/caf-ra.m4a",
           "duration_seconds": 1360.736,
           "voice": null,
-          "cues_url": null
+          "cues_url": null,
+          "sync_granularity": null
         },
         {
           "kind": "author-narration",
@@ -291,7 +312,8 @@
           "url": "https://anboas.github.io/adamboas-media/audio/writing/caf-ra-narration.m4a",
           "duration_seconds": 3056.46,
           "voice": "Adam Boas",
-          "cues_url": "https://www.adamboas.com/narration/writing/caf-ra.json"
+          "cues_url": "https://www.adamboas.com/narration/writing/caf-ra.json",
+          "sync_granularity": "sentence"
         }
       ],
       "pdf_url": "https://www.adamboas.com/papers/caf-ra.pdf"
@@ -316,6 +338,8 @@
       "has_podcast": false,
       "has_author_narration": false,
       "has_synchronized_author_narration": false,
+      "has_sentence_synchronized_author_narration": false,
+      "author_narration_sync_granularity": null,
       "podcast_url": null,
       "author_narration_url": null,
       "author_narration_cues_url": null,
@@ -343,6 +367,8 @@
       "has_podcast": false,
       "has_author_narration": false,
       "has_synchronized_author_narration": false,
+      "has_sentence_synchronized_author_narration": false,
+      "author_narration_sync_granularity": null,
       "podcast_url": null,
       "author_narration_url": null,
       "author_narration_cues_url": null,
@@ -378,6 +404,8 @@
       "has_podcast": true,
       "has_author_narration": true,
       "has_synchronized_author_narration": true,
+      "has_sentence_synchronized_author_narration": true,
+      "author_narration_sync_granularity": "sentence",
       "podcast_url": "https://anboas.github.io/adamboas-media/audio/writing/acp-ra.m4a",
       "author_narration_url": "https://anboas.github.io/adamboas-media/audio/writing/acp-ra-narration.m4a",
       "author_narration_cues_url": "https://www.adamboas.com/narration/writing/acp-ra.json",
@@ -389,7 +417,8 @@
           "url": "https://anboas.github.io/adamboas-media/audio/writing/acp-ra.m4a",
           "duration_seconds": 1500.125,
           "voice": null,
-          "cues_url": null
+          "cues_url": null,
+          "sync_granularity": null
         },
         {
           "kind": "author-narration",
@@ -398,7 +427,8 @@
           "url": "https://anboas.github.io/adamboas-media/audio/writing/acp-ra-narration.m4a",
           "duration_seconds": 4333.7,
           "voice": "Adam Boas",
-          "cues_url": "https://www.adamboas.com/narration/writing/acp-ra.json"
+          "cues_url": "https://www.adamboas.com/narration/writing/acp-ra.json",
+          "sync_granularity": "sentence"
         }
       ],
       "pdf_url": "https://www.adamboas.com/papers/acp-ra.pdf"
@@ -427,6 +457,8 @@
       "has_podcast": false,
       "has_author_narration": false,
       "has_synchronized_author_narration": false,
+      "has_sentence_synchronized_author_narration": false,
+      "author_narration_sync_granularity": null,
       "podcast_url": null,
       "author_narration_url": null,
       "author_narration_cues_url": null,
@@ -452,6 +484,8 @@
       "has_podcast": false,
       "has_author_narration": false,
       "has_synchronized_author_narration": false,
+      "has_sentence_synchronized_author_narration": false,
+      "author_narration_sync_granularity": null,
       "podcast_url": null,
       "author_narration_url": null,
       "author_narration_cues_url": null,
@@ -478,6 +512,8 @@
       "has_podcast": true,
       "has_author_narration": false,
       "has_synchronized_author_narration": false,
+      "has_sentence_synchronized_author_narration": false,
+      "author_narration_sync_granularity": null,
       "podcast_url": "https://anboas.github.io/adamboas-media/audio/writing/code-as-policy.m4a",
       "author_narration_url": null,
       "author_narration_cues_url": null,
@@ -489,7 +525,8 @@
           "url": "https://anboas.github.io/adamboas-media/audio/writing/code-as-policy.m4a",
           "duration_seconds": 1311.254,
           "voice": null,
-          "cues_url": null
+          "cues_url": null,
+          "sync_granularity": null
         }
       ],
       "pdf_url": "https://www.adamboas.com/papers/code-as-policy.pdf"
