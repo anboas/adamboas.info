@@ -1,6 +1,6 @@
 {
   "schema_version": "1.4",
-  "generated_at": "2026-12-12T21:46:17.711Z",
+  "generated_at": "2026-12-12T23:45:53.178Z",
   "count": 15,
   "entries": [
     {
@@ -108,17 +108,28 @@
       "published_at": "2026-08-21T16:00:00.000Z",
       "url": "https://www.adamboas.com/writing/agentic-information-enterprise/",
       "og_image": "https://www.adamboas.com/og/writing/agentic-information-enterprise.png",
-      "has_audio": false,
-      "audio_url": null,
+      "has_audio": true,
+      "audio_url": "https://anboas.github.io/adamboas-media/audio/writing/agentic-information-enterprise-narration.m4a",
       "has_podcast": false,
-      "has_author_narration": false,
-      "has_synchronized_author_narration": false,
-      "has_sentence_synchronized_author_narration": false,
-      "author_narration_sync_granularity": null,
+      "has_author_narration": true,
+      "has_synchronized_author_narration": true,
+      "has_sentence_synchronized_author_narration": true,
+      "author_narration_sync_granularity": "sentence",
       "podcast_url": null,
-      "author_narration_url": null,
-      "author_narration_cues_url": null,
-      "audio_tracks": [],
+      "author_narration_url": "https://anboas.github.io/adamboas-media/audio/writing/agentic-information-enterprise-narration.m4a",
+      "author_narration_cues_url": "https://www.adamboas.com/narration/writing/agentic-information-enterprise.json",
+      "audio_tracks": [
+        {
+          "kind": "author-narration",
+          "label": "Narration",
+          "description": "Read by Adam Boas",
+          "url": "https://anboas.github.io/adamboas-media/audio/writing/agentic-information-enterprise-narration.m4a",
+          "duration_seconds": 3292.34,
+          "voice": "Adam Boas",
+          "cues_url": "https://www.adamboas.com/narration/writing/agentic-information-enterprise.json",
+          "sync_granularity": "sentence"
+        }
+      ],
       "pdf_url": "https://www.adamboas.com/papers/agentic-information-enterprise.pdf"
     },
     {
