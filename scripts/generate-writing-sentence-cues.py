@@ -64,6 +64,15 @@ CONFIGS = (
         start_id="continuous-assurance-fabric-reference-architecture-cafra",
         mode="html",
     ),
+    Config(
+        slug="capacity-to-absorb-change",
+        artifact_dir="capacity-to-absorb-change-author-narration",
+        alignment_file="capacity-alignment.json",
+        script_module="capacity-to-absorb-change-author-narration/build_narration.py",
+        start_id="executive-summary",
+        stop_id="references",
+        mode="html",
+    ),
 )
 
 

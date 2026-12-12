@@ -4,6 +4,9 @@ description: "DoWI 8430.01 is published. The next step is expanding the Departme
 date: 2026-09-11T07:22:43-04:00
 status: published
 pdfPath: /papers/capacity-to-absorb-change.pdf
+narrationPath: /audio/writing/capacity-to-absorb-change-narration.m4a
+narrationDurationSeconds: 698.98
+narrationCuesPath: /narration/writing/capacity-to-absorb-change.json
 tags:
   - mission-software
   - software-modernization
