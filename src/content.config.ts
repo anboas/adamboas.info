@@ -30,6 +30,7 @@ const writing = defineCollection({
 				podcastDurationSeconds: z.number().positive().optional(),
 				narrationPath: z.string().optional(), // e.g. /audio/writing/example-author-narration.m4a
 				narrationDurationSeconds: z.number().positive().optional(),
+				narrationCuesPath: z.string().optional(), // e.g. /narration/writing/example.json
 				tags: z.array(z.string()).default([]),
 			})
 			.superRefine((data, ctx) => {
@@ -57,6 +58,7 @@ const papers = defineCollection({
 				podcastDurationSeconds: z.number().positive().optional(),
 				narrationPath: z.string().optional(), // e.g. /audio/writing/example-author-narration.m4a
 				narrationDurationSeconds: z.number().positive().optional(),
+				narrationCuesPath: z.string().optional(), // e.g. /narration/writing/example.json
 				tags: z.array(z.string()).default([]),
 			})
 			.superRefine((data, ctx) => {

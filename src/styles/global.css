@@ -802,6 +802,41 @@ article[data-writing-type="note"] .paper-content p {
   background: rgba(var(--writing-accent-rgb), 0.10);
 }
 
+.writing-toc a[data-narration-active="true"] {
+  color: rgb(207, 250, 254);
+  border-left-color: rgb(34, 211, 238);
+  background: rgba(8, 145, 178, 0.18);
+  box-shadow: inset 0 0 0 1px rgba(34, 211, 238, 0.14);
+}
+
+.paper-content :is(h2, h3)[data-narration-active="true"] {
+  scroll-margin-top: 6.5rem;
+  color: rgb(236, 254, 255);
+  border-left-color: rgb(34, 211, 238) !important;
+  background-color: rgba(8, 145, 178, 0.14);
+  box-shadow: inset 0 0 0 1px rgba(34, 211, 238, 0.12), 0 0 24px rgba(8, 145, 178, 0.08);
+}
+
+.paper-content [data-narration-active-block="true"] {
+  background-color: rgba(8, 145, 178, 0.045);
+  box-shadow: inset 3px 0 0 rgba(34, 211, 238, 0.28);
+}
+
+.narration-sync[hidden] {
+  display: none;
+}
+
+.narration-sync select {
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .paper-content :is(h2, h3)[data-narration-active="true"],
+  .paper-content [data-narration-active-block="true"] {
+    transition: none;
+  }
+}
+
 /* Keep paper content fluid so the reading pane uses full card width. */
 .paper-content > * {
   max-width: 100%;

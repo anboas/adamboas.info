@@ -8,6 +8,7 @@ podcastPath: /audio/writing/acp-ra.m4a
 podcastDurationSeconds: 1500.125
 narrationPath: /audio/writing/acp-ra-narration.m4a
 narrationDurationSeconds: 4333.7
+narrationCuesPath: /narration/writing/acp-ra.json
 # HTML is synced from Whitepaper into src/generated/papers/acp-ra.html
 tags:
   - autonomy

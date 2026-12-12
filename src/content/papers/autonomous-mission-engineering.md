@@ -6,6 +6,7 @@ status: published
 pdfPath: /papers/autonomous-mission-engineering.pdf
 narrationPath: /audio/writing/autonomous-mission-engineering-narration.m4a
 narrationDurationSeconds: 2092.85
+narrationCuesPath: /narration/writing/autonomous-mission-engineering.json
 tags:
   - autonomous-mission-engineering
   - mission-software

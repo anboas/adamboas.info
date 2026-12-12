@@ -4,6 +4,7 @@ export type WritingAudioTrack = {
 	kind: WritingAudioKind;
 	path: string;
 	durationSeconds?: number;
+	cuesPath?: string;
 	label: string;
 	description: string;
 	voice?: string;
@@ -14,6 +15,7 @@ type WritingAudioData = {
 	podcastDurationSeconds?: number;
 	narrationPath?: string;
 	narrationDurationSeconds?: number;
+	narrationCuesPath?: string;
 };
 
 export function getWritingAudioTracks(data: WritingAudioData): WritingAudioTrack[] {
@@ -32,6 +34,7 @@ export function getWritingAudioTracks(data: WritingAudioData): WritingAudioTrack
 			kind: 'author-narration',
 			path: data.narrationPath,
 			durationSeconds: data.narrationDurationSeconds,
+			cuesPath: data.narrationCuesPath,
 			label: 'Narration',
 			description: 'Read by Adam Boas',
 			voice: 'Adam Boas',

@@ -382,6 +382,7 @@ const audioObjects = currentAudioTracks.map((track) => ({
 												audioPath={track.path}
 												audioKind={track.kind}
 												durationSeconds={track.durationSeconds}
+												cuesPath={track.cuesPath}
 												title={paper.data.title}
 												slug={paper.id}
 												kind="paper"
@@ -545,6 +546,7 @@ const audioObjects = currentAudioTracks.map((track) => ({
 												audioPath={track.path}
 												audioKind={track.kind}
 												durationSeconds={track.durationSeconds}
+												cuesPath={track.cuesPath}
 												title={writingItem.data.title}
 												slug={writingItem.id.split('/').pop() ?? ''}
 												kind={writingItem.data.type}
@@ -892,6 +894,162 @@ const audioObjects = currentAudioTracks.map((track) => ({
 				},
 				{ passive: true },
 			);
+
+			const narrationCard = document.querySelector(
+				'[data-writing-audio-kind="author-narration"][data-narration-cues-url]',
+			);
+			const narrationAudio = narrationCard?.querySelector('audio');
+			const narrationSync = narrationCard?.querySelector('[data-narration-sync]');
+			const currentSectionLink = narrationCard?.querySelector('[data-narration-current-link]');
+			const sectionSelect = narrationCard?.querySelector('[data-narration-section-select]');
+			const followToggle = narrationCard?.querySelector('[data-narration-follow]');
+			const announcer = narrationCard?.querySelector('[data-narration-announcer]');
+			const cuesUrl = narrationCard?.getAttribute('data-narration-cues-url');
+
+			if (
+				narrationCard &&
+				narrationAudio instanceof HTMLAudioElement &&
+				narrationSync instanceof HTMLElement &&
+				currentSectionLink instanceof HTMLAnchorElement &&
+				sectionSelect instanceof HTMLSelectElement &&
+				followToggle instanceof HTMLInputElement &&
+				cuesUrl
+			) {
+				const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+				let cues = [];
+				let currentCueIndex = -1;
+				let activeNarrationHeading = null;
+				let activeNarrationLink = null;
+				let activeNarrationBlocks = [];
+
+				const clearNarrationHighlight = () => {
+					activeNarrationHeading?.removeAttribute('data-narration-active');
+					activeNarrationLink?.removeAttribute('data-narration-active');
+					for (const block of activeNarrationBlocks) block.removeAttribute('data-narration-active-block');
+					activeNarrationHeading = null;
+					activeNarrationLink = null;
+					activeNarrationBlocks = [];
+				};
+
+				const scrollToHeading = (heading) => {
+					if (!(heading instanceof HTMLElement)) return;
+					heading.scrollIntoView({
+						block: 'start',
+						behavior: prefersReducedMotion.matches ? 'auto' : 'smooth',
+					});
+				};
+
+				const setNarrationCue = (nextIndex, options = {}) => {
+					const cue = cues[nextIndex];
+					if (!cue || nextIndex === currentCueIndex) return;
+					const target = document.getElementById(cue.section_id);
+					if (!(target instanceof HTMLElement)) return;
+
+					clearNarrationHighlight();
+					currentCueIndex = nextIndex;
+					activeNarrationHeading = target;
+					activeNarrationHeading.setAttribute('data-narration-active', 'true');
+					activeNarrationLink = links.find(({ heading }) => heading === target)?.link || null;
+					activeNarrationLink?.setAttribute('data-narration-active', 'true');
+
+					let sibling = target.nextElementSibling;
+					while (sibling && !/^H[23]$/.test(sibling.tagName)) {
+						sibling.setAttribute('data-narration-active-block', 'true');
+						activeNarrationBlocks.push(sibling);
+						sibling = sibling.nextElementSibling;
+					}
+
+					currentSectionLink.textContent = cue.label;
+					currentSectionLink.href = `#${cue.section_id}`;
+					sectionSelect.value = String(nextIndex);
+					if (announcer && options.announce !== false) announcer.textContent = `Now reading: ${cue.label}`;
+					if (followToggle.checked || options.scroll === true) scrollToHeading(target);
+				};
+
+				const findCueIndex = (time) => {
+					let low = 0;
+					let high = cues.length - 1;
+					let match = 0;
+					while (low <= high) {
+						const mid = Math.floor((low + high) / 2);
+						if (cues[mid].start <= time) {
+							match = mid;
+							low = mid + 1;
+						} else {
+							high = mid - 1;
+						}
+					}
+					return match;
+				};
+
+				const updateFromPlayback = () => setNarrationCue(findCueIndex(narrationAudio.currentTime || 0));
+
+				fetch(cuesUrl, { credentials: 'same-origin' })
+					.then((response) => {
+						if (!response.ok) throw new Error(`Narration cues returned ${response.status}`);
+						return response.json();
+					})
+					.then((payload) => {
+						const incoming = Array.isArray(payload?.cues) ? payload.cues : [];
+						cues = incoming
+							.filter(
+								(cue) =>
+									Number.isFinite(cue?.start) &&
+									Number.isFinite(cue?.end) &&
+									cue.start >= 0 &&
+									cue.end > cue.start &&
+									typeof cue.section_id === 'string' &&
+									typeof cue.label === 'string' &&
+									document.getElementById(cue.section_id),
+							)
+							.sort((a, b) => a.start - b.start);
+
+						if (!cues.length) throw new Error('Narration cue file has no usable sections');
+						sectionSelect.replaceChildren(
+							...cues.map((cue, index) => {
+								const option = document.createElement('option');
+								option.value = String(index);
+								option.textContent = cue.label;
+								return option;
+							}),
+						);
+						narrationSync.removeAttribute('hidden');
+						narrationCard.setAttribute('data-narration-sync-state', 'ready');
+						setNarrationCue(findCueIndex(narrationAudio.currentTime || 0), { announce: false });
+					})
+					.catch(() => narrationCard.setAttribute('data-narration-sync-state', 'unavailable'));
+
+				narrationAudio.addEventListener('timeupdate', updateFromPlayback);
+				narrationAudio.addEventListener('seeking', updateFromPlayback);
+				narrationAudio.addEventListener('play', updateFromPlayback);
+				sectionSelect.addEventListener('change', () => {
+					const nextIndex = Number(sectionSelect.value);
+					const cue = cues[nextIndex];
+					if (!cue) return;
+					try {
+						narrationAudio.currentTime = cue.start + 0.01;
+					} catch {
+						narrationAudio.addEventListener(
+							'loadedmetadata',
+							() => {
+								narrationAudio.currentTime = cue.start + 0.01;
+							},
+							{ once: true },
+						);
+					}
+					setNarrationCue(nextIndex, { scroll: true });
+				});
+				currentSectionLink.addEventListener('click', (event) => {
+					event.preventDefault();
+					const cue = cues[currentCueIndex];
+					if (cue) scrollToHeading(document.getElementById(cue.section_id));
+				});
+				followToggle.addEventListener('change', () => {
+					if (!followToggle.checked) return;
+					const cue = cues[currentCueIndex];
+					if (cue) scrollToHeading(document.getElementById(cue.section_id));
+				});
+			}
 		})();
 	</script>
 	<script type="module" src={withBase('/scripts/codeblock-tools.js')}></script>

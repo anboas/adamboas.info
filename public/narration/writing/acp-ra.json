@@ -1,0 +1,777 @@
+{
+	"schema_version": "1.0",
+	"slug": "acp-ra",
+	"audio_path": "/audio/writing/acp-ra-narration.m4a",
+	"duration_seconds": 4333.7,
+	"alignment": "preserved-render-segments+whisper-word-timestamps",
+	"cues": [
+		{
+			"start": 0.0,
+			"end": 23.96,
+			"section_id": "agent-control-plane-reference-architecture-acpra",
+			"label": "Agent Control Plane Reference Architecture (ACP‑RA)"
+		},
+		{
+			"start": 23.96,
+			"end": 119.73,
+			"section_id": "executive-summary",
+			"label": "Executive Summary"
+		},
+		{
+			"start": 119.73,
+			"end": 138.25,
+			"section_id": "scope-and-non-goals",
+			"label": "Scope and Non-Goals"
+		},
+		{
+			"start": 138.25,
+			"end": 174.59,
+			"section_id": "in-scope",
+			"label": "In Scope"
+		},
+		{
+			"start": 174.59,
+			"end": 211.0,
+			"section_id": "out-of-scope",
+			"label": "Out of Scope"
+		},
+		{
+			"start": 211.0,
+			"end": 227.38,
+			"section_id": "strategic-drivers",
+			"label": "Strategic Drivers"
+		},
+		{
+			"start": 227.38,
+			"end": 246.48,
+			"section_id": "a-posture-of-acceleration",
+			"label": "A Posture of Acceleration"
+		},
+		{
+			"start": 246.48,
+			"end": 277.44,
+			"section_id": "the-core-problem-is-shifting-from-can-agents-do-x-to-can-people-supervise-agents-at-scale",
+			"label": "The Core Problem Is Shifting from “Can Agents Do X?” to “Can People Supervise Agents at Scale?”"
+		},
+		{
+			"start": 277.44,
+			"end": 302.17,
+			"section_id": "contested-and-degraded-environments-are-the-baseline-not-the-exception",
+			"label": "Contested and Degraded Environments Are the Baseline, Not the Exception"
+		},
+		{
+			"start": 302.17,
+			"end": 328.81,
+			"section_id": "interoperability-and-federation-are-unavoidable",
+			"label": "Interoperability and Federation Are Unavoidable"
+		},
+		{
+			"start": 328.81,
+			"end": 330.53,
+			"section_id": "architectural-principles",
+			"label": "Architectural Principles"
+		},
+		{
+			"start": 330.53,
+			"end": 347.15,
+			"section_id": "p1-agents-are-non-person-entities-npes-not-apps",
+			"label": "P1 — Agents Are Non-Person Entities (NPEs), Not “Apps”"
+		},
+		{
+			"start": 347.15,
+			"end": 364.61,
+			"section_id": "p2-centralize-policy-decisions-distribute-enforcement",
+			"label": "P2 —\nCentralize Policy Decisions; Distribute Enforcement"
+		},
+		{
+			"start": 364.61,
+			"end": 379.85,
+			"section_id": "p3-default-deny-allow-by-explicit-trust-scope",
+			"label": "P3 — Default Deny; Allow by Explicit Trust Scope"
+		},
+		{
+			"start": 379.85,
+			"end": 392.28,
+			"section_id": "p4-the-doing-boundary-is-explicit",
+			"label": "P4 — The “Doing Boundary” Is Explicit"
+		},
+		{
+			"start": 392.28,
+			"end": 404.88,
+			"section_id": "p5-evidence-is-first-class",
+			"label": "P5 — Evidence Is First-Class"
+		},
+		{
+			"start": 404.88,
+			"end": 416.66,
+			"section_id": "p6-rollback-and-containment-are-capabilities",
+			"label": "P6 — Rollback and Containment Are Capabilities"
+		},
+		{
+			"start": 416.66,
+			"end": 428.26,
+			"section_id": "p7-context-engineering-is-governed-data-movement",
+			"label": "P7 — Context Engineering Is Governed Data Movement"
+		},
+		{
+			"start": 428.26,
+			"end": 439.04,
+			"section_id": "p8-evals-and-monitoring-are-gates",
+			"label": "P8 — Evals and Monitoring Are Gates"
+		},
+		{
+			"start": 439.04,
+			"end": 453.24,
+			"section_id": "p9-budgets-are-policy-not-accounting",
+			"label": "P9 — Budgets Are Policy, Not Accounting"
+		},
+		{
+			"start": 453.24,
+			"end": 474.22,
+			"section_id": "p10-toolsskills-are-a-supply-chain",
+			"label": "P10 — Tools/Skills Are a Supply Chain"
+		},
+		{
+			"start": 474.22,
+			"end": 510.11,
+			"section_id": "reference-architecture-structure",
+			"label": "Reference Architecture Structure"
+		},
+		{
+			"start": 510.11,
+			"end": 540.17,
+			"section_id": "conceptual-view-ov1",
+			"label": "Conceptual View (OV‑1)"
+		},
+		{
+			"start": 540.17,
+			"end": 546.31,
+			"section_id": "core-vocabulary",
+			"label": "Core Vocabulary"
+		},
+		{
+			"start": 546.31,
+			"end": 555.21,
+			"section_id": "agent",
+			"label": "Agent"
+		},
+		{
+			"start": 555.21,
+			"end": 565.19,
+			"section_id": "persona",
+			"label": "Persona"
+		},
+		{
+			"start": 565.19,
+			"end": 581.83,
+			"section_id": "principal",
+			"label": "Principal"
+		},
+		{
+			"start": 581.83,
+			"end": 620.57,
+			"section_id": "delegation-chain",
+			"label": "Delegation Chain"
+		},
+		{
+			"start": 620.57,
+			"end": 625.03,
+			"section_id": "trust-boundaries-authority-sources-vs-data-sources",
+			"label": "Trust Boundaries: Authority Sources vs Data Sources"
+		},
+		{
+			"start": 625.03,
+			"end": 681.82,
+			"section_id": "authority-sources-may-authorize-actions",
+			"label": "Authority Sources (May Authorize Actions)"
+		},
+		{
+			"start": 681.82,
+			"end": 697.4,
+			"section_id": "data-sources-inform-decisions-never-grant-authority",
+			"label": "Data Sources (Inform Decisions, Never Grant Authority)"
+		},
+		{
+			"start": 697.4,
+			"end": 741.08,
+			"section_id": "trust-scope-manifest-tsm",
+			"label": "Trust Scope Manifest (TSM)"
+		},
+		{
+			"start": 741.08,
+			"end": 790.95,
+			"section_id": "work-unit",
+			"label": "Work Unit"
+		},
+		{
+			"start": 790.95,
+			"end": 839.31,
+			"section_id": "policy-bundle",
+			"label": "Policy Bundle"
+		},
+		{
+			"start": 839.31,
+			"end": 889.87,
+			"section_id": "model-assurance-profile-map",
+			"label": "Model Assurance Profile (MAP)"
+		},
+		{
+			"start": 889.87,
+			"end": 946.32,
+			"section_id": "evidence-export-profile-eep",
+			"label": "Evidence Export Profile (EEP)"
+		},
+		{
+			"start": 946.32,
+			"end": 963.34,
+			"section_id": "context-bundle",
+			"label": "Context Bundle"
+		},
+		{
+			"start": 963.34,
+			"end": 1110.25,
+			"section_id": "action-envelope-minimum-schema",
+			"label": "Action Envelope (Minimum Required Fields + Extension Blocks)"
+		},
+		{
+			"start": 1110.25,
+			"end": 1134.61,
+			"section_id": "inter-agent-message-envelope-minimum-schema",
+			"label": "Inter-Agent Message Envelope (Minimum Schema)"
+		},
+		{
+			"start": 1134.61,
+			"end": 1156.03,
+			"section_id": "ensemble-swarm",
+			"label": "Ensemble (Swarm)"
+		},
+		{
+			"start": 1156.03,
+			"end": 1263.57,
+			"section_id": "consequence-tiers-and-required-controls",
+			"label": "Consequence Tiers and Required Controls"
+		},
+		{
+			"start": 1263.57,
+			"end": 1273.15,
+			"section_id": "technical-positions-required-control-surfaces",
+			"label": "Technical Positions (Required Control Surfaces)"
+		},
+		{
+			"start": 1273.15,
+			"end": 1286.61,
+			"section_id": "tp1-agent-identity-as-npe-icam-aligned",
+			"label": "TP1 — Agent Identity as NPE (ICAM-aligned)"
+		},
+		{
+			"start": 1286.61,
+			"end": 1297.83,
+			"section_id": "tp2-trust-scopes-are-signed-versioned-and-enforceable",
+			"label": "TP2 —\nTrust Scopes Are Signed, Versioned, and Enforceable"
+		},
+		{
+			"start": 1297.83,
+			"end": 1312.97,
+			"section_id": "tp3-work-units-are-first-class-governance-objects",
+			"label": "TP3 — Work Units Are First-Class Governance Objects"
+		},
+		{
+			"start": 1312.97,
+			"end": 1324.69,
+			"section_id": "tp4-toolaction-gateway-mediates-all-doing",
+			"label": "TP4 — Tool/Action Gateway Mediates All “Doing”"
+		},
+		{
+			"start": 1324.69,
+			"end": 1343.5,
+			"section_id": "tp5-toolsskills-are-onboarded-through-supply-chain-controls",
+			"label": "TP5\n— Tools/Skills Are Onboarded Through Supply-Chain Controls"
+		},
+		{
+			"start": 1343.5,
+			"end": 1357.74,
+			"section_id": "tp6-inter-agent-gateway-governs-agent-to-agent-communication",
+			"label": "TP6 —\nInter-Agent Gateway Governs Agent-to-Agent Communication"
+		},
+		{
+			"start": 1357.74,
+			"end": 1370.52,
+			"section_id": "tp7-contextdata-gateway-governs-context-engineering",
+			"label": "TP7 —\nContext/Data Gateway Governs Context Engineering"
+		},
+		{
+			"start": 1370.52,
+			"end": 1384.56,
+			"section_id": "tp8-model-gateway-governs-model-routing-and-upgrades",
+			"label": "TP8 —\nModel Gateway Governs Model Routing and Upgrades"
+		},
+		{
+			"start": 1384.56,
+			"end": 1398.4,
+			"section_id": "tp9-evaluation-harness-gates-promotion-monitoring-gates-runtime",
+			"label": "TP9\n— Evaluation Harness Gates Promotion; Monitoring Gates Runtime"
+		},
+		{
+			"start": 1398.4,
+			"end": 1413.28,
+			"section_id": "tp10-evidence-ledger-is-tamper-evident-and-queryable",
+			"label": "TP10 —\nEvidence Ledger Is Tamper-Evident and Queryable"
+		},
+		{
+			"start": 1413.28,
+			"end": 1426.1,
+			"section_id": "tp11-degraded-mode-behaviors-are-declared-and-enforced",
+			"label": "TP11 —\nDegraded-Mode Behaviors Are Declared and Enforced"
+		},
+		{
+			"start": 1426.1,
+			"end": 1434.9,
+			"section_id": "architecture-components",
+			"label": "Architecture Components"
+		},
+		{
+			"start": 1434.9,
+			"end": 1455.0,
+			"section_id": "agent-registry-and-persona-issuance",
+			"label": "Agent Registry and Persona Issuance"
+		},
+		{
+			"start": 1455.0,
+			"end": 1471.96,
+			"section_id": "trust-scope-service",
+			"label": "Trust Scope Service"
+		},
+		{
+			"start": 1471.96,
+			"end": 1508.0,
+			"section_id": "work-unit-service-wus",
+			"label": "Work Unit Service (WUS)"
+		},
+		{
+			"start": 1508.0,
+			"end": 1552.97,
+			"section_id": "supervision-console-human-direction-and-oversight-surface",
+			"label": "Supervision Console (Human Direction and Oversight Surface)"
+		},
+		{
+			"start": 1552.97,
+			"end": 1613.19,
+			"section_id": "policy-engine-pdp-and-distributed-enforcement-peps",
+			"label": "Policy Engine (PDP) and Distributed Enforcement (PEPs)"
+		},
+		{
+			"start": 1613.19,
+			"end": 1712.34,
+			"section_id": "runtime-admission-control-executor-substrate",
+			"label": "Runtime Admission Control (Executor Substrate)"
+		},
+		{
+			"start": 1712.34,
+			"end": 1798.31,
+			"section_id": "model-gateway",
+			"label": "Model Gateway"
+		},
+		{
+			"start": 1798.31,
+			"end": 1820.97,
+			"section_id": "contextdata-gateway",
+			"label": "Context/Data Gateway"
+		},
+		{
+			"start": 1820.97,
+			"end": 1877.59,
+			"section_id": "memory-governance-memory-is-data-not-prompts",
+			"label": "Memory Governance (Memory Is Data, Not Prompts)"
+		},
+		{
+			"start": 1877.59,
+			"end": 1938.16,
+			"section_id": "toolaction-gateway",
+			"label": "Tool/Action Gateway"
+		},
+		{
+			"start": 1938.16,
+			"end": 2018.07,
+			"section_id": "toolskill-supply-chain-governance-registry-provenance-tiers",
+			"label": "Tool/Skill Supply Chain Governance (Registry + Provenance Tiers)"
+		},
+		{
+			"start": 2018.07,
+			"end": 2081.85,
+			"section_id": "computer-use-gui-actuation-tools-os-level-and-rpa-class",
+			"label": "Computer-Use\n/ GUI Actuation Tools (OS-level and RPA Class)"
+		},
+		{
+			"start": 2081.85,
+			"end": 2165.51,
+			"section_id": "inter-agent-gateway-iag",
+			"label": "Inter-Agent Gateway (IAG)"
+		},
+		{
+			"start": 2165.51,
+			"end": 2277.49,
+			"section_id": "a2a-mcp-crosswalk-how-both-map-to-acp-boundaries",
+			"label": "A2A <-> MCP Crosswalk (How Both Map to ACP Boundaries)"
+		},
+		{
+			"start": 2277.49,
+			"end": 2332.66,
+			"section_id": "standards-touchpoints-non-normative",
+			"label": "Standards Touchpoints (Non-Normative)"
+		},
+		{
+			"start": 2332.66,
+			"end": 2357.52,
+			"section_id": "evaluation-harness-functional-adversarial-and-tool-eval-packs",
+			"label": "Evaluation Harness (Functional + Adversarial) and Tool Eval Packs"
+		},
+		{
+			"start": 2357.52,
+			"end": 2396.03,
+			"section_id": "tool-contract-design-tools-as-contracts-for-non-deterministic-callers",
+			"label": "Tool Contract Design (Tools as Contracts for Non-Deterministic Callers)"
+		},
+		{
+			"start": 2396.03,
+			"end": 2426.97,
+			"section_id": "tool-eval-packs-gating-tool-onboarding-and-tool-changes",
+			"label": "Tool Eval Packs (Gating Tool Onboarding and Tool Changes)"
+		},
+		{
+			"start": 2426.97,
+			"end": 2445.19,
+			"section_id": "evidence-ledger-and-replay-service",
+			"label": "Evidence Ledger and Replay Service"
+		},
+		{
+			"start": 2445.19,
+			"end": 2510.3,
+			"section_id": "lineage-graph-data-logic-action-artifact",
+			"label": "Lineage Graph (Data → Logic → Action → Artifact)"
+		},
+		{
+			"start": 2510.3,
+			"end": 2614.93,
+			"section_id": "evidence-interchange-formats-derived-non-authoritative",
+			"label": "Evidence Interchange Formats (Derived, Non-Authoritative)"
+		},
+		{
+			"start": 2614.93,
+			"end": 2707.75,
+			"section_id": "swarm-scale-evidence-hierarchical-aggregation-for-practical-replay",
+			"label": "Swarm-Scale Evidence: Hierarchical Aggregation for Practical Replay"
+		},
+		{
+			"start": 2707.75,
+			"end": 2815.06,
+			"section_id": "observability-and-soccssp-integration",
+			"label": "Observability and SOC/CSSP Integration"
+		},
+		{
+			"start": 2815.06,
+			"end": 2889.12,
+			"section_id": "swarm-observability-soccssp-views",
+			"label": "Swarm Observability: SOC/CSSP Views"
+		},
+		{
+			"start": 2889.12,
+			"end": 2927.92,
+			"section_id": "containment-and-revocation",
+			"label": "Containment and Revocation"
+		},
+		{
+			"start": 2927.92,
+			"end": 2964.27,
+			"section_id": "resource-governance-budget-engine",
+			"label": "Resource Governance (Budget Engine)"
+		},
+		{
+			"start": 2964.27,
+			"end": 2994.19,
+			"section_id": "federation-and-cross-domain-transfer",
+			"label": "Federation and Cross-Domain Transfer"
+		},
+		{
+			"start": 2994.19,
+			"end": 2998.01,
+			"section_id": "control-loops-how-the-system-behaves",
+			"label": "Control Loops (How the System Behaves)"
+		},
+		{
+			"start": 2998.01,
+			"end": 3048.41,
+			"section_id": "action-loop-intent-policy-mediated-action-evidence",
+			"label": "Action Loop: Intent → Policy → Mediated Action → Evidence"
+		},
+		{
+			"start": 3048.41,
+			"end": 3078.63,
+			"section_id": "governance-loop-artifacts-tests-promotion-enforcement",
+			"label": "Governance Loop: Artifacts → Tests → Promotion → Enforcement"
+		},
+		{
+			"start": 3078.63,
+			"end": 3103.01,
+			"section_id": "multi-agent-governance-ensembles-and-swarms",
+			"label": "Multi-Agent Governance (Ensembles and Swarms)"
+		},
+		{
+			"start": 3103.01,
+			"end": 3139.73,
+			"section_id": "coordination-patterns-policy-selectable",
+			"label": "Coordination Patterns (Policy-Selectable)"
+		},
+		{
+			"start": 3139.73,
+			"end": 3158.89,
+			"section_id": "trust-scope-composition-and-delegation",
+			"label": "Trust Scope Composition and Delegation"
+		},
+		{
+			"start": 3158.89,
+			"end": 3231.08,
+			"section_id": "shared-state-governance",
+			"label": "Shared State Governance"
+		},
+		{
+			"start": 3231.08,
+			"end": 3251.22,
+			"section_id": "arbitration-and-deadlock-prevention",
+			"label": "Arbitration and Deadlock Prevention"
+		},
+		{
+			"start": 3251.22,
+			"end": 3276.46,
+			"section_id": "swarm-budgets-and-dynamic-allocation",
+			"label": "Swarm Budgets and Dynamic Allocation"
+		},
+		{
+			"start": 3276.46,
+			"end": 3297.8,
+			"section_id": "swarm-containment-without-collapse",
+			"label": "Swarm Containment without Collapse"
+		},
+		{
+			"start": 3297.8,
+			"end": 3308.34,
+			"section_id": "adversarial-robustness-and-contesteddegraded-operation",
+			"label": "Adversarial Robustness and Contested/Degraded Operation"
+		},
+		{
+			"start": 3308.34,
+			"end": 3334.68,
+			"section_id": "threat-classes",
+			"label": "Threat Classes"
+		},
+		{
+			"start": 3334.68,
+			"end": 3367.74,
+			"section_id": "defenses-engineered-into-acp",
+			"label": "Defenses Engineered into ACP"
+		},
+		{
+			"start": 3367.74,
+			"end": 3408.07,
+			"section_id": "degraded-modes-policy-driven-safe-behavior",
+			"label": "Degraded Modes (Policy-Driven Safe Behavior)"
+		},
+		{
+			"start": 3408.07,
+			"end": 3420.69,
+			"section_id": "human-oversight-escalation-and-responsible-ai-alignment",
+			"label": "Human Oversight, Escalation, and Responsible AI Alignment"
+		},
+		{
+			"start": 3420.69,
+			"end": 3460.93,
+			"section_id": "escalation-taxonomy-what-triggers-humans",
+			"label": "Escalation Taxonomy (What Triggers Humans)"
+		},
+		{
+			"start": 3460.93,
+			"end": 3476.19,
+			"section_id": "override-surfaces-are-governed",
+			"label": "Override Surfaces Are Governed"
+		},
+		{
+			"start": 3476.19,
+			"end": 3489.77,
+			"section_id": "hybrid-teaming-patterns",
+			"label": "Hybrid Teaming Patterns"
+		},
+		{
+			"start": 3489.77,
+			"end": 3541.62,
+			"section_id": "responsible-ai-alignment-operationalized-as-controls",
+			"label": "Responsible AI Alignment (Operationalized as Controls)"
+		},
+		{
+			"start": 3541.62,
+			"end": 3550.52,
+			"section_id": "composability-federation-and-cross-enclave-interoperability",
+			"label": "Composability, Federation, and Cross-Enclave Interoperability"
+		},
+		{
+			"start": 3550.52,
+			"end": 3578.04,
+			"section_id": "federation-patterns",
+			"label": "Federation Patterns"
+		},
+		{
+			"start": 3578.04,
+			"end": 3592.3,
+			"section_id": "cross-domain-context-transfer",
+			"label": "Cross-Domain Context Transfer"
+		},
+		{
+			"start": 3592.3,
+			"end": 3619.52,
+			"section_id": "portability-across-clouds-on-prem-and-edge",
+			"label": "Portability Across Clouds, on-Prem, and Edge"
+		},
+		{
+			"start": 3619.52,
+			"end": 3628.62,
+			"section_id": "lifecycle-of-the-acp-itself",
+			"label": "Lifecycle of the ACP Itself"
+		},
+		{
+			"start": 3628.62,
+			"end": 3657.08,
+			"section_id": "safe-upgrades-and-migrations",
+			"label": "Safe Upgrades and Migrations"
+		},
+		{
+			"start": 3657.08,
+			"end": 3685.16,
+			"section_id": "load-chaos-and-attack-simulation",
+			"label": "Load, Chaos, and Attack Simulation"
+		},
+		{
+			"start": 3685.16,
+			"end": 3688.2,
+			"section_id": "patterns-reusable-implementation-guidance",
+			"label": "Patterns (Reusable Implementation Guidance)"
+		},
+		{
+			"start": 3688.2,
+			"end": 3703.74,
+			"section_id": "pattern-work-units-as-the-unit-of-supervision",
+			"label": "Pattern: “Work Units as the Unit of Supervision”"
+		},
+		{
+			"start": 3703.74,
+			"end": 3714.73,
+			"section_id": "pattern-policy-centered-mesh",
+			"label": "Pattern: “Policy-Centered Mesh”"
+		},
+		{
+			"start": 3714.73,
+			"end": 3724.63,
+			"section_id": "pattern-bulkhead-gateways",
+			"label": "Pattern: “Bulkhead Gateways”"
+		},
+		{
+			"start": 3724.63,
+			"end": 3733.47,
+			"section_id": "pattern-budgeted-autonomy",
+			"label": "Pattern: “Budgeted Autonomy”"
+		},
+		{
+			"start": 3733.47,
+			"end": 3744.27,
+			"section_id": "pattern-tool-supply-chain-governance",
+			"label": "Pattern: “Tool Supply Chain Governance”"
+		},
+		{
+			"start": 3744.27,
+			"end": 3753.11,
+			"section_id": "pattern-evidence-first-releases",
+			"label": "Pattern: “Evidence-First Releases”"
+		},
+		{
+			"start": 3753.11,
+			"end": 3762.19,
+			"section_id": "pattern-ensemble-contract",
+			"label": "Pattern: “Ensemble Contract”"
+		},
+		{
+			"start": 3762.19,
+			"end": 3766.41,
+			"section_id": "metrics-success-criteria-and-a-transition-roadmap",
+			"label": "Metrics, Success Criteria, and a Transition Roadmap"
+		},
+		{
+			"start": 3766.41,
+			"end": 3842.05,
+			"section_id": "success-metrics",
+			"label": "Success Metrics"
+		},
+		{
+			"start": 3842.05,
+			"end": 3888.39,
+			"section_id": "maturity-levels-acp-conformance",
+			"label": "Maturity Levels (ACP-conformance)"
+		},
+		{
+			"start": 3888.39,
+			"end": 3949.44,
+			"section_id": "transition-roadmap-copilots-governed-agents-supervised-autonomy-governed-swarms",
+			"label": "Transition Roadmap (Copilots → Governed Agents → Supervised Autonomy → Governed Swarms)"
+		},
+		{
+			"start": 3949.44,
+			"end": 3982.62,
+			"section_id": "recommendations",
+			"label": "Recommendations"
+		},
+		{
+			"start": 3982.62,
+			"end": 4006.02,
+			"section_id": "conclusion",
+			"label": "Conclusion"
+		},
+		{
+			"start": 4006.02,
+			"end": 4112.02,
+			"section_id": "appendix-minimal-artifact-set-gitops-ready",
+			"label": "Appendix: Minimal Artifact Set (GitOps-ready)"
+		},
+		{
+			"start": 4112.02,
+			"end": 4116.16,
+			"section_id": "appendix-example-ensemble-contract-illustrative",
+			"label": "Appendix: Example Ensemble Contract (Illustrative)"
+		},
+		{
+			"start": 4116.16,
+			"end": 4119.88,
+			"section_id": "appendix-example-work-unit-template-illustrative",
+			"label": "Appendix: Example Work Unit Template (Illustrative)"
+		},
+		{
+			"start": 4119.88,
+			"end": 4124.74,
+			"section_id": "appendix-example-model-assurance-profile-illustrative-non-normative",
+			"label": "Appendix: Example Model Assurance Profile (Illustrative, Non-Normative)"
+		},
+		{
+			"start": 4124.74,
+			"end": 4129.54,
+			"section_id": "appendix-example-sandbox-profile-illustrative-non-normative",
+			"label": "Appendix: Example Sandbox Profile (Illustrative, Non-Normative)"
+		},
+		{
+			"start": 4129.54,
+			"end": 4259.43,
+			"section_id": "appendix-alignment-to-nist-software-and-ai-agent-identity-and-authorization-focus-areas-draft-as-of-2026-02-16",
+			"label": "Appendix: Alignment to NIST “Software and AI Agent Identity and Authorization”\nFocus Areas (Draft, as of 2026-02-16)"
+		},
+		{
+			"start": 4259.43,
+			"end": 4333.7,
+			"section_id": "appendix-memory-modalities-illustrative",
+			"label": "Appendix: Memory Modalities (Illustrative)"
+		}
+	]
+}
