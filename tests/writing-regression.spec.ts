@@ -296,6 +296,18 @@ test.describe('writing controls regression', () => {
 				: '';
 		});
 		expect(highlightedSentence).toBe(scoreSentence.text);
+		const highlightStyle = await page.locator('style[data-narration-sentence-style]').textContent();
+		expect(highlightStyle).toContain('background-color: rgba(34, 211, 238, 0.24)');
+		expect(highlightStyle).not.toContain('text-decoration');
+		const activeBlockStyle = await page
+			.locator('p[data-narration-active-block="true"]')
+			.first()
+			.evaluate((node) => {
+				const style = getComputedStyle(node);
+				return { backgroundColor: style.backgroundColor, boxShadow: style.boxShadow };
+			});
+		expect(activeBlockStyle.backgroundColor).toBe('rgba(0, 0, 0, 0)');
+		expect(activeBlockStyle.boxShadow).toContain('rgba(34, 211, 238, 0.16)');
 
 		const viewportWidth = page.viewportSize()?.width ?? 0;
 		for (const selector of [
@@ -315,6 +327,7 @@ test.describe('writing controls regression', () => {
 			{ slug: 'autonomous-mission-engineering', sentences: 364 },
 			{ slug: 'acp-ra', sentences: 723 },
 			{ slug: 'caf-ra', sentences: 382 },
+			{ slug: 'capacity-to-absorb-change', sentences: 110 },
 		]) {
 			await page.goto(`${BASE}/writing/${paper.slug}/`, { waitUntil: 'networkidle' });
 			const narration = page.locator('[data-writing-audio-kind="author-narration"]');
@@ -369,6 +382,18 @@ test.describe('writing controls regression', () => {
 		await expect(page.locator('#connect-authority-evidence-and-acceptance')).toBeVisible();
 		await expect(page.locator('#prove-capacity-not-activity')).toBeVisible();
 		await expect(page.locator('a[href="/papers/capacity-to-absorb-change.pdf"]')).toBeVisible();
+		const narration = page.locator('[data-writing-audio-kind="author-narration"]');
+		await expect(narration).toHaveCount(1);
+		await expect(narration).toContainText('Narration');
+		await expect(narration).toContainText('Read by Adam Boas');
+		await expect(narration).toContainText('11:39');
+		await expect(narration).not.toContainText(/AI-generated|synthetic/i);
+		await expect(narration).toHaveAttribute('data-narration-sync-state', 'ready');
+		await expect(narration).toHaveAttribute('data-narration-sentence-count', '110');
+		await expect(narration.locator('[data-narration-section-select] option')).toHaveCount(11);
+		expect(await narration.locator('source').getAttribute('src')).toMatch(
+			/\/audio\/writing\/capacity-to-absorb-change-narration\.m4a$/,
+		);
 		const pageviews = page.locator('.pageviews-chip');
 		await expect(pageviews).toHaveAttribute('data-pageviews-state', /pending|counted/);
 		await expect(pageviews).not.toHaveText(/^0 views/);

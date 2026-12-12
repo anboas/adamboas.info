@@ -805,27 +805,26 @@ article[data-writing-type="note"] .paper-content p {
 .writing-toc a[data-narration-active="true"] {
   color: rgb(207, 250, 254);
   border-left-color: rgb(34, 211, 238);
-  background: rgba(8, 145, 178, 0.18);
-  box-shadow: inset 0 0 0 1px rgba(34, 211, 238, 0.14);
+  background: rgba(8, 145, 178, 0.08);
 }
 
 .paper-content :is(h2, h3)[data-narration-active="true"] {
   scroll-margin-top: 6.5rem;
   color: rgb(236, 254, 255);
   border-left-color: rgb(34, 211, 238) !important;
-  background-color: rgba(8, 145, 178, 0.14);
-  box-shadow: inset 0 0 0 1px rgba(34, 211, 238, 0.12), 0 0 24px rgba(8, 145, 178, 0.08);
+  background-color: rgba(8, 145, 178, 0.075);
+  box-shadow: none;
 }
 
 .paper-content [data-narration-active-block="true"] {
-  background-color: rgba(8, 145, 178, 0.045);
-  box-shadow: inset 3px 0 0 rgba(34, 211, 238, 0.28);
+  background-color: transparent;
+  box-shadow: inset 2px 0 0 rgba(34, 211, 238, 0.16);
 }
 
 .narration-sentence-fallback .paper-content [data-narration-active-sentence="true"] {
   color: rgb(236, 254, 255);
-  background-color: rgba(8, 145, 178, 0.18);
-  box-shadow: inset 3px 0 0 rgba(34, 211, 238, 0.72);
+  background-color: rgba(34, 211, 238, 0.20);
+  box-shadow: inset 2px 0 0 rgba(103, 232, 249, 0.66);
 }
 
 .narration-sync[hidden] {
