@@ -116,7 +116,7 @@ test.describe('writing controls regression', () => {
 		const manifestResponse = await page.request.get(`${BASE}/writing/manifest.json`);
 		expect(manifestResponse.ok()).toBeTruthy();
 		const manifest = await manifestResponse.json();
-		expect(manifest.schema_version).toBe('1.3');
+		expect(manifest.schema_version).toBe('1.4');
 		const narrationEntry = manifest.entries.find(
 			(entry: { id: string }) => entry.id === 'autonomous-mission-engineering',
 		);
@@ -124,6 +124,8 @@ test.describe('writing controls regression', () => {
 		expect(narrationEntry.has_audio).toBe(true);
 		expect(narrationEntry.has_author_narration).toBe(true);
 		expect(narrationEntry.has_synchronized_author_narration).toBe(true);
+		expect(narrationEntry.has_sentence_synchronized_author_narration).toBe(true);
+		expect(narrationEntry.author_narration_sync_granularity).toBe('sentence');
 		expect(narrationEntry.has_podcast).toBe(false);
 		expect(narrationEntry.author_narration_url).toMatch(
 			/\/audio\/writing\/autonomous-mission-engineering-narration\.m4a$/,
@@ -141,9 +143,11 @@ test.describe('writing controls regression', () => {
 			/\/narration\/writing\/autonomous-mission-engineering\.json$/,
 		);
 		expect(narrationEntry.audio_tracks[0].cues_url).toBe(narrationEntry.author_narration_cues_url);
+		expect(narrationEntry.audio_tracks[0].sync_granularity).toBe('sentence');
 		expect(podcastEntry.has_podcast).toBe(true);
 		expect(podcastEntry.has_author_narration).toBe(true);
 		expect(podcastEntry.has_synchronized_author_narration).toBe(true);
+		expect(podcastEntry.has_sentence_synchronized_author_narration).toBe(true);
 		expect(podcastEntry.audio_tracks).toHaveLength(2);
 		expect(podcastEntry.audio_tracks[0].kind).toBe('podcast');
 		expect(podcastEntry.audio_tracks[0].label).toBe('NotebookLM Podcast');
@@ -159,6 +163,7 @@ test.describe('writing controls regression', () => {
 		expect(podcastEntry.audio_tracks[1]).not.toHaveProperty('synthetic_voice');
 		expect(podcastEntry.author_narration_cues_url).toMatch(/\/narration\/writing\/acp-ra\.json$/);
 		expect(podcastEntry.audio_tracks[1].cues_url).toBe(podcastEntry.author_narration_cues_url);
+		expect(podcastEntry.audio_tracks[1].sync_granularity).toBe('sentence');
 		expect(podcastEntry.podcast_url).toMatch(/\/audio\/writing\/acp-ra\.m4a$/);
 		expect(podcastEntry.author_narration_url).toMatch(/\/audio\/writing\/acp-ra-narration\.m4a$/);
 		if (podcastSource!.startsWith('http')) {
@@ -235,12 +240,16 @@ test.describe('writing controls regression', () => {
 		expect(entry.audio_tracks[1].cues_url).toBe(entry.author_narration_cues_url);
 	});
 
-	test('narration follows aligned section cues without taking scroll control by default', async ({ page }) => {
+	test('narration follows aligned section and sentence cues without taking scroll control by default', async ({
+		page,
+	}) => {
 		await page.setViewportSize({ width: 390, height: 844 });
 		await page.goto(`${BASE}/writing/caf-ra/`, { waitUntil: 'networkidle' });
 
 		const narration = page.locator('[data-writing-audio-kind="author-narration"]');
 		await expect(narration).toHaveAttribute('data-narration-sync-state', 'ready');
+		await expect(narration).toHaveAttribute('data-narration-sentence-state', 'ready');
+		await expect(narration).toHaveAttribute('data-narration-sentence-count', '382');
 		const sync = narration.locator('[data-narration-sync]');
 		await expect(sync).toBeVisible();
 		await expect(sync.locator('[data-narration-follow]')).not.toBeChecked();
@@ -252,6 +261,8 @@ test.describe('writing controls regression', () => {
 		const cueResponse = await page.request.get(`${BASE}/narration/writing/caf-ra.json`);
 		expect(cueResponse.ok()).toBeTruthy();
 		const cuePayload = await cueResponse.json();
+		expect(cuePayload.schema_version).toBe('2.0');
+		expect(cuePayload.sentences).toHaveLength(382);
 		const scoreIndex = cuePayload.cues.findIndex((cue: { section_id: string }) => cue.section_id === 'score');
 		expect(scoreIndex).toBeGreaterThan(0);
 		const scoreCue = cuePayload.cues[scoreIndex];
@@ -267,6 +278,25 @@ test.describe('writing controls regression', () => {
 		await expect(page.locator('[data-writing-toc] a[href="#score"]')).toHaveAttribute('data-narration-active', 'true');
 		expect(await page.locator('[data-narration-active-block="true"]').count()).toBeGreaterThan(0);
 
+		const scoreSentence = cuePayload.sentences.find((cue: { section_id: string }) => cue.section_id === 'score');
+		expect(scoreSentence).toBeTruthy();
+		await page.evaluate((time) => {
+			const audio = document.querySelector('[data-writing-audio-kind="author-narration"] audio');
+			if (!(audio instanceof HTMLAudioElement)) throw new Error('Narration audio missing');
+			Object.defineProperty(audio, 'currentTime', { configurable: true, value: time });
+			audio.dispatchEvent(new Event('timeupdate'));
+		}, scoreSentence.start + 0.02);
+		await expect(page.locator('[data-narration-active-sentence="true"]')).toHaveCount(1);
+		const highlightedSentence = await page.evaluate(() => {
+			const highlight = CSS.highlights?.get('narration-sentence');
+			return highlight
+				? Array.from(highlight)
+						.map((range) => range.toString())
+						.join(' ')
+				: '';
+		});
+		expect(highlightedSentence).toBe(scoreSentence.text);
+
 		const viewportWidth = page.viewportSize()?.width ?? 0;
 		for (const selector of [
 			'[data-narration-sync]',
@@ -277,6 +307,41 @@ test.describe('writing controls regression', () => {
 			expect(box, `${selector} should have a measurable mobile box`).not.toBeNull();
 			expect(box!.x).toBeGreaterThanOrEqual(0);
 			expect(box!.x + box!.width).toBeLessThanOrEqual(viewportWidth + 1);
+		}
+	});
+
+	test('all narrated papers resolve every published sentence range', async ({ page }) => {
+		for (const paper of [
+			{ slug: 'autonomous-mission-engineering', sentences: 364 },
+			{ slug: 'acp-ra', sentences: 723 },
+			{ slug: 'caf-ra', sentences: 382 },
+		]) {
+			await page.goto(`${BASE}/writing/${paper.slug}/`, { waitUntil: 'networkidle' });
+			const narration = page.locator('[data-writing-audio-kind="author-narration"]');
+			await expect(narration).toHaveAttribute('data-narration-sentence-state', 'ready');
+			await expect(narration).toHaveAttribute('data-narration-sentence-count', String(paper.sentences));
+
+			const response = await page.request.get(`${BASE}/narration/writing/${paper.slug}.json`);
+			expect(response.ok()).toBeTruthy();
+			const payload = await response.json();
+			expect(payload.sentences).toHaveLength(paper.sentences);
+			const sentence = payload.sentences[Math.floor(payload.sentences.length / 2)];
+			await page.evaluate((time) => {
+				const audio = document.querySelector('[data-writing-audio-kind="author-narration"] audio');
+				if (!(audio instanceof HTMLAudioElement)) throw new Error('Narration audio missing');
+				Object.defineProperty(audio, 'currentTime', { configurable: true, value: time });
+				audio.dispatchEvent(new Event('timeupdate'));
+			}, sentence.start + 0.02);
+			await expect(page.locator('[data-narration-active-sentence="true"]')).toHaveCount(1);
+			const rangeText = await page.evaluate(() => {
+				const highlight = CSS.highlights?.get('narration-sentence');
+				return highlight
+					? Array.from(highlight)
+							.map((range) => range.toString())
+							.join(' ')
+					: '';
+			});
+			expect(rangeText).toBe(sentence.text);
 		}
 	});
 

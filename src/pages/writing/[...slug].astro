@@ -917,18 +917,137 @@ const audioObjects = currentAudioTracks.map((track) => ({
 			) {
 				const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 				let cues = [];
+				let sentenceCues = [];
 				let currentCueIndex = -1;
+				let currentSentenceIndex = -1;
 				let activeNarrationHeading = null;
 				let activeNarrationLink = null;
 				let activeNarrationBlocks = [];
+				let activeNarrationSentenceBlock = null;
+				const sentenceTextMaps = new WeakMap();
+				const HighlightConstructor = globalThis.Highlight;
+				const sentenceHighlight =
+					typeof HighlightConstructor === 'function' && globalThis.CSS?.highlights ? new HighlightConstructor() : null;
+
+				const clearNarrationSentence = () => {
+					sentenceHighlight?.clear();
+					activeNarrationSentenceBlock?.removeAttribute('data-narration-active-sentence');
+					activeNarrationSentenceBlock = null;
+					currentSentenceIndex = -1;
+				};
 
 				const clearNarrationHighlight = () => {
+					clearNarrationSentence();
 					activeNarrationHeading?.removeAttribute('data-narration-active');
 					activeNarrationLink?.removeAttribute('data-narration-active');
 					for (const block of activeNarrationBlocks) block.removeAttribute('data-narration-active-block');
 					activeNarrationHeading = null;
 					activeNarrationLink = null;
 					activeNarrationBlocks = [];
+				};
+
+				const getSentenceBlocks = (heading) => {
+					const collectBlocks = (element) => {
+						if (element.matches('p, blockquote')) return [element];
+						if (element.matches('ul, ol')) {
+							return Array.from(element.children).filter((child) => child.matches('li'));
+						}
+						if (element.matches('table')) return Array.from(element.querySelectorAll('th, td'));
+						if (element.matches('figure')) {
+							const caption = element.querySelector('figcaption');
+							return caption ? [caption] : [];
+						}
+						return Array.from(element.children).flatMap(collectBlocks);
+					};
+					const blocks = [];
+					let sibling = heading?.nextElementSibling;
+					while (sibling && !/^H[23]$/.test(sibling.tagName)) {
+						blocks.push(...collectBlocks(sibling));
+						sibling = sibling.nextElementSibling;
+					}
+					return blocks;
+				};
+
+				const buildSentenceTextMap = (element) => {
+					const cached = sentenceTextMaps.get(element);
+					if (cached) return cached;
+					const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT, {
+						acceptNode(node) {
+							const parent = node.parentElement;
+							if (!parent || parent.closest('script, style, [aria-hidden="true"]')) {
+								return NodeFilter.FILTER_REJECT;
+							}
+							return NodeFilter.FILTER_ACCEPT;
+						},
+					});
+					let text = '';
+					const characters = [];
+					let pendingSpace = null;
+					let node = walker.nextNode();
+					while (node) {
+						const value = node.nodeValue || '';
+						for (let index = 0; index < value.length; index += 1) {
+							if (/\s/u.test(value[index])) {
+								if (text && !text.endsWith(' ') && !pendingSpace) {
+									pendingSpace = { node, start: index, end: index + 1 };
+								}
+								continue;
+							}
+							if (pendingSpace) {
+								const prior = text.at(-1) || '';
+								if (!/[,.;:!?)\]}\/→]/u.test(value[index]) && !/[({\[\/→]/u.test(prior)) {
+									text += ' ';
+									characters.push(pendingSpace);
+								}
+								pendingSpace = null;
+							}
+							text += value[index];
+							characters.push({ node, start: index, end: index + 1 });
+						}
+						node = walker.nextNode();
+					}
+					const result = { text, characters };
+					sentenceTextMaps.set(element, result);
+					return result;
+				};
+
+				const prepareSentenceCue = (cue) => {
+					const heading = document.getElementById(cue.section_id);
+					if (!(heading instanceof HTMLElement)) return null;
+					const target = getSentenceBlocks(heading)[cue.block_index];
+					if (!(target instanceof HTMLElement)) return null;
+					const textMap = buildSentenceTextMap(target);
+					const query = String(cue.text || '')
+						.replace(/\s+/gu, ' ')
+						.replace(/\s+([,.;:!?)\]}])/gu, '$1')
+						.replace(/([({\[])\s+/gu, '$1')
+						.replace(/\s*([/→])\s*/gu, '$1')
+						.trim();
+					let start = Number(cue.text_start);
+					let end = Number(cue.text_end);
+					if (textMap.text.slice(start, end) !== query) {
+						start = textMap.text.indexOf(query);
+						end = start + query.length;
+					}
+					if (start < 0 || end <= start || end > textMap.characters.length) return null;
+					const first = textMap.characters[start];
+					const last = textMap.characters[end - 1];
+					if (!first || !last) return null;
+					const range = document.createRange();
+					range.setStart(first.node, first.start);
+					range.setEnd(last.node, last.end);
+					return { ...cue, target, range };
+				};
+
+				const setNarrationSentence = (nextIndex) => {
+					if (nextIndex === currentSentenceIndex) return;
+					clearNarrationSentence();
+					const cue = sentenceCues[nextIndex];
+					if (!cue) return;
+					currentSentenceIndex = nextIndex;
+					activeNarrationSentenceBlock = cue.target;
+					activeNarrationSentenceBlock.setAttribute('data-narration-active-sentence', 'true');
+					if (sentenceHighlight) sentenceHighlight.add(cue.range);
 				};
 
 				const scrollToHeading = (heading) => {
@@ -982,7 +1101,27 @@ const audioObjects = currentAudioTracks.map((track) => ({
 					return match;
 				};
 
-				const updateFromPlayback = () => setNarrationCue(findCueIndex(narrationAudio.currentTime || 0));
+				const findSentenceIndex = (time) => {
+					let low = 0;
+					let high = sentenceCues.length - 1;
+					let match = -1;
+					while (low <= high) {
+						const mid = Math.floor((low + high) / 2);
+						if (sentenceCues[mid].start <= time) {
+							match = mid;
+							low = mid + 1;
+						} else {
+							high = mid - 1;
+						}
+					}
+					return match >= 0 && time < sentenceCues[match].end ? match : -1;
+				};
+
+				const updateFromPlayback = () => {
+					const currentTime = narrationAudio.currentTime || 0;
+					setNarrationCue(findCueIndex(currentTime));
+					setNarrationSentence(findSentenceIndex(currentTime));
+				};
 
 				fetch(cuesUrl, { credentials: 'same-origin' })
 					.then((response) => {
@@ -1005,6 +1144,39 @@ const audioObjects = currentAudioTracks.map((track) => ({
 							.sort((a, b) => a.start - b.start);
 
 						if (!cues.length) throw new Error('Narration cue file has no usable sections');
+						const incomingSentences = Array.isArray(payload?.sentences) ? payload.sentences : [];
+						sentenceCues = incomingSentences
+							.filter(
+								(cue) =>
+									Number.isFinite(cue?.start) &&
+									Number.isFinite(cue?.end) &&
+									cue.start >= 0 &&
+									cue.end > cue.start &&
+									typeof cue.section_id === 'string' &&
+									Number.isInteger(cue.block_index) &&
+									Number.isInteger(cue.text_start) &&
+									Number.isInteger(cue.text_end) &&
+									typeof cue.text === 'string',
+							)
+							.map(prepareSentenceCue)
+							.filter(Boolean)
+							.sort((a, b) => a.start - b.start);
+						if (sentenceCues.length) {
+							if (sentenceHighlight) {
+								globalThis.CSS.highlights.set('narration-sentence', sentenceHighlight);
+								if (!document.querySelector('style[data-narration-sentence-style]')) {
+									const style = document.createElement('style');
+									style.setAttribute('data-narration-sentence-style', '');
+									style.textContent =
+										'::highlight(narration-sentence) { color: rgb(236, 254, 255); background-color: rgba(34, 211, 238, 0.34); text-decoration: underline 2px rgba(103, 232, 249, 0.92); text-underline-offset: 0.16em; }';
+									document.head.append(style);
+								}
+							} else {
+								document.documentElement.classList.add('narration-sentence-fallback');
+							}
+							narrationCard.setAttribute('data-narration-sentence-state', 'ready');
+							narrationCard.setAttribute('data-narration-sentence-count', String(sentenceCues.length));
+						}
 						sectionSelect.replaceChildren(
 							...cues.map((cue, index) => {
 								const option = document.createElement('option');
@@ -1016,6 +1188,7 @@ const audioObjects = currentAudioTracks.map((track) => ({
 						narrationSync.removeAttribute('hidden');
 						narrationCard.setAttribute('data-narration-sync-state', 'ready');
 						setNarrationCue(findCueIndex(narrationAudio.currentTime || 0), { announce: false });
+						setNarrationSentence(findSentenceIndex(narrationAudio.currentTime || 0));
 					})
 					.catch(() => narrationCard.setAttribute('data-narration-sync-state', 'unavailable'));
 
