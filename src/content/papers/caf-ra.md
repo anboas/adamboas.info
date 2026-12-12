@@ -8,6 +8,7 @@ podcastPath: /audio/writing/caf-ra.m4a
 podcastDurationSeconds: 1360.736
 narrationPath: /audio/writing/caf-ra-narration.m4a
 narrationDurationSeconds: 3056.46
+narrationCuesPath: /narration/writing/caf-ra.json
 # HTML is synced from Whitepaper into src/generated/papers/<slug>.html
 tags:
   - continuous-assurance

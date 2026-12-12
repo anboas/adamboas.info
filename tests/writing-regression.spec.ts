@@ -10,6 +10,7 @@ test.describe('writing controls regression', () => {
 			podcastDurationSeconds: 125,
 			narrationPath: '/audio/writing/example-author-narration.m4a',
 			narrationDurationSeconds: 245,
+			narrationCuesPath: '/narration/writing/example.json',
 		});
 
 		expect(tracks).toHaveLength(2);
@@ -23,6 +24,7 @@ test.describe('writing controls regression', () => {
 			label: 'Narration',
 			description: 'Read by Adam Boas',
 			durationSeconds: 245,
+			cuesPath: '/narration/writing/example.json',
 			voice: 'Adam Boas',
 		});
 		expect(tracks[1]).not.toHaveProperty('syntheticVoice');
@@ -57,7 +59,7 @@ test.describe('writing controls regression', () => {
 		const viewportWidth = page.viewportSize()?.width ?? 0;
 		for (const selector of [
 			'[data-writing-audio-kind="author-narration"]',
-			'[data-writing-audio-kind="author-narration"] > div',
+			'[data-writing-audio-kind="author-narration"] [data-writing-audio-header]',
 			'[data-writing-audio-kind="author-narration"] a[download]',
 			'[data-writing-audio-kind="author-narration"] audio',
 		]) {
@@ -99,7 +101,7 @@ test.describe('writing controls regression', () => {
 		const viewportWidth = page.viewportSize()?.width ?? 0;
 		for (const selector of [
 			'[data-writing-audio-kind="author-narration"]',
-			'[data-writing-audio-kind="author-narration"] > div',
+			'[data-writing-audio-kind="author-narration"] [data-writing-audio-header]',
 			'[data-writing-audio-kind="author-narration"] a[download]',
 			'[data-writing-audio-kind="author-narration"] audio',
 		]) {
@@ -114,13 +116,14 @@ test.describe('writing controls regression', () => {
 		const manifestResponse = await page.request.get(`${BASE}/writing/manifest.json`);
 		expect(manifestResponse.ok()).toBeTruthy();
 		const manifest = await manifestResponse.json();
-		expect(manifest.schema_version).toBe('1.2');
+		expect(manifest.schema_version).toBe('1.3');
 		const narrationEntry = manifest.entries.find(
 			(entry: { id: string }) => entry.id === 'autonomous-mission-engineering',
 		);
 		const podcastEntry = manifest.entries.find((entry: { id: string }) => entry.id === 'acp-ra');
 		expect(narrationEntry.has_audio).toBe(true);
 		expect(narrationEntry.has_author_narration).toBe(true);
+		expect(narrationEntry.has_synchronized_author_narration).toBe(true);
 		expect(narrationEntry.has_podcast).toBe(false);
 		expect(narrationEntry.author_narration_url).toMatch(
 			/\/audio\/writing\/autonomous-mission-engineering-narration\.m4a$/,
@@ -134,8 +137,13 @@ test.describe('writing controls regression', () => {
 			voice: 'Adam Boas',
 		});
 		expect(narrationEntry.audio_tracks[0]).not.toHaveProperty('synthetic_voice');
+		expect(narrationEntry.author_narration_cues_url).toMatch(
+			/\/narration\/writing\/autonomous-mission-engineering\.json$/,
+		);
+		expect(narrationEntry.audio_tracks[0].cues_url).toBe(narrationEntry.author_narration_cues_url);
 		expect(podcastEntry.has_podcast).toBe(true);
 		expect(podcastEntry.has_author_narration).toBe(true);
+		expect(podcastEntry.has_synchronized_author_narration).toBe(true);
 		expect(podcastEntry.audio_tracks).toHaveLength(2);
 		expect(podcastEntry.audio_tracks[0].kind).toBe('podcast');
 		expect(podcastEntry.audio_tracks[0].label).toBe('NotebookLM Podcast');
@@ -149,6 +157,8 @@ test.describe('writing controls regression', () => {
 			voice: 'Adam Boas',
 		});
 		expect(podcastEntry.audio_tracks[1]).not.toHaveProperty('synthetic_voice');
+		expect(podcastEntry.author_narration_cues_url).toMatch(/\/narration\/writing\/acp-ra\.json$/);
+		expect(podcastEntry.audio_tracks[1].cues_url).toBe(podcastEntry.author_narration_cues_url);
 		expect(podcastEntry.podcast_url).toMatch(/\/audio\/writing\/acp-ra\.m4a$/);
 		expect(podcastEntry.author_narration_url).toMatch(/\/audio\/writing\/acp-ra-narration\.m4a$/);
 		if (podcastSource!.startsWith('http')) {
@@ -193,7 +203,7 @@ test.describe('writing controls regression', () => {
 		const viewportWidth = page.viewportSize()?.width ?? 0;
 		for (const selector of [
 			'[data-writing-audio-kind="author-narration"]',
-			'[data-writing-audio-kind="author-narration"] > div',
+			'[data-writing-audio-kind="author-narration"] [data-writing-audio-header]',
 			'[data-writing-audio-kind="author-narration"] a[download]',
 			'[data-writing-audio-kind="author-narration"] audio',
 		]) {
@@ -211,6 +221,7 @@ test.describe('writing controls regression', () => {
 		const entry = manifest.entries.find((value: { id: string }) => value.id === 'caf-ra');
 		expect(entry.has_podcast).toBe(true);
 		expect(entry.has_author_narration).toBe(true);
+		expect(entry.has_synchronized_author_narration).toBe(true);
 		expect(entry.audio_tracks).toHaveLength(2);
 		expect(entry.audio_tracks[1]).toMatchObject({
 			kind: 'author-narration',
@@ -220,6 +231,65 @@ test.describe('writing controls regression', () => {
 			voice: 'Adam Boas',
 		});
 		expect(entry.audio_tracks[1]).not.toHaveProperty('synthetic_voice');
+		expect(entry.author_narration_cues_url).toMatch(/\/narration\/writing\/caf-ra\.json$/);
+		expect(entry.audio_tracks[1].cues_url).toBe(entry.author_narration_cues_url);
+	});
+
+	test('narration follows aligned section cues without taking scroll control by default', async ({ page }) => {
+		await page.setViewportSize({ width: 390, height: 844 });
+		await page.goto(`${BASE}/writing/caf-ra/`, { waitUntil: 'networkidle' });
+
+		const narration = page.locator('[data-writing-audio-kind="author-narration"]');
+		await expect(narration).toHaveAttribute('data-narration-sync-state', 'ready');
+		const sync = narration.locator('[data-narration-sync]');
+		await expect(sync).toBeVisible();
+		await expect(sync.locator('[data-narration-follow]')).not.toBeChecked();
+		await expect(sync.locator('[data-narration-current-link]')).toHaveText(
+			'Continuous Assurance Fabric Reference Architecture (CAF-RA)',
+		);
+		await expect(sync.locator('[data-narration-section-select] option')).toHaveCount(40);
+
+		const cueResponse = await page.request.get(`${BASE}/narration/writing/caf-ra.json`);
+		expect(cueResponse.ok()).toBeTruthy();
+		const cuePayload = await cueResponse.json();
+		const scoreIndex = cuePayload.cues.findIndex((cue: { section_id: string }) => cue.section_id === 'score');
+		expect(scoreIndex).toBeGreaterThan(0);
+		const scoreCue = cuePayload.cues[scoreIndex];
+		await page.evaluate((time) => {
+			const audio = document.querySelector('[data-writing-audio-kind="author-narration"] audio');
+			if (!(audio instanceof HTMLAudioElement)) throw new Error('Narration audio missing');
+			Object.defineProperty(audio, 'currentTime', { configurable: true, value: time });
+			audio.dispatchEvent(new Event('timeupdate'));
+		}, scoreCue.start + 0.05);
+
+		await expect(sync.locator('[data-narration-current-link]')).toHaveText('SCORE');
+		await expect(page.locator('#score')).toHaveAttribute('data-narration-active', 'true');
+		await expect(page.locator('[data-writing-toc] a[href="#score"]')).toHaveAttribute('data-narration-active', 'true');
+		expect(await page.locator('[data-narration-active-block="true"]').count()).toBeGreaterThan(0);
+
+		const viewportWidth = page.viewportSize()?.width ?? 0;
+		for (const selector of [
+			'[data-narration-sync]',
+			'[data-narration-current-link]',
+			'[data-narration-section-select]',
+		]) {
+			const box = await narration.locator(selector).boundingBox();
+			expect(box, `${selector} should have a measurable mobile box`).not.toBeNull();
+			expect(box!.x).toBeGreaterThanOrEqual(0);
+			expect(box!.x + box!.width).toBeLessThanOrEqual(viewportWidth + 1);
+		}
+	});
+
+	test('narration remains playable when synchronized cue data is malformed', async ({ page }) => {
+		await page.route('**/narration/writing/caf-ra.json', async (route) => {
+			await route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ cues: [] }) });
+		});
+		await page.goto(`${BASE}/writing/caf-ra/`, { waitUntil: 'networkidle' });
+
+		const narration = page.locator('[data-writing-audio-kind="author-narration"]');
+		await expect(narration).toHaveAttribute('data-narration-sync-state', 'unavailable');
+		await expect(narration.locator('[data-narration-sync]')).toBeHidden();
+		await expect(narration.locator('audio')).toBeVisible();
 	});
 
 	test('capacity paper publishes its canonical HTML, PDF, and mobile layout', async ({ page }) => {

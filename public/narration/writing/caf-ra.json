@@ -1,0 +1,249 @@
+{
+	"schema_version": "1.0",
+	"slug": "caf-ra",
+	"audio_path": "/audio/writing/caf-ra-narration.m4a",
+	"duration_seconds": 3056.46,
+	"alignment": "preserved-render-segments+whisper-word-timestamps",
+	"cues": [
+		{
+			"start": 0.0,
+			"end": 68.2,
+			"section_id": "continuous-assurance-fabric-reference-architecture-cafra",
+			"label": "Continuous Assurance Fabric Reference Architecture (CAF-RA)"
+		},
+		{
+			"start": 68.2,
+			"end": 180.39,
+			"section_id": "cafra-at-a-glance",
+			"label": "CAF-RA Overview"
+		},
+		{
+			"start": 180.39,
+			"end": 306.06,
+			"section_id": "operational-problem-statement",
+			"label": "Operational Problem Statement"
+		},
+		{
+			"start": 306.06,
+			"end": 372.24,
+			"section_id": "scope-and-non-goals",
+			"label": "Scope and Non-Goals"
+		},
+		{
+			"start": 372.24,
+			"end": 545.42,
+			"section_id": "strategic-drivers",
+			"label": "Strategic Drivers"
+		},
+		{
+			"start": 545.42,
+			"end": 564.58,
+			"section_id": "architectural-principles",
+			"label": "Architectural Principles"
+		},
+		{
+			"start": 564.58,
+			"end": 592.68,
+			"section_id": "p1-producers-and-enforcers-are-non-person-entities-not-tools",
+			"label": "P1\n— Producers and Enforcers Are Principals (Including Agents), Not\n“Tools”"
+		},
+		{
+			"start": 592.68,
+			"end": 610.35,
+			"section_id": "p2-centralize-policy-decisions-distribute-enforcement",
+			"label": "P2 —\nCentralize Policy Decisions; Distribute Enforcement"
+		},
+		{
+			"start": 610.35,
+			"end": 629.13,
+			"section_id": "p3-default-deny-for-consequential-change-allow-by-explicit-tolerance",
+			"label": "P3\n— Default Deny for Consequential Change; Allow by Explicit Tolerance"
+		},
+		{
+			"start": 629.13,
+			"end": 645.19,
+			"section_id": "p4-the-change-boundary-is-explicit",
+			"label": "P4 — The “Change Boundary”\nIs Explicit"
+		},
+		{
+			"start": 645.19,
+			"end": 660.69,
+			"section_id": "p5-evidence-and-replay-are-first-class",
+			"label": "P5 — Evidence and Replay Are First-Class"
+		},
+		{
+			"start": 660.69,
+			"end": 675.55,
+			"section_id": "p6-rollback-and-containment-are-routine-capabilities",
+			"label": "P6 —\nRollback and Containment Are Routine Capabilities"
+		},
+		{
+			"start": 675.55,
+			"end": 693.03,
+			"section_id": "p7-context-is-governed-data-movement",
+			"label": "P7 — Context Is Governed Data Movement"
+		},
+		{
+			"start": 693.03,
+			"end": 705.83,
+			"section_id": "p8-evaluation-and-validation-are-gates",
+			"label": "P8 — Evaluation and Validation Are Gates"
+		},
+		{
+			"start": 705.83,
+			"end": 721.84,
+			"section_id": "p9-confidence-is-explicit-uncertainty-drives-safe-behavior",
+			"label": "P9 —\nConfidence Is Explicit; Uncertainty Drives Safe Behavior"
+		},
+		{
+			"start": 721.84,
+			"end": 739.08,
+			"section_id": "p10-interfaces-are-government-owned-components-are-replaceable",
+			"label": "P10\n— Interfaces Are Government-Owned; Components Are Replaceable"
+		},
+		{
+			"start": 739.08,
+			"end": 766.2,
+			"section_id": "reference-architecture-structure",
+			"label": "Reference Architecture Structure"
+		},
+		{
+			"start": 766.2,
+			"end": 805.06,
+			"section_id": "conceptual-view-caf-as-a-governed-loop",
+			"label": "Conceptual View: CAF as a Governed Loop"
+		},
+		{
+			"start": 805.06,
+			"end": 943.06,
+			"section_id": "core-vocabulary",
+			"label": "Core Vocabulary"
+		},
+		{
+			"start": 943.06,
+			"end": 973.22,
+			"section_id": "the-caf-loop",
+			"label": "The CAF Loop"
+		},
+		{
+			"start": 973.22,
+			"end": 1171.16,
+			"section_id": "emit",
+			"label": "EMIT"
+		},
+		{
+			"start": 1171.16,
+			"end": 1358.99,
+			"section_id": "enrich",
+			"label": "ENRICH"
+		},
+		{
+			"start": 1358.99,
+			"end": 1613.99,
+			"section_id": "score",
+			"label": "SCORE"
+		},
+		{
+			"start": 1613.99,
+			"end": 1727.98,
+			"section_id": "surface",
+			"label": "SURFACE"
+		},
+		{
+			"start": 1727.98,
+			"end": 2144.04,
+			"section_id": "act",
+			"label": "ACT"
+		},
+		{
+			"start": 2144.04,
+			"end": 2166.52,
+			"section_id": "cross-cutting-the-governance-overlay",
+			"label": "Cross-Cutting: The Governance Overlay"
+		},
+		{
+			"start": 2166.52,
+			"end": 2291.21,
+			"section_id": "authority-assurance-scope-manifests-and-policy-bundles",
+			"label": "Authority: Assurance Scope Manifests and Policy Bundles"
+		},
+		{
+			"start": 2291.21,
+			"end": 2334.39,
+			"section_id": "overrides-and-exceptions",
+			"label": "Overrides and Exceptions"
+		},
+		{
+			"start": 2334.39,
+			"end": 2403.37,
+			"section_id": "degraded-mode-survivability",
+			"label": "Degraded-Mode Survivability"
+		},
+		{
+			"start": 2403.37,
+			"end": 2450.59,
+			"section_id": "federation-and-cross-domain-posture-exchange",
+			"label": "Federation and Cross-Domain Posture Exchange"
+		},
+		{
+			"start": 2450.59,
+			"end": 2462.72,
+			"section_id": "conformance-profiles",
+			"label": "Conformance Profiles"
+		},
+		{
+			"start": 2462.72,
+			"end": 2482.7,
+			"section_id": "cafcore-fieldable-baseline",
+			"label": "CAF-Core (Fieldable Baseline)"
+		},
+		{
+			"start": 2482.7,
+			"end": 2502.42,
+			"section_id": "cafstandard-enterprise-scale-continuous-authorization",
+			"label": "CAF-Standard (Enterprise-Scale Continuous Authorization)"
+		},
+		{
+			"start": 2502.42,
+			"end": 2568.9,
+			"section_id": "cafhigh-assurance-contested-multi-enclave-high-consequence",
+			"label": "CAF-High Assurance (Contested, Multi-Enclave, High Consequence)"
+		},
+		{
+			"start": 2568.9,
+			"end": 2697.35,
+			"section_id": "patterns",
+			"label": "Patterns"
+		},
+		{
+			"start": 2697.35,
+			"end": 2749.63,
+			"section_id": "acquisition-and-governance-alignment",
+			"label": "Acquisition and Governance Alignment"
+		},
+		{
+			"start": 2749.63,
+			"end": 2815.06,
+			"section_id": "adoption-path-how-caf-becomes-real",
+			"label": "Adoption Path (How CAF Becomes Real)"
+		},
+		{
+			"start": 2815.06,
+			"end": 2928.03,
+			"section_id": "minimal-schema-appendix-illustrative",
+			"label": "Minimal Schema Appendix (Illustrative)"
+		},
+		{
+			"start": 2928.03,
+			"end": 2969.31,
+			"section_id": "recommendations",
+			"label": "Recommendations"
+		},
+		{
+			"start": 2969.31,
+			"end": 3056.46,
+			"section_id": "conclusion",
+			"label": "Conclusion"
+		}
+	]
+}

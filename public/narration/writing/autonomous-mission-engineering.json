@@ -1,0 +1,213 @@
+{
+	"schema_version": "1.0",
+	"slug": "autonomous-mission-engineering",
+	"audio_path": "/audio/writing/autonomous-mission-engineering-narration.m4a",
+	"duration_seconds": 2092.85,
+	"alignment": "preserved-render-segments+whisper-word-timestamps",
+	"cues": [
+		{
+			"start": 0.0,
+			"end": 129.69,
+			"section_id": "executive-summary",
+			"label": "Executive Summary"
+		},
+		{
+			"start": 129.69,
+			"end": 236.45,
+			"section_id": "keep-the-functions-distinct",
+			"label": "Keep the Functions Distinct"
+		},
+		{
+			"start": 236.45,
+			"end": 375.64,
+			"section_id": "autonomy-is-the-engineering-cycle",
+			"label": "Autonomy Is the Engineering Cycle"
+		},
+		{
+			"start": 375.64,
+			"end": 387.58,
+			"section_id": "route-the-stimulus-before-changing-the-capability",
+			"label": "Route the Stimulus Before Changing the Capability"
+		},
+		{
+			"start": 387.58,
+			"end": 418.6,
+			"section_id": "1-execute-an-approved-operational-response",
+			"label": "1. Execute an Approved Operational Response"
+		},
+		{
+			"start": 418.6,
+			"end": 444.86,
+			"section_id": "2-investigate",
+			"label": "2. Investigate"
+		},
+		{
+			"start": 444.86,
+			"end": 503.16,
+			"section_id": "3-develop-a-capability-change",
+			"label": "3. Develop a Capability Change"
+		},
+		{
+			"start": 503.16,
+			"end": 633.71,
+			"section_id": "establish-an-authority-to-iterate",
+			"label": "Establish an Authority to Iterate"
+		},
+		{
+			"start": 633.71,
+			"end": 734.05,
+			"section_id": "maintain-a-mission-to-release-digital-thread",
+			"label": "Maintain a Mission-to-Release Digital Thread"
+		},
+		{
+			"start": 734.05,
+			"end": 813.92,
+			"section_id": "develop-and-compare-candidate-responses",
+			"label": "Develop and Compare Candidate Responses"
+		},
+		{
+			"start": 813.92,
+			"end": 885.61,
+			"section_id": "execute-engineering-work-through-acp",
+			"label": "Execute Engineering Work Through ACP"
+		},
+		{
+			"start": 885.61,
+			"end": 950.55,
+			"section_id": "define-independence-operationally",
+			"label": "Define Independence Operationally"
+		},
+		{
+			"start": 950.55,
+			"end": 988.62,
+			"section_id": "make-release-evidence-concrete",
+			"label": "Make Release Evidence Concrete"
+		},
+		{
+			"start": 988.62,
+			"end": 1066.36,
+			"section_id": "common-core",
+			"label": "Common Core"
+		},
+		{
+			"start": 1066.36,
+			"end": 1128.61,
+			"section_id": "mission-specific-extensions",
+			"label": "Mission-Specific Extensions"
+		},
+		{
+			"start": 1128.61,
+			"end": 1183.93,
+			"section_id": "illustrative-machine-readable-profile",
+			"label": "Illustrative Machine-Readable Profile"
+		},
+		{
+			"start": 1183.93,
+			"end": 1351.87,
+			"section_id": "connect-the-profile-to-dowi-843001",
+			"label": "Connect the Profile to DoWI 8430.01"
+		},
+		{
+			"start": 1351.87,
+			"end": 1361.09,
+			"section_id": "illustrative-scenario-distributed-maintenance-support",
+			"label": "Illustrative Scenario: Distributed Maintenance Support"
+		},
+		{
+			"start": 1361.09,
+			"end": 1404.37,
+			"section_id": "assigned-objective",
+			"label": "Assigned Objective"
+		},
+		{
+			"start": 1404.37,
+			"end": 1460.05,
+			"section_id": "first-evaluated-capability",
+			"label": "First Evaluated Capability"
+		},
+		{
+			"start": 1460.05,
+			"end": 1511.34,
+			"section_id": "changed-conditions",
+			"label": "Changed Conditions"
+		},
+		{
+			"start": 1511.34,
+			"end": 1614.94,
+			"section_id": "develop-and-evaluate-an-improvement",
+			"label": "Develop and Evaluate an Improvement"
+		},
+		{
+			"start": 1614.94,
+			"end": 1624.3,
+			"section_id": "what-this-architecture-does-not-solve-automatically",
+			"label": "What This Architecture Does Not Solve Automatically"
+		},
+		{
+			"start": 1624.3,
+			"end": 1703.63,
+			"section_id": "threats-to-the-learning-loop",
+			"label": "Threats to the Learning Loop"
+		},
+		{
+			"start": 1703.63,
+			"end": 1716.73,
+			"section_id": "incomplete-mission-models",
+			"label": "Incomplete Mission Models"
+		},
+		{
+			"start": 1716.73,
+			"end": 1731.11,
+			"section_id": "inadequate-tests",
+			"label": "Inadequate Tests"
+		},
+		{
+			"start": 1731.11,
+			"end": 1747.02,
+			"section_id": "integration-dependencies",
+			"label": "Integration Dependencies"
+		},
+		{
+			"start": 1747.02,
+			"end": 1760.89,
+			"section_id": "physical-constraints",
+			"label": "Physical Constraints"
+		},
+		{
+			"start": 1760.89,
+			"end": 1782.79,
+			"section_id": "institutional-capacity",
+			"label": "Institutional Capacity"
+		},
+		{
+			"start": 1782.79,
+			"end": 1798.95,
+			"section_id": "feedback-quality",
+			"label": "Feedback Quality"
+		},
+		{
+			"start": 1798.95,
+			"end": 1816.93,
+			"section_id": "authority-drift",
+			"label": "Authority Drift"
+		},
+		{
+			"start": 1816.93,
+			"end": 1893.43,
+			"section_id": "status-of-this-proposal",
+			"label": "Status of This Proposal"
+		},
+		{
+			"start": 1893.43,
+			"end": 2002.55,
+			"section_id": "from-architecture-to-an-implementation-profile",
+			"label": "From Architecture to an Implementation Profile"
+		},
+		{
+			"start": 2002.55,
+			"end": 2092.85,
+			"section_id": "a-concrete-demonstration-requirement",
+			"label": "A Concrete Demonstration Requirement"
+		}
+	]
+}
