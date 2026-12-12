@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "generated_at": "2026-12-11T23:20:14.288Z",
+  "generated_at": "2026-12-12T00:39:54.458Z",
   "count": 15,
   "entries": [
     {
@@ -342,9 +342,9 @@
       "has_audio": true,
       "audio_url": "https://anboas.github.io/adamboas-media/audio/writing/acp-ra.m4a",
       "has_podcast": true,
-      "has_author_narration": false,
+      "has_author_narration": true,
       "podcast_url": "https://anboas.github.io/adamboas-media/audio/writing/acp-ra.m4a",
-      "author_narration_url": null,
+      "author_narration_url": "https://anboas.github.io/adamboas-media/audio/writing/acp-ra-narration.m4a",
       "audio_tracks": [
         {
           "kind": "podcast",
@@ -353,6 +353,14 @@
           "url": "https://anboas.github.io/adamboas-media/audio/writing/acp-ra.m4a",
           "duration_seconds": 1500.125,
           "voice": null
+        },
+        {
+          "kind": "author-narration",
+          "label": "Narration",
+          "description": "Read by Adam Boas",
+          "url": "https://anboas.github.io/adamboas-media/audio/writing/acp-ra-narration.m4a",
+          "duration_seconds": 4333.7,
+          "voice": "Adam Boas"
         }
       ],
       "pdf_url": "https://www.adamboas.com/papers/acp-ra.pdf"
