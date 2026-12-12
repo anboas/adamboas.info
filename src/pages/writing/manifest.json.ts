@@ -22,6 +22,8 @@ function audioMetadata(data: Parameters<typeof getWritingAudioTracks>[0]) {
 		has_podcast: tracks.some((track) => track.kind === 'podcast'),
 		has_author_narration: tracks.some((track) => track.kind === 'author-narration'),
 		has_synchronized_author_narration: Boolean(data.narrationPath && data.narrationCuesPath),
+		has_sentence_synchronized_author_narration: Boolean(data.narrationPath && data.narrationCuesPath),
+		author_narration_sync_granularity: data.narrationPath && data.narrationCuesPath ? 'sentence' : null,
 		podcast_url: data.podcastPath ? mediaUrl(data.podcastPath) : null,
 		author_narration_url: data.narrationPath ? mediaUrl(data.narrationPath) : null,
 		author_narration_cues_url: data.narrationCuesPath ? absoluteUrl(data.narrationCuesPath) : null,
@@ -33,6 +35,7 @@ function audioMetadata(data: Parameters<typeof getWritingAudioTracks>[0]) {
 			duration_seconds: track.durationSeconds ?? null,
 			voice: track.voice ?? null,
 			cues_url: track.cuesPath ? absoluteUrl(track.cuesPath) : null,
+			sync_granularity: track.cuesPath ? 'sentence' : null,
 		})),
 	};
 }
@@ -78,7 +81,7 @@ export const GET: APIRoute = async () => {
 	});
 
 	const payload = {
-		schema_version: '1.3',
+		schema_version: '1.4',
 		generated_at: new Date().toISOString(),
 		count: entries.length,
 		entries,

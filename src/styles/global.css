@@ -822,6 +822,12 @@ article[data-writing-type="note"] .paper-content p {
   box-shadow: inset 3px 0 0 rgba(34, 211, 238, 0.28);
 }
 
+.narration-sentence-fallback .paper-content [data-narration-active-sentence="true"] {
+  color: rgb(236, 254, 255);
+  background-color: rgba(8, 145, 178, 0.18);
+  box-shadow: inset 3px 0 0 rgba(34, 211, 238, 0.72);
+}
+
 .narration-sync[hidden] {
   display: none;
 }
@@ -832,7 +838,8 @@ article[data-writing-type="note"] .paper-content p {
 
 @media (prefers-reduced-motion: reduce) {
   .paper-content :is(h2, h3)[data-narration-active="true"],
-  .paper-content [data-narration-active-block="true"] {
+  .paper-content [data-narration-active-block="true"],
+  .paper-content [data-narration-active-sentence="true"] {
     transition: none;
   }
 }
