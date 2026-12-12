@@ -79,15 +79,37 @@ test.describe('writing controls regression', () => {
 		expect(overflow).toBeLessThanOrEqual(1);
 	});
 
-	test('podcast UI and typed manifest metadata remain explicit', async ({ page }) => {
+	test('podcast and narration UI and typed manifest metadata remain explicit', async ({ page }) => {
+		await page.setViewportSize({ width: 390, height: 844 });
 		await page.goto(`${BASE}/writing/acp-ra/`, { waitUntil: 'networkidle' });
 		const podcast = page.locator('[data-writing-audio-kind="podcast"]');
+		const narration = page.locator('[data-writing-audio-kind="author-narration"]');
 		await expect(podcast).toHaveCount(1);
 		await expect(podcast).toContainText('NotebookLM Podcast');
 		await expect(podcast).toContainText('AI-generated conversation');
-		await expect(page.locator('[data-writing-audio-kind="author-narration"]')).toHaveCount(0);
+		await expect(narration).toHaveCount(1);
+		await expect(narration).toContainText('Narration');
+		await expect(narration).toContainText('Read by Adam Boas');
+		await expect(narration).toContainText('1:12:14');
+		await expect(narration).not.toContainText(/AI-generated|synthetic/i);
 		const podcastSource = await podcast.locator('source').getAttribute('src');
+		const narrationSource = await narration.locator('source').getAttribute('src');
 		expect(podcastSource).toBeTruthy();
+		expect(narrationSource).toMatch(/\/audio\/writing\/acp-ra-narration\.m4a$/);
+		const viewportWidth = page.viewportSize()?.width ?? 0;
+		for (const selector of [
+			'[data-writing-audio-kind="author-narration"]',
+			'[data-writing-audio-kind="author-narration"] > div',
+			'[data-writing-audio-kind="author-narration"] a[download]',
+			'[data-writing-audio-kind="author-narration"] audio',
+		]) {
+			const box = await page.locator(selector).boundingBox();
+			expect(box, `${selector} should have a measurable mobile box`).not.toBeNull();
+			expect(box!.x, `${selector} should stay inside the left viewport edge`).toBeGreaterThanOrEqual(0);
+			expect(box!.x + box!.width, `${selector} should stay inside the right viewport edge`).toBeLessThanOrEqual(
+				viewportWidth + 1,
+			);
+		}
 
 		const manifestResponse = await page.request.get(`${BASE}/writing/manifest.json`);
 		expect(manifestResponse.ok()).toBeTruthy();
@@ -113,15 +135,27 @@ test.describe('writing controls regression', () => {
 		});
 		expect(narrationEntry.audio_tracks[0]).not.toHaveProperty('synthetic_voice');
 		expect(podcastEntry.has_podcast).toBe(true);
-		expect(podcastEntry.has_author_narration).toBe(false);
+		expect(podcastEntry.has_author_narration).toBe(true);
+		expect(podcastEntry.audio_tracks).toHaveLength(2);
 		expect(podcastEntry.audio_tracks[0].kind).toBe('podcast');
 		expect(podcastEntry.audio_tracks[0].label).toBe('NotebookLM Podcast');
 		expect(podcastEntry.audio_tracks[0].duration_seconds).toBeGreaterThan(0);
 		expect(podcastEntry.audio_tracks[0]).not.toHaveProperty('synthetic_voice');
+		expect(podcastEntry.audio_tracks[1]).toMatchObject({
+			kind: 'author-narration',
+			label: 'Narration',
+			description: 'Read by Adam Boas',
+			duration_seconds: 4333.7,
+			voice: 'Adam Boas',
+		});
+		expect(podcastEntry.audio_tracks[1]).not.toHaveProperty('synthetic_voice');
 		expect(podcastEntry.podcast_url).toMatch(/\/audio\/writing\/acp-ra\.m4a$/);
+		expect(podcastEntry.author_narration_url).toMatch(/\/audio\/writing\/acp-ra-narration\.m4a$/);
 		if (podcastSource!.startsWith('http')) {
 			expect(podcastEntry.podcast_url).toBe(podcastSource);
 			expect(podcastEntry.audio_tracks[0].url).toBe(podcastSource);
+			expect(podcastEntry.author_narration_url).toBe(narrationSource);
+			expect(podcastEntry.audio_tracks[1].url).toBe(narrationSource);
 		}
 
 		const articleSchema = (await page.locator('script[type="application/ld+json"]').allTextContents())
@@ -129,6 +163,11 @@ test.describe('writing controls regression', () => {
 			.find((value) => value['@type'] === 'Article');
 		expect(articleSchema.associatedMedia[0].contentUrl).toMatch(/\/audio\/writing\/acp-ra\.m4a$/);
 		if (podcastSource!.startsWith('http')) expect(articleSchema.associatedMedia[0].contentUrl).toBe(podcastSource);
+		expect(articleSchema.associatedMedia[1].contentUrl).toMatch(/\/audio\/writing\/acp-ra-narration\.m4a$/);
+		expect(articleSchema.associatedMedia[1].name).toBe(
+			'Agent Control Plane Reference Architecture (ACP-RA) — Narration',
+		);
+		expect(articleSchema.associatedMedia[1]).not.toHaveProperty('syntheticVoice');
 	});
 
 	test('capacity paper publishes its canonical HTML, PDF, and mobile layout', async ({ page }) => {
