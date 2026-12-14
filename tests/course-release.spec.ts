@@ -24,6 +24,11 @@ const released = [
 		title: 'Governed Agentic Systems 101: Authority, Evidence & Acceptance',
 		scenes: '27 scenes',
 	},
+	{
+		slug: 'sbir-phase-iii',
+		title: 'SBIR Phase III: Qualify, Shape, and Close',
+		scenes: '23 scenes',
+	},
 ];
 
 test.describe('Agent-ready course release', () => {
@@ -56,11 +61,11 @@ test.describe('Agent-ready course release', () => {
 		const manifestResponse = await request.get(`${BASE}/courses/manifest.json`);
 		expect(manifestResponse.ok()).toBeTruthy();
 		const manifest = await manifestResponse.json();
-		expect(manifest.count).toBe(10);
-		expect(manifest.available_count).toBe(10);
+		expect(manifest.count).toBe(11);
+		expect(manifest.available_count).toBe(11);
 		expect(
 			manifest.courses.filter((course: { availability: string }) => course.availability === 'available'),
-		).toHaveLength(10);
+		).toHaveLength(11);
 
 		for (const path of [
 			'/courses/agent.json',

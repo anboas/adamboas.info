@@ -15,6 +15,7 @@ const pages = [
 	'/courses/',
 	'/courses/proposals-101/',
 	'/courses/governed-agentic-systems-101/',
+	'/courses/sbir-phase-iii/',
 	'/speaking/',
 	'/profile/',
 	'/capabilities/',

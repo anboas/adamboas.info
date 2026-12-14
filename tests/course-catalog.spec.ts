@@ -21,6 +21,7 @@ test.describe('Defense growth course catalog', () => {
 		).toBeVisible();
 		await expect(page.getByText('Run the Growth System')).toBeVisible();
 		await expect(page.getByText('Governed Agentic Systems 101: Authority, Evidence & Acceptance')).toBeVisible();
+		await expect(page.getByText('SBIR Phase III: Qualify, Shape, and Close')).toBeVisible();
 		await expect(page.getByRole('heading', { name: 'The rest of the growth system' })).toHaveCount(0);
 		await expect(page.getByText('Field School')).toHaveCount(0);
 		for (const slug of [
@@ -34,6 +35,7 @@ test.describe('Defense growth course catalog', () => {
 			'solution-shaping-adoption',
 			'run-growth-system',
 			'governed-agentic-systems-101',
+			'sbir-phase-iii',
 		]) {
 			await expect(page.locator(`a[href$="/courses/${slug}/"]`)).toHaveCount(1);
 		}

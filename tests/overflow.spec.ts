@@ -13,6 +13,7 @@ const paths = [
 	'/courses/',
 	'/courses/proposals-101/',
 	'/courses/governed-agentic-systems-101/',
+	'/courses/sbir-phase-iii/',
 	'/capabilities/defense-technology-strategy/',
 	'/events/',
 	'/opportunities/',

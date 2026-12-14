@@ -209,7 +209,8 @@ export const courses: CourseRecord[] = [
 		level: 201,
 		title: 'Capture 201: Lead the Pursuit',
 		availability: 'available',
-		summary: 'Lead a pursuit under incomplete evidence while preserving the traceable path from the technical ideal to the actual offer.',
+		summary:
+			'Lead a pursuit under incomplete evidence while preserving the traceable path from the technical ideal to the actual offer.',
 		decision: 'What must change for this pursuit to become worth the next investment?',
 		workProduct: 'A defensible capture plan and investment recommendation with an owned solution-degradation record.',
 		entry: 'Capture 101 or equivalent practical experience.',
@@ -395,7 +396,8 @@ export const courses: CourseRecord[] = [
 		summary:
 			'Produce an integrated section, preserve the accepted solution lineage, repair defects, and verify the final offer.',
 		decision: 'Is the answer coherent, supportable, and ready to survive evaluation and delivery?',
-		workProduct: 'An evaluable proposal section reconciled to the accepted solution lineage and independently verified review record.',
+		workProduct:
+			'An evaluable proposal section reconciled to the accepted solution lineage and independently verified review record.',
 		entry: 'Proposals 101 or equivalent practical experience.',
 		lessons: [
 			'Analyze the request',
@@ -752,9 +754,11 @@ export const courses: CourseRecord[] = [
 		functionId: 'solutions-transition',
 		title: 'Solution Shaping & Adoption: Build the Path to Mission Use',
 		availability: 'available',
-		summary: 'Trace the technically ideal solution through evidenced institutional constraints and delivery realities into an owned actual commitment.',
+		summary:
+			'Trace the technically ideal solution through evidenced institutional constraints and delivery realities into an owned actual commitment.',
 		decision: 'Why should we not deliver the theoretical ideal, and what evidence supports every degradation from it?',
-		workProduct: 'A theoretical, practical, and actual solution lineage with an owned degradation record and credible adoption path.',
+		workProduct:
+			'A theoretical, practical, and actual solution lineage with an owned degradation record and credible adoption path.',
 		entry: 'No prerequisite; technical or transition experience recommended.',
 		lessons: [
 			'Define the theoretical ideal',
@@ -921,6 +925,99 @@ export const courses: CourseRecord[] = [
 			transcriptMarkdownPath: '/files/courses/run-growth-system/transcript.md',
 			transcriptJsonPath: '/files/courses/run-growth-system/transcript.json',
 			sourceNotesPath: '/files/courses/run-growth-system/source-notes.md',
+		},
+	},
+	{
+		id: 'SBIR',
+		slug: 'sbir-phase-iii',
+		functionId: 'solutions-transition',
+		title: 'SBIR Phase III: Qualify, Shape, and Close',
+		availability: 'available',
+		summary:
+			'Decide whether a customer requirement has a defensible SBIR or STTR Phase III path, then build the lineage, buyer, funding, and contracting package needed to execute it.',
+		decision: 'Should we pursue, partner, acquire or novate, reshape, or stop?',
+		workProduct:
+			'A Phase III qualification decision and minimum contracting decision package with lineage, parties, funds, buyer, scope, risk, and owners.',
+		entry:
+			'No prerequisite; designed for business development, capture, solution, account, partner, and growth leaders.',
+		lessons: [
+			'Recognize the strategic value and limits of Phase III',
+			'Test authority, eligibility, and technical lineage',
+			'Map the mission owner, buyer, funder, holder, rights, and execution parties',
+			'Build the minimum awardable decision package',
+			'Choose pursue, partner, acquire or novate, reshape, or stop',
+			'Activate a 30-60-90 day Phase III growth system',
+		],
+		storyTitle: 'The Requirement Was Headed to the Street',
+		duration: '23:46',
+		durationSeconds: 1425.867,
+		sceneCount: 23,
+		publicPath: '/courses/sbir-phase-iii/',
+		publishedAt: '2026-12-14',
+		chapters: [
+			{
+				index: 1,
+				title: 'Why Phase III matters',
+				detail: 'Use Phase III for the right strategic reasons and read the visible adoption curve honestly.',
+				startSeconds: 0,
+				startTime: '00:00',
+			},
+			{
+				index: 2,
+				title: 'Authority, eligibility, and lineage',
+				detail: 'Separate statutory authority from entitlement and prove the technical and organizational chain.',
+				startSeconds: 244.9,
+				startTime: '04:04',
+			},
+			{
+				index: 3,
+				title: 'Build an awardable path',
+				detail: 'Connect the requirement, funds, buyer, holder, rights, scope, pricing, and contracting record.',
+				startSeconds: 616.2,
+				startTime: '10:16',
+			},
+			{
+				index: 4,
+				title: 'Apply the BD play',
+				detail: 'Qualify opportunities, choose the operating route, and create owned next actions.',
+				startSeconds: 973.033,
+				startTime: '16:13',
+			},
+			{
+				index: 5,
+				title: 'Applied capstone',
+				detail: 'Make a defensible Phase III decision for a requirement headed toward the open market.',
+				startSeconds: 1206.267,
+				startTime: '20:06',
+			},
+		],
+		stories: [
+			{
+				title: 'The Requirement Was Headed to the Street',
+				status: 'constructed-teaching-scenario',
+				description:
+					'A funded mission requirement, a related Phase II award, and an attractive defensive option that is not yet an awardable strategy.',
+			},
+			{
+				title: 'Six-month Phase III qualification case',
+				status: 'fictional-case',
+				description:
+					'A team must prove lineage, control, funding, buying route, delivery readiness, and ownership before the requirement reaches the open market.',
+			},
+		],
+		principles: [
+			'Sole-source eligible does not mean automatic award.',
+			'Technical lineage and the buying path must both be real.',
+			'Marketplaces and vendor claims are leads, not authorities.',
+		],
+		resources: {
+			videoPath: '/media/courses/sbir-phase-iii/course.mp4',
+			captionsPath: '/media/courses/sbir-phase-iii/course.vtt',
+			posterPath: '/media/courses/sbir-phase-iii/poster.png',
+			transcriptTextPath: '/files/courses/sbir-phase-iii/transcript.txt',
+			transcriptMarkdownPath: '/files/courses/sbir-phase-iii/transcript.md',
+			transcriptJsonPath: '/files/courses/sbir-phase-iii/transcript.json',
+			sourceNotesPath: '/files/courses/sbir-phase-iii/source-notes.md',
 		},
 	},
 	{
