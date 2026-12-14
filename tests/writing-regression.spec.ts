@@ -329,6 +329,7 @@ test.describe('writing controls regression', () => {
 			{ slug: 'caf-ra', sentences: 382 },
 			{ slug: 'capacity-to-absorb-change', sentences: 110 },
 			{ slug: 'agentic-information-enterprise', sentences: 469 },
+			{ slug: 'agentic-force-creation', sentences: 212 },
 		]) {
 			await page.goto(`${BASE}/writing/${paper.slug}/`, { waitUntil: 'networkidle' });
 			const narration = page.locator('[data-writing-audio-kind="author-narration"]');
@@ -451,6 +452,53 @@ test.describe('writing controls regression', () => {
 		expect(cuePayload.sentences).toHaveLength(469);
 
 		const pdf = await page.request.get(`${BASE}/papers/agentic-information-enterprise.pdf`);
+		expect(pdf.ok()).toBeTruthy();
+		expect(pdf.headers()['content-type']).toContain('application/pdf');
+
+		const overflow = await page.evaluate(
+			() => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+		);
+		expect(overflow).toBeLessThanOrEqual(1);
+	});
+
+	test('Force Creation publishes synchronized Narration and mobile containment', async ({ page }) => {
+		await page.setViewportSize({ width: 390, height: 844 });
+
+		await page.goto(`${BASE}/writing/`, { waitUntil: 'networkidle' });
+		await expect(page.locator('a[href="/writing/agentic-force-creation/"]')).toHaveCount(1);
+
+		const response = await page.goto(`${BASE}/writing/agentic-force-creation/`, {
+			waitUntil: 'networkidle',
+		});
+		expect(response?.ok()).toBeTruthy();
+		await expect(page.locator('h1')).toHaveText('From AI Force Multiplication to Force Creation');
+		await expect(
+			page.locator('#trust-scope-framework-defining-and-operationalizing-trust-in-agentic-systems'),
+		).toBeVisible();
+		await expect(page.locator('#appendix-workforce-roles-and-what-good-looks-like')).toBeVisible();
+		await expect(page.locator('a[href="/papers/agentic-force-creation.pdf"]')).toBeVisible();
+
+		const narration = page.locator('[data-writing-audio-kind="author-narration"]');
+		await expect(narration).toHaveCount(1);
+		await expect(narration).toContainText('Narration');
+		await expect(narration).toContainText('Read by Adam Boas');
+		await expect(narration).toContainText('32:46');
+		await expect(narration).not.toContainText(/AI-generated|synthetic/i);
+		await expect(narration).toHaveAttribute('data-narration-sync-state', 'ready');
+		await expect(narration).toHaveAttribute('data-narration-sentence-count', '212');
+		await expect(narration.locator('[data-narration-section-select] option')).toHaveCount(24);
+		expect(await narration.locator('source').getAttribute('src')).toMatch(
+			/\/audio\/writing\/agentic-force-creation-narration\.m4a$/,
+		);
+
+		const cueResponse = await page.request.get(`${BASE}/narration/writing/agentic-force-creation.json`);
+		expect(cueResponse.ok()).toBeTruthy();
+		const cuePayload = await cueResponse.json();
+		expect(cuePayload.schema_version).toBe('2.0');
+		expect(cuePayload.cues).toHaveLength(24);
+		expect(cuePayload.sentences).toHaveLength(212);
+
+		const pdf = await page.request.get(`${BASE}/papers/agentic-force-creation.pdf`);
 		expect(pdf.ok()).toBeTruthy();
 		expect(pdf.headers()['content-type']).toContain('application/pdf');
 

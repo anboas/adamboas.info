@@ -82,6 +82,15 @@ CONFIGS = (
         stop_id="references",
         mode="html",
     ),
+    Config(
+        slug="agentic-force-creation",
+        artifact_dir="agentic-force-creation-author-narration",
+        alignment_file="force-creation-alignment.json",
+        script_module="agentic-force-creation-author-narration/build_narration.py",
+        start_id="executive-summary",
+        stop_id="references",
+        mode="html",
+    ),
 )
 
 
@@ -168,7 +177,7 @@ def raw_tag_text(tag: Tag) -> str:
     value = normalized(clone.get_text(" ", strip=True))
     value = re.sub(r"\s+([,.;:!?\)\]\}])", r"\1", value)
     value = re.sub(r"([\(\[\{])\s+", r"\1", value)
-    return re.sub(r"\s*([/→])\s*", r"\1", value)
+    return re.sub(r"\s*([/→—])\s*", r"\1", value)
 
 
 def ame_transform(module, value: str) -> str:
@@ -203,9 +212,12 @@ def candidate_blocks(tag: Tag) -> list[Tag]:
     if tag.name == "figure":
         caption = tag.find("figcaption")
         return [caption] if isinstance(caption, Tag) else []
-    if tag.name == "div":
-        return [paragraph for paragraph in tag.find_all("p", recursive=False)]
-    return []
+    return [
+        block
+        for child in tag.find_all(recursive=False)
+        if isinstance(child, Tag)
+        for block in candidate_blocks(child)
+    ]
 
 
 def section_candidates(
