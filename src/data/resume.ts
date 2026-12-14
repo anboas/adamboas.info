@@ -21,10 +21,10 @@ export const experience: ExperienceItem[] = [
 	{
 		slug: 'sabre-systems-solutions-architect-2026',
 		company: 'Sabre Systems',
-		title: 'Solutions Architect',
+		title: 'Senior Solutions Architect and Acting Emerging Markets Lead',
 		period: '2026 - present',
 		summary:
-			'Support defense growth, mission modernization, and solution architecture by connecting customer discovery, systems and software engineering, data/AI opportunities, secure adoption, capture strategy, and executable delivery paths across Sabre mission portfolios.',
+			'Shape enterprise and business-unit growth priorities across emerging defense markets by connecting customer and partner development, opportunity qualification, technical capture, solution architecture, investment planning, acquisition pathways, and mission transition to executable delivery.',
 	},
 	{
 		slug: 'kbr-solutions-architect-2025',

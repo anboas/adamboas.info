@@ -28,24 +28,40 @@ export const fullResumeProfile = {
 };
 
 export const fullResumeSummary = [
-	'Growth-oriented solutions architect who helps defense firms turn customer mission friction into funded task orders, qualified captures, technical architectures, and delivery transitions.',
-	'Operates between business development and operations: discovery, mission problem, architecture, contract path, capture package, and execution handoff.',
+	'Senior solutions architect and acting emerging markets lead who connects enterprise direction, business-unit plans, customer access, technical differentiation, investment choices, and delivery capacity into executable defense growth priorities.',
+	'Operates across the full growth lifecycle: market and account development, opportunity qualification, technical capture, solution architecture, acquisition pathways, mission transition, and business-development integration.',
 ];
 
 export const fullResumeExperience: FullResumeRole[] = [
 	{
 		company: 'Sabre Systems',
-		title: 'Solutions Architect',
+		title: 'Senior Solutions Architect and Acting Emerging Markets Lead',
 		period: '2026 - present',
 		summary:
-			'Focus on defense growth, mission modernization, and solution architecture by translating mission-owner friction into customer discovery, capture strategy, systems/software engineering approaches, data and AI opportunities, secure adoption paths, and executable delivery models.',
+			'Shape growth priorities across enterprise and business-unit portfolios, connecting market development, customer and partner engagement, technical capture, solution architecture, investment planning, acquisition pathways, and mission transition across defense markets.',
 		groups: [
 			{
-				title: 'Growth, mission discovery, and modernization strategy',
+				title: 'Enterprise growth and portfolio direction',
 				bullets: [
-					'Connect Sabre mission access, customer pain, acquisition paths, technical partners, and delivery credibility into practical modernization opportunities that can be shaped, won, and executed.',
-					'Develop capture and technical artifacts that turn systems engineering, software modernization, data, AI, cyber, and mission-support needs into customer-ready solution narratives.',
-					'Translate product and partner capabilities into federal adoption paths with security, evaluation, integration, sustainment, and transition evidence built into the offer.',
+					'Shape enterprise and business-unit market strategies by reconciling customer access, mission demand, partner position, pipeline priorities, delivery capacity, and investment choices across emerging and established markets.',
+					'Prepare leadership decision support for portfolio priorities, annual operating plan resourcing, investment and IRAD cases, team design, event strategy, and regional market entry while keeping qualified pipeline, submissions, awards, and recognized revenue distinct.',
+					'Lead the emerging-markets portfolio by connecting account intelligence, customer and partner engagement, campaign priorities, and pursuit attention across Navy, Air Force, Coast Guard, joint, and federal accounts.',
+				],
+			},
+			{
+				title: 'Markets, capture, and partnerships',
+				bullets: [
+					'Qualify opportunities against customer need, capability fit, competitive position, acquisition path, technical contribution, delivery readiness, and the decision required at each gate.',
+					'Develop technical narratives, capability statements, RFI and sources-sought responses, white papers, requirement crosswalks, architecture diagrams, proposal content, and oral-presentation readiness grounded in reusable evidence.',
+					'Develop strategic partner relationships and joint offers by clarifying access, differentiation, workshare, integration responsibilities, and the delivery role each organization can credibly perform.',
+				],
+			},
+			{
+				title: 'Solutions, transition, and growth operations',
+				bullets: [
+					'Translate customer mission needs into technical approaches, reusable service offerings, delivery models, acceptance criteria, technical roadmaps, and bounded investment cases across software, data, AI, cyber, digital engineering, and mission systems.',
+					'Connect capability, funding and buying routes, receiving owners, security and evaluation evidence, sustainment, and transition responsibilities so proposed solutions can move from customer interest into executable delivery.',
+					'Standardize business-development workflows, gates, templates, capability evidence, acquisition-integration practices, and team handoffs to improve portfolio visibility, reuse, and execution discipline.',
 				],
 			},
 		],
