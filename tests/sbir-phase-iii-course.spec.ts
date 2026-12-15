@@ -9,11 +9,17 @@ test.describe('SBIR Phase III course release', () => {
 		await page.goto(COURSE, { waitUntil: 'networkidle' });
 
 		await expect(page.getByRole('heading', { level: 1 })).toHaveText('SBIR Phase III: Qualify, Shape, and Close');
-		await expect(page.getByText('23:46', { exact: true })).toBeVisible();
+		await expect(page.getByText('24:18', { exact: true })).toBeVisible();
 		await expect(page.getByText('23 scenes', { exact: true })).toBeVisible();
 		await expect(page.getByRole('button', { name: /Play chapter/ })).toHaveCount(5);
 		await expect(page.getByText('Should we pursue, partner, acquire or novate, reshape, or stop?')).toBeVisible();
 		await expect(page.getByText('Sole-source eligible does not mean automatic award.')).toBeVisible();
+		await expect(page.getByRole('heading', { name: 'Take the Operating Tools Into a Live Opportunity' })).toBeVisible();
+		await expect(page.getByRole('link', { name: 'Download PDF →' })).toHaveAttribute(
+			'href',
+			'/files/courses/sbir-phase-iii/conversion-playbook.pdf',
+		);
+		await expect(page.getByRole('link', { name: 'Download CSV →' })).toHaveCount(2);
 		await expect(page.locator('video#course-video source[type="video/mp4"]')).toHaveAttribute(
 			'src',
 			'/media/courses/sbir-phase-iii/course.mp4',
@@ -31,6 +37,9 @@ test.describe('SBIR Phase III course release', () => {
 			'/files/courses/sbir-phase-iii/transcript.md',
 			'/files/courses/sbir-phase-iii/transcript.txt',
 			'/files/courses/sbir-phase-iii/source-notes.md',
+			'/files/courses/sbir-phase-iii/conversion-playbook.pdf',
+			'/files/courses/sbir-phase-iii/candidate-register.csv',
+			'/files/courses/sbir-phase-iii/lineage-crosswalk.csv',
 			'/media/courses/sbir-phase-iii/course.vtt',
 		]) {
 			const response = await request.get(`${BASE}${path}`);
@@ -38,10 +47,14 @@ test.describe('SBIR Phase III course release', () => {
 		}
 
 		const transcript = await (await request.get(`${BASE}/files/courses/sbir-phase-iii/transcript.json`)).json();
+		const agent = await (await request.get(`${BASE}/courses/sbir-phase-iii/agent.json`)).json();
 		expect(transcript.slug).toBe('sbir-phase-iii');
 		expect(transcript.chapters).toHaveLength(5);
 		expect(transcript.scenes).toHaveLength(23);
-		expect(transcript.full_text).toContain('sole-source eligibility from an automatic entitlement to award');
+		expect(transcript.full_text).toContain('The most dangerous shorthand is automatic sole source');
+		expect(transcript.full_text).toContain('Sell the mission path, not the shortcut');
+		expect(transcript.full_text).toContain('Give the contracting team a decision-ready package');
+		expect(agent.course.resources.work_products).toHaveLength(3);
 
 		const video = await request.head(`${BASE}/media/courses/sbir-phase-iii/course.mp4`);
 		expect(video.ok()).toBeTruthy();

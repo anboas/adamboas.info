@@ -40,6 +40,12 @@ export function serializeCourse(course: CourseRecord) {
 					transcript_markdown: assetUrl(course.resources.transcriptMarkdownPath),
 					transcript_json: assetUrl(course.resources.transcriptJsonPath),
 					source_notes: assetUrl(course.resources.sourceNotesPath),
+					work_products: (course.resources.workProducts ?? []).map((product) => ({
+						title: product.title,
+						description: product.description,
+						format: product.format,
+						url: absoluteUrl(product.path),
+					})),
 				}
 			: null,
 		source_posture: {

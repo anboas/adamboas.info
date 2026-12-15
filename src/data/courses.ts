@@ -64,6 +64,14 @@ export interface CourseResources {
 	transcriptMarkdownPath: string;
 	transcriptJsonPath: string;
 	sourceNotesPath: string;
+	workProducts?: CourseWorkProduct[];
+}
+
+export interface CourseWorkProduct {
+	title: string;
+	description: string;
+	format: string;
+	path: string;
 }
 
 export const courseFunctions: CourseFunction[] = [
@@ -934,23 +942,23 @@ export const courses: CourseRecord[] = [
 		title: 'SBIR Phase III: Qualify, Shape, and Close',
 		availability: 'available',
 		summary:
-			'Decide whether a customer requirement has a defensible SBIR or STTR Phase III path, then build the lineage, buyer, funding, and contracting package needed to execute it.',
+			'Move existing and emerging customer work toward a defensible SBIR or STTR Phase III award by proving lineage, creating government pull, choosing the route, and equipping the contracting team.',
 		decision: 'Should we pursue, partner, acquire or novate, reshape, or stop?',
 		workProduct:
 			'A Phase III qualification decision and minimum contracting decision package with lineage, parties, funds, buyer, scope, risk, and owners.',
 		entry:
 			'No prerequisite; designed for business development, capture, solution, account, partner, and growth leaders.',
 		lessons: [
-			'Recognize the strategic value and limits of Phase III',
-			'Test authority, eligibility, and technical lineage',
-			'Map the mission owner, buyer, funder, holder, rights, and execution parties',
-			'Build the minimum awardable decision package',
-			'Choose pursue, partner, acquire or novate, reshape, or stop',
-			'Activate a 30-60-90 day Phase III growth system',
+			'Mine live customer work before the requirement reaches the street',
+			'Test authority, eligibility, technical lineage, rights, and control',
+			'Assemble the mission owner, funder, buyer, counsel, holder, and executor',
+			'Choose the direct, assisted, prime, subcontract, transaction, or competitive route',
+			'Give contracting a nine-artifact decision package',
+			'Sell the mission path, handle objections, and run a 30-day proof sprint',
 		],
 		storyTitle: 'The Requirement Was Headed to the Street',
-		duration: '23:46',
-		durationSeconds: 1425.867,
+		duration: '24:18',
+		durationSeconds: 1457.733,
 		sceneCount: 23,
 		publicPath: '/courses/sbir-phase-iii/',
 		publishedAt: '2026-12-14',
@@ -966,29 +974,32 @@ export const courses: CourseRecord[] = [
 				index: 2,
 				title: 'Authority, eligibility, and lineage',
 				detail: 'Separate statutory authority from entitlement and prove the technical and organizational chain.',
-				startSeconds: 244.9,
-				startTime: '04:04',
+				startSeconds: 250.667,
+				startTime: '04:10',
 			},
 			{
 				index: 3,
-				title: 'Build an awardable path',
-				detail: 'Connect the requirement, funds, buyer, holder, rights, scope, pricing, and contracting record.',
-				startSeconds: 616.2,
-				startTime: '10:16',
+				title: 'Build the government buying coalition',
+				detail:
+					'Connect the mission owner, funds, buyer, counsel, holder, rights, route, pricing, and delivery record.',
+				startSeconds: 621.967,
+				startTime: '10:21',
 			},
 			{
 				index: 4,
-				title: 'Apply the BD play',
-				detail: 'Qualify opportunities, choose the operating route, and create owned next actions.',
-				startSeconds: 973.033,
-				startTime: '16:13',
+				title: 'Convert pipeline into an awardable path',
+				detail:
+					'Mine customer work, qualify the opportunity, choose the operating route, and create government pull.',
+				startSeconds: 990.4,
+				startTime: '16:30',
 			},
 			{
 				index: 5,
-				title: 'Applied capstone',
-				detail: 'Make a defensible Phase III decision for a requirement headed toward the open market.',
-				startSeconds: 1206.267,
-				startTime: '20:06',
+				title: 'Applied conversion capstone',
+				detail:
+					'Make a defensible decision and run a 30-day proof sprint before the open-market path hardens.',
+				startSeconds: 1235.4,
+				startTime: '20:35',
 			},
 		],
 		stories: [
@@ -1008,7 +1019,7 @@ export const courses: CourseRecord[] = [
 		principles: [
 			'Sole-source eligible does not mean automatic award.',
 			'Technical lineage and the buying path must both be real.',
-			'Marketplaces and vendor claims are leads, not authorities.',
+			'Sell the mission path and decision record, not a contracting shortcut.',
 		],
 		resources: {
 			videoPath: '/media/courses/sbir-phase-iii/course.mp4',
@@ -1018,6 +1029,27 @@ export const courses: CourseRecord[] = [
 			transcriptMarkdownPath: '/files/courses/sbir-phase-iii/transcript.md',
 			transcriptJsonPath: '/files/courses/sbir-phase-iii/transcript.json',
 			sourceNotesPath: '/files/courses/sbir-phase-iii/source-notes.md',
+			workProducts: [
+				{
+					title: 'Phase III conversion playbook',
+					description:
+						'Five-page field guide covering qualification, lineage, routes, government selling, contracting artifacts, objections, and the proof sprint.',
+					format: 'PDF',
+					path: '/files/courses/sbir-phase-iii/conversion-playbook.pdf',
+				},
+				{
+					title: 'Candidate register',
+					description: 'Editable opportunity register with scoring, hard stops, route, evidence actions, owners, and decision.',
+					format: 'CSV',
+					path: '/files/courses/sbir-phase-iii/candidate-register.csv',
+				},
+				{
+					title: 'Lineage crosswalk',
+					description: 'Editable element-by-element template for mapping proposed scope to the prior SBIR/STTR record.',
+					format: 'CSV',
+					path: '/files/courses/sbir-phase-iii/lineage-crosswalk.csv',
+				},
+			],
 		},
 	},
 	{

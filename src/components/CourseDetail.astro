@@ -194,6 +194,37 @@ const agentPath = `/courses/${course.slug}/agent.json`;
 		</ul>
 	</section>
 
+	{
+		course.resources.workProducts && course.resources.workProducts.length > 0 && (
+			<section class="mt-5 card p-6" aria-labelledby="work-products-title">
+				<p class="course-kicker">Field work products</p>
+				<h2 id="work-products-title" class="mt-2 text-2xl font-semibold text-slate-50">
+					Take the Operating Tools Into a Live Opportunity
+				</h2>
+				<p class="mt-3 max-w-4xl text-sm leading-relaxed text-slate-400">
+					Use the playbook during the first qualification review, then carry the candidate register and lineage
+					crosswalk through the proof sprint and contracting intake.
+				</p>
+				<ul class="mt-5 grid gap-3 lg:grid-cols-3">
+					{course.resources.workProducts.map((product) => (
+						<li class="story-card flex h-full flex-col">
+							<p class="story-status">{product.format}</p>
+							<h3 class="mt-2 text-base font-semibold text-slate-50">{product.title}</h3>
+							<p class="mt-2 flex-1 text-sm leading-relaxed text-slate-400">{product.description}</p>
+							<a
+								class="mt-4 inline-flex text-sm font-semibold text-cyan-300 hover:text-cyan-200"
+								href={withBase(product.path)}
+								download
+							>
+								Download {product.format} →
+							</a>
+						</li>
+					))}
+				</ul>
+			</section>
+		)
+	}
+
 	<section class="mt-5 grid gap-5 lg:grid-cols-2">
 		<div class="card p-6">
 			<p class="course-kicker">Agent-ready course data</p>
