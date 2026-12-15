@@ -1,0 +1,46 @@
+{
+  "id": "sam-3bbdefa01f3a4d2ead2c7f6ed9950bb4",
+  "title": "M1LZ--Assisted Parking Services | San Francisco Health Care System",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=3bbdefa01f3a4d2ead2c7f6ed9950bb4",
+  "opportunity_url": "https://sam.gov/opp/3bbdefa01f3a4d2ead2c7f6ed9950bb4/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/3bbdefa01f3a4d2ead2c7f6ed9950bb4/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "3bbdefa01f3a4d2ead2c7f6ed9950bb4",
+  "notice_type_code": "s",
+  "notice_type": "Special Notice",
+  "engagement_kinds": [
+    "Special Notice"
+  ],
+  "solicitation_number": "36C26126Q0354",
+  "agency_path": "VETERANS AFFAIRS, DEPARTMENT OF.VETERANS AFFAIRS, DEPARTMENT OF.261-NETWORK CONTRACT OFFICE 21 (36C261)",
+  "posted_date": "2026-02-26",
+  "response_deadline": "2026-03-03",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Special Notice"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=3bbdefa01f3a4d2ead2c7f6ed9950bb4",
+  "detail_text": "The Department of Veterans Affairs Medical Center (VA), San Francisco, has a requirement for assisted parking services to alleviate parking problems. Based on current operations, it is estimated that the Contractor will be required to park and/or provide assistance in parking of approximately 500-700 cars per day.",
+  "detail_text_length": 315,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/5e03f38b14754c56ac0971f10ee07729/download"
+  ],
+  "resource_count": 1,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/5e03f38b14754c56ac0971f10ee07729/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/3e929c8fb64c1d2014a2f19728c379de83f262875f571be3f0cb677719f427cd.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/3e929c8fb64c1d2014a2f19728c379de83f262875f571be3f0cb677719f427cd.pdf",
+      "file_id": "5e03f38b14754c56ac0971f10ee07729",
+      "file_name": "36C26126Q0354+0001+Amendment+-Assisted+Parking-SFHCS.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 207556,
+      "sha256": "3e929c8fb64c1d2014a2f19728c379de83f262875f571be3f0cb677719f427cd"
+    }
+  ],
+  "_mirror_hash": "4cd7fafb04a09ca9456711e362d31bf8e51b544d149f844ae7d9de5311317648",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.442567+00:00"
+}

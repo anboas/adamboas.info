@@ -1,0 +1,68 @@
+{
+  "id": "sam-3705fafe86904728b0179bcbd0675a52",
+  "title": "Rockwell TechConnect Support Agreement Renewal",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=3705fafe86904728b0179bcbd0675a52",
+  "opportunity_url": "https://sam.gov/opp/3705fafe86904728b0179bcbd0675a52/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/3705fafe86904728b0179bcbd0675a52/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "3705fafe86904728b0179bcbd0675a52",
+  "notice_type_code": "s",
+  "notice_type": "Special Notice",
+  "engagement_kinds": [
+    "Special Notice"
+  ],
+  "solicitation_number": "80NSSC26926463Q",
+  "agency_path": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
+  "posted_date": "2026-02-26",
+  "response_deadline": "2026-03-03",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Special Notice"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=3705fafe86904728b0179bcbd0675a52",
+  "detail_text": "** THIS IS A SOLE SOURCE REQUIREMENT ** for Rockwell TechConnect Support Agreement Renewal",
+  "detail_text_length": 90,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/0358777dce8b4a1f8912d35863252726/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/89c34ddc7e2d4534a8b4ed62f9f7f6a7/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/b2e5882198c946a8afcc9c5016f4eed9/download"
+  ],
+  "resource_count": 3,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/0358777dce8b4a1f8912d35863252726/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/40e8de4e99ed7c33d78138e5075772b5d121af0d3569a2dcd0f7210ddfcb958f.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/40e8de4e99ed7c33d78138e5075772b5d121af0d3569a2dcd0f7210ddfcb958f.pdf",
+      "file_id": "0358777dce8b4a1f8912d35863252726",
+      "file_name": "SATPC0040492+Tab+04+4+SOW..pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 146923,
+      "sha256": "40e8de4e99ed7c33d78138e5075772b5d121af0d3569a2dcd0f7210ddfcb958f"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/89c34ddc7e2d4534a8b4ed62f9f7f6a7/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/3ce9a662eafeb3fe9fe7c523b2eb86ae204ce5081239afdbea14f58b3ed95c51.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/3ce9a662eafeb3fe9fe7c523b2eb86ae204ce5081239afdbea14f58b3ed95c51.pdf",
+      "file_id": "89c34ddc7e2d4534a8b4ed62f9f7f6a7",
+      "file_name": "SATPC0040492+Tab+06+RDSS..pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 161263,
+      "sha256": "3ce9a662eafeb3fe9fe7c523b2eb86ae204ce5081239afdbea14f58b3ed95c51"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/b2e5882198c946a8afcc9c5016f4eed9/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/7d8c866d6f2ed7b7bc2e6b4cd96c72149c945d6f057b7b0cfbc996012619d53b.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/7d8c866d6f2ed7b7bc2e6b4cd96c72149c945d6f057b7b0cfbc996012619d53b.pdf",
+      "file_id": "b2e5882198c946a8afcc9c5016f4eed9",
+      "file_name": "SATPC0040492+Tab+07+Capability+Statement.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 110291,
+      "sha256": "7d8c866d6f2ed7b7bc2e6b4cd96c72149c945d6f057b7b0cfbc996012619d53b"
+    }
+  ],
+  "_mirror_hash": "ad902523c7fcd49912f394b7b79cab733e2c497ad765c3ade04e3496f279a42e",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.446052+00:00"
+}

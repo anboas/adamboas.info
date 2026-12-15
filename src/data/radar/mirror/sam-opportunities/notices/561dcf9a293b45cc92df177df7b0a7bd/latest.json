@@ -1,0 +1,57 @@
+{
+  "id": "sam-561dcf9a293b45cc92df177df7b0a7bd",
+  "title": "C-17 Data Recorder",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=561dcf9a293b45cc92df177df7b0a7bd",
+  "opportunity_url": "https://sam.gov/opp/561dcf9a293b45cc92df177df7b0a7bd/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/561dcf9a293b45cc92df177df7b0a7bd/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "561dcf9a293b45cc92df177df7b0a7bd",
+  "notice_type_code": "s",
+  "notice_type": "Special Notice",
+  "engagement_kinds": [
+    "Special Notice"
+  ],
+  "solicitation_number": "FA8526-26-R-B007",
+  "agency_path": "DEPT OF DEFENSE.DEPT OF THE AIR FORCE.AIR FORCE MATERIEL COMMAND.AIR FORCE LIFE CYCLE MANAGEMENT CENTER.MOBILITY AIRCRAFT.FA8526  AFLCMC WLMKA",
+  "posted_date": "2026-04-16",
+  "response_deadline": "2026-05-01",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Special Notice"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=561dcf9a293b45cc92df177df7b0a7bd",
+  "detail_text": "***4/16/2026*** All Interested Contractors – Due to the Revolutionary FAR Overhaul (RFO), Source Selection procedures are a quickly changing policy landscape. Based upon the FY26 NDAA, Commercial Solution Opening (CSO) use is expanded beyond “innovate” solutions to all commercial products. It is anticipated that this change will be codified into U.S. Code § 3458 on 6/30/2026. However, there is no set date regarding when the DoD regulations will reflect this change; therefore, the team plans to submit a Class Deviation for approval to deviate from the regulations as soon as the U.S. Code is updated. Approval of the Class Deviation cannot be guaranteed; however, again the team will attempt to obtain this approval. If successful, the draft RFP will be revised in order to align more with a CSO likely limiting proposal requirements from what is currently required on the Draft RFP. Furthermore, if approved, a CSO would likely result in a FAR based contract with a clause set similar to the currently released Draft RFP. With that said, if the approval is obtained, the draft RFP will be revised accordingly as soon as possible after approval. ***3/20/2026 Attachment added for vendor Q&A's. This document is a draft Request for Proposal, and we welcome your input. Please submit your written comments and questions regarding the requirements and evaluation criteria to the contacts provided. We will publish all questions and their corresponding answers. If your submission contains proprietary information, please ensure it is clearly marked as such. This effort will be a Small Business Set Aside. To receive the list of attachments for this draft Request for Proposal document, please email the contacts provided. The C-17 System Program Office (SPO) has a requirement for a system that can capture all data that is present across all data buses and fuel quantity computers of the C-17 aircraft. The Database Recording System (DBRS) effort (AF 1067, AMC 19-158) would retrofit the United States Air Force (USAF) C-17 fleet with Line Replaceable Units (LRU) to record the data bus traffic on the C-17 bus network. This comprehensive aircraft data collection system will record, transfer and retain all databus traffic on the C-17. As part of this effort, the hardware first needs to be procured. Once the hardware is procured, installs will be accomplished in the field as the LRU will connect to a wiring harness permanently installed on the aircraft. At this time, national stock numbers (NSN) and part numbers are unknown as this effort will be competitively sourced. The procurement strategy would be to purchase the LRU and spares for all 222 of the USAF C-17 fleet. Twelve testing articles for Boeing Avionics Integration Support Facility (AISF) and USAF flight tests (7 LRUs and 5 spares) will also be procured to support integration. Three kits and one spare will be procured by the North Atlantic Treaty Organization (NATO) Airlift Management Program (NAMP) to support its fleet. The total number of LRUs will be 257 (222 for the USAF C-17 fleet, 5 Boeing AISF, 3 NAMP, and 27 spares).",
+  "detail_text_length": 3104,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/0ee5aa8cc7fa4e1dac72a85923493de4/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/43b1d22f92454e2fbc2e0e2fe62bd95e/download"
+  ],
+  "resource_count": 2,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/0ee5aa8cc7fa4e1dac72a85923493de4/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/ff29e5da7dc70ec4816ecdb83b58352f7798e7610a728539e6151451f11925aa.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/ff29e5da7dc70ec4816ecdb83b58352f7798e7610a728539e6151451f11925aa.pdf",
+      "file_id": "0ee5aa8cc7fa4e1dac72a85923493de4",
+      "file_name": "Solicitation+-+FA852626RB007+Draft.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 760592,
+      "sha256": "ff29e5da7dc70ec4816ecdb83b58352f7798e7610a728539e6151451f11925aa"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/43b1d22f92454e2fbc2e0e2fe62bd95e/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/8f0ff7a5a6444a870d16bc8c3245a9342947b80d418b060dad6227bc26415f60.docx",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/8f0ff7a5a6444a870d16bc8c3245a9342947b80d418b060dad6227bc26415f60.docx",
+      "file_id": "43b1d22f92454e2fbc2e0e2fe62bd95e",
+      "file_name": "Draft+DBRS+RFP+Vendor+Questions+Final.docx",
+      "content_type": "application/octet-stream",
+      "size_bytes": 89922,
+      "sha256": "8f0ff7a5a6444a870d16bc8c3245a9342947b80d418b060dad6227bc26415f60"
+    }
+  ],
+  "_mirror_hash": "abb24d83f71a335287db5988ad56c50378b0df82268708f33db663d909dddd17",
+  "_mirror_run_id": "20260418T134431Z",
+  "_mirror_recorded_at": "2026-04-18T13:51:35.398359+00:00"
+}

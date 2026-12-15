@@ -1,0 +1,18 @@
+{
+  "artifacts": {
+    "html": {
+      "path": "build/acp-ra/paper.html",
+      "sha256": "8199ba37f68c0a7593bbb8232336a1042dea0224c5b993832ff76a6ef11197a1"
+    },
+    "pdf": {
+      "path": "build/acp-ra/paper.pdf",
+      "sha256": "477e2cbad267dfc919779befc2c72fedfd72ab72ab0260601185375b92d0c532"
+    }
+  },
+  "kind": "paper",
+  "slug": "acp-ra",
+  "source": {
+    "repo": "anboas/Whitepaper",
+    "sha": "ba7af89733162c9235f0fa07bc52641e679ea3af"
+  }
+}

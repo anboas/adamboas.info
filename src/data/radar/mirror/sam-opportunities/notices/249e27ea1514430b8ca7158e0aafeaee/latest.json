@@ -1,0 +1,57 @@
+{
+  "id": "sam-249e27ea1514430b8ca7158e0aafeaee",
+  "title": "Range Operations Voice Communication",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=249e27ea1514430b8ca7158e0aafeaee",
+  "opportunity_url": "https://sam.gov/opp/249e27ea1514430b8ca7158e0aafeaee/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/249e27ea1514430b8ca7158e0aafeaee/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "249e27ea1514430b8ca7158e0aafeaee",
+  "notice_type_code": "r",
+  "notice_type": "Sources Sought",
+  "engagement_kinds": [
+    "Sources Sought"
+  ],
+  "solicitation_number": "FA252126QB057",
+  "agency_path": "DEPT OF DEFENSE.DEPT OF THE AIR FORCE.SPACE SYSTEMS COMMAND.FA2521  45 CONS PK",
+  "posted_date": "2026-02-26",
+  "response_deadline": "2026-03-05",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Sources Sought"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=249e27ea1514430b8ca7158e0aafeaee",
+  "detail_text": "Please see attached documents for requirement details.",
+  "detail_text_length": 54,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/1a68530488754a658c4430826966d75c/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/9518a65ba069417aba5c18714b01e338/download"
+  ],
+  "resource_count": 2,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/1a68530488754a658c4430826966d75c/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/6143982e1693c11b4a65117c7b176b33ee4cd74b1d62ea3b76b35a71796a4440.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/6143982e1693c11b4a65117c7b176b33ee4cd74b1d62ea3b76b35a71796a4440.pdf",
+      "file_id": "1a68530488754a658c4430826966d75c",
+      "file_name": "26QB057+RangeOps+Voice+SOO.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 175347,
+      "sha256": "6143982e1693c11b4a65117c7b176b33ee4cd74b1d62ea3b76b35a71796a4440"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/9518a65ba069417aba5c18714b01e338/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/834f7b91a181cc70e62b523950911a472d2419e54c420905bef8d3590cbaadf2.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/834f7b91a181cc70e62b523950911a472d2419e54c420905bef8d3590cbaadf2.pdf",
+      "file_id": "9518a65ba069417aba5c18714b01e338",
+      "file_name": "26QB057+Sources+Sought.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 121696,
+      "sha256": "834f7b91a181cc70e62b523950911a472d2419e54c420905bef8d3590cbaadf2"
+    }
+  ],
+  "_mirror_hash": "6442af111f6c802c3335188b632ced209b5c4650fc10bd26c1131038e0e667a2",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.474980+00:00"
+}

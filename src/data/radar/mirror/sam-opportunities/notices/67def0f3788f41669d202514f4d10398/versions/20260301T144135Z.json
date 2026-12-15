@@ -1,0 +1,68 @@
+{
+  "id": "sam-67def0f3788f41669d202514f4d10398",
+  "title": "National Cemetery Administration - Office Furniture Purchase, Deliver, Installation - Black Hills National Cemetery",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=67def0f3788f41669d202514f4d10398",
+  "opportunity_url": "https://sam.gov/opp/67def0f3788f41669d202514f4d10398/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/67def0f3788f41669d202514f4d10398/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "67def0f3788f41669d202514f4d10398",
+  "notice_type_code": "s",
+  "notice_type": "Special Notice",
+  "engagement_kinds": [
+    "Special Notice"
+  ],
+  "solicitation_number": "36C786Q50015_0003",
+  "agency_path": "VETERANS AFFAIRS, DEPARTMENT OF.VETERANS AFFAIRS, DEPARTMENT OF.NATIONAL CEMETERY ADMIN (36C786)",
+  "posted_date": "2026-02-26",
+  "response_deadline": "2026-03-10",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Special Notice"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=67def0f3788f41669d202514f4d10398",
+  "detail_text": "The purpose of this amendment for office furniture purchase/deliver/installation at the Black Hills National Cemetery is to: Add floor plans, extend solicitation to 10 Mar 2026 @ 10am CST, and amendment for Q&A will beforthcoming.",
+  "detail_text_length": 230,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/400fb5a7b49d472bbde4077fd2a5fc4c/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/b4262d90eda14609909d9b1c628cd575/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/c43b6b725fcf4c5e9a9cca2b8410a03e/download"
+  ],
+  "resource_count": 3,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/400fb5a7b49d472bbde4077fd2a5fc4c/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/5bbc8f800109becb66647dd3c5feae1ec45bc2ea86c3ee99ce2cffb40be96d20.docx",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/5bbc8f800109becb66647dd3c5feae1ec45bc2ea86c3ee99ce2cffb40be96d20.docx",
+      "file_id": "400fb5a7b49d472bbde4077fd2a5fc4c",
+      "file_name": "Floor+Plan+-+Maintenance+Building.docx",
+      "content_type": "application/octet-stream",
+      "size_bytes": 185987,
+      "sha256": "5bbc8f800109becb66647dd3c5feae1ec45bc2ea86c3ee99ce2cffb40be96d20"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/b4262d90eda14609909d9b1c628cd575/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/fc6943d34d7d684785006d03d9337b0b277e9c6908a19bbb6753fd9494d42ac2.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/fc6943d34d7d684785006d03d9337b0b277e9c6908a19bbb6753fd9494d42ac2.pdf",
+      "file_id": "b4262d90eda14609909d9b1c628cd575",
+      "file_name": "36C78626Q50015+0003+Furniture+Black+Hills+NC.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 66086,
+      "sha256": "fc6943d34d7d684785006d03d9337b0b277e9c6908a19bbb6753fd9494d42ac2"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/c43b6b725fcf4c5e9a9cca2b8410a03e/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/7c3da9842c948a41c81543dbc90443459f4bb85f5dad3d3747faadd01c45c30d.docx",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/7c3da9842c948a41c81543dbc90443459f4bb85f5dad3d3747faadd01c45c30d.docx",
+      "file_id": "c43b6b725fcf4c5e9a9cca2b8410a03e",
+      "file_name": "Floor+Plan+-+Administrative+Building.docx",
+      "content_type": "application/octet-stream",
+      "size_bytes": 216829,
+      "sha256": "7c3da9842c948a41c81543dbc90443459f4bb85f5dad3d3747faadd01c45c30d"
+    }
+  ],
+  "_mirror_hash": "46137bc7fc54a2da0a7c4d88b5efaf064bb8c825e827b25eeafda82531e757f2",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.524102+00:00"
+}

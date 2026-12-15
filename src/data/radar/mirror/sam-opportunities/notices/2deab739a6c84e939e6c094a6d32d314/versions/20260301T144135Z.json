@@ -1,0 +1,68 @@
+{
+  "id": "sam-2deab739a6c84e939e6c094a6d32d314",
+  "title": "AF CyberWorx Commercial Solutions Opening (CSO)",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=2deab739a6c84e939e6c094a6d32d314",
+  "opportunity_url": "https://sam.gov/opp/2deab739a6c84e939e6c094a6d32d314/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/2deab739a6c84e939e6c094a6d32d314/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "2deab739a6c84e939e6c094a6d32d314",
+  "notice_type_code": "s",
+  "notice_type": "Special Notice",
+  "engagement_kinds": [
+    "Special Notice"
+  ],
+  "solicitation_number": "FA7000-23-S-C001",
+  "agency_path": "DEPT OF DEFENSE.DEPT OF THE AIR FORCE.U.S. AIR FORCE ACADEMY.FA7000  10 CONS LGC",
+  "posted_date": "2026-02-27",
+  "response_deadline": "2028-08-09",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Special Notice"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=2deab739a6c84e939e6c094a6d32d314",
+  "detail_text": "***Focused Area of Interest: Cisco Global Enterprise Modernization Software and Support (GEMSS)*** As of 27 Feb 2026, para. 1.4.2 in the Focused Period of Interest Cisco GEMSS document was updated to say \"DoD ESI Cisco certifier reseller/Federally Authorized Reseller\". No other changes were made. For the period of 24 February 2026 to 3 March 2026 11:59 PM (MST) Air Force CyberWorx has a focused interest in exploring solutions that can support the Deparment of the Air Force’s (DAF’s) requirement for continued SmartNet Total Care (SNTC), Software Support Services (SWSS) and DNA Advantage software service capabilities. The DAF requires capabilities similar to, or exceeding enterprise services provided in the current Cisco GEMSS Enterprise Agreement (EA) to support Cisco branded assets. The Cisco GEMSS EA consists of the services provided to support (SNTC), (SWSS) and DNA Advantage software service coverage of Cisco equipment to include: routers, switches, and wireless technologies as well as other devices procured in the future. Please see attached Focused Area of Interest and attached Brand Name J&A for additional information. Continously Open Interest Period AF CyberWorx is interested in capturing innovative, commercial technologies and services that accelerate attainment of critical defense capabilities. This Commercial Solutions Opening (CSO) is a competitive solicitation issued in accordance with DFARS 212.70. AF CyberWorx is soliciting solution briefs in response to Areas of Interest (AoI) listed in attachment 8 of the CSO. Please see attached CSO FA7000-23-S-C001 for more details.",
+  "detail_text_length": 1611,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/692d545a6f9046cc92f786e8a602cc3e/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/c76030d0aa18427da5d5e436f53dae5a/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/f2088c2500144a76b2ce3969bbec7bc0/download"
+  ],
+  "resource_count": 3,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/692d545a6f9046cc92f786e8a602cc3e/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/a3bb114dcaf92bf29c48bed5b378031a74254a6ec8713ec49e4a0b04e29d090c.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/a3bb114dcaf92bf29c48bed5b378031a74254a6ec8713ec49e4a0b04e29d090c.pdf",
+      "file_id": "692d545a6f9046cc92f786e8a602cc3e",
+      "file_name": "FA7000-23-S-C001_Amendment+0003.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 311195,
+      "sha256": "a3bb114dcaf92bf29c48bed5b378031a74254a6ec8713ec49e4a0b04e29d090c"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/c76030d0aa18427da5d5e436f53dae5a/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/cc07846d1a70f02c023d59505793e435d1793d3c691efc7cd4e2942296c3521c.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/cc07846d1a70f02c023d59505793e435d1793d3c691efc7cd4e2942296c3521c.pdf",
+      "file_id": "c76030d0aa18427da5d5e436f53dae5a",
+      "file_name": "GEMSS_+Brand+Name+Justification_and_Approval_Redacted.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 3882409,
+      "sha256": "cc07846d1a70f02c023d59505793e435d1793d3c691efc7cd4e2942296c3521c"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/f2088c2500144a76b2ce3969bbec7bc0/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/4d8c0ba172f56bf9ab9b5e3d4a574bfddd8ec3ba514a877d4a2bc992df082956.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/4d8c0ba172f56bf9ab9b5e3d4a574bfddd8ec3ba514a877d4a2bc992df082956.pdf",
+      "file_id": "f2088c2500144a76b2ce3969bbec7bc0",
+      "file_name": "Focused_Period_of_Interest_Cisco_GEMSS_EA_v1.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 166542,
+      "sha256": "4d8c0ba172f56bf9ab9b5e3d4a574bfddd8ec3ba514a877d4a2bc992df082956"
+    }
+  ],
+  "_mirror_hash": "a03047824362a3d715b9b2ae288ee634fe26c6bc6b3c80ace2fd5076547cf5ef",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.653087+00:00"
+}

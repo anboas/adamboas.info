@@ -1,0 +1,46 @@
+{
+  "id": "sam-fe5f56a37b83409b8da1c8461f80bd1b",
+  "title": "Fort Campbell - Aircraft Maintenance Hangar",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=fe5f56a37b83409b8da1c8461f80bd1b",
+  "opportunity_url": "https://sam.gov/opp/fe5f56a37b83409b8da1c8461f80bd1b/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/fe5f56a37b83409b8da1c8461f80bd1b/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "fe5f56a37b83409b8da1c8461f80bd1b",
+  "notice_type_code": "r",
+  "notice_type": "Sources Sought",
+  "engagement_kinds": [
+    "Sources Sought"
+  ],
+  "solicitation_number": "W912QR-26-HANGER-FCKY",
+  "agency_path": "DEPT OF DEFENSE.DEPT OF THE ARMY.US ARMY CORPS OF ENGINEERS.ENGINEER DIVISION GREAT LAKES AND OHIO.ENDIST LOUISVILLE.W072 ENDIST LOUISVILLE",
+  "posted_date": "2026-02-27",
+  "response_deadline": "2026-03-13",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Sources Sought"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=fe5f56a37b83409b8da1c8461f80bd1b",
+  "detail_text": "This is a market survey being conducted to identify interested and capable firms for the design of a new Aircraft Maintenance Hangar at Fort Campbell, KY. The Government is seeking to determine the availability of qualified Small Businesses, certified HUBZone, 8A, Woman-Owned Small Businesses, and Service-Disabled Veteran-Owned Small Businesses, as well as Large Businesses, to inform potential future set-asides for this project. Project Description The project requires Architect-Engineer (A-E) services for the design of a 150,000 SF Modified Standard Design Medium TOE-RW Aircraft Maintenance Hangar. The facility will include integrated aviation maintenance operations, maintenance support, company operations, flight planning, flight operations, covered storage, a wash rack building, and wash aprons. Supporting facilities include, but are not limited to, an aircraft parking apron with connection to the existing Destiny Ramp, site development, utilities and connections, exterior lighting, paving, POV parking, walkways, storm drainage, landscaping, and signage. The scope also includes comprehensive building and furnishings related to interior design services. The facility must be designed in accordance with all applicable UFCs and standard designs. The Government intends to award a Single Award Task Order Contract (SATOC) for the design portion of this Design-Bid-Build (DBB) project, with an anticipated total capacity of $40 million.",
+  "detail_text_length": 1453,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/152bc05c85654f178121e75fa8bc8e30/download"
+  ],
+  "resource_count": 1,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/152bc05c85654f178121e75fa8bc8e30/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/79a00a6fa900d234e06bab00fd64432cd591061e96a237f32e3108208426d5de.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/79a00a6fa900d234e06bab00fd64432cd591061e96a237f32e3108208426d5de.pdf",
+      "file_id": "152bc05c85654f178121e75fa8bc8e30",
+      "file_name": "AE+Market+Survey+-+FCKY+Hangar+2.25.26+V2.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 176787,
+      "sha256": "79a00a6fa900d234e06bab00fd64432cd591061e96a237f32e3108208426d5de"
+    }
+  ],
+  "_mirror_hash": "2a99947040a03d05f8f21c464e661d91a0a7d32d988d9efe87da8e9e4bd398d9",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.572638+00:00"
+}

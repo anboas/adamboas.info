@@ -1,0 +1,46 @@
+{
+  "id": "sam-35d5996fed4042419718f601301c0019",
+  "title": "Motor, Direct Current, 6105-005258559",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=35d5996fed4042419718f601301c0019",
+  "opportunity_url": "https://sam.gov/opp/35d5996fed4042419718f601301c0019/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/35d5996fed4042419718f601301c0019/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "35d5996fed4042419718f601301c0019",
+  "notice_type_code": "r",
+  "notice_type": "Sources Sought",
+  "engagement_kinds": [
+    "Sources Sought"
+  ],
+  "solicitation_number": "PR_7015234561",
+  "agency_path": "DEPT OF DEFENSE.DEFENSE LOGISTICS AGENCY.DLA MARITIME.DLA MARITIME COLUMBUS.DLA LAND AND MARITIME",
+  "posted_date": "2026-02-27",
+  "response_deadline": "2026-03-13",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Sources Sought"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=35d5996fed4042419718f601301c0019",
+  "detail_text": "This notice was posted to identify sources that can manufacture NSN 6105-005258559 and are interested in quoting a solicitation. This notice was posted for the purpose of market research only and is not a Request for Proposal (RFP) . Please review the NSN below and provide any sources that may be able to manufacture the item. The sources that are currently approved to manufacture this Motor, Direct Current are listed below. If you are interested in this requirement, please complete the attached Market Research Questionnaire. All information should be submitted to the Contract Specialist, Benjamin Breidigan, at Benjamin.breidigan@dla.mil no later than 13 Mar 2026. The approved sources and part numbers are listed below: NSN: 6105-005258559 Description: Motor, Direct Current Approved Source and Part Number: Skurka (CAGE 95270) P/N B946CG587 AMC: 3 AMSC: C No data is available. An alternate offeror is required to provide a complete data package including data for the approved and alternate part for evaluation.",
+  "detail_text_length": 1021,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/135993727971440ca6899e7163d0e12e/download"
+  ],
+  "resource_count": 1,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/135993727971440ca6899e7163d0e12e/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/bec29ae43aaa469f705122cc2acd3837801983f215be5801f5a37edc0261a1f8.docx",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/bec29ae43aaa469f705122cc2acd3837801983f215be5801f5a37edc0261a1f8.docx",
+      "file_id": "135993727971440ca6899e7163d0e12e",
+      "file_name": "Market_Research_Questionnaire-Survey_Template.docx",
+      "content_type": "application/octet-stream",
+      "size_bytes": 73691,
+      "sha256": "bec29ae43aaa469f705122cc2acd3837801983f215be5801f5a37edc0261a1f8"
+    }
+  ],
+  "_mirror_hash": "253a6bbd44ead56b4e43795f86732b44b2b4ac67b6a186efaf369d72463eb935",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.574476+00:00"
+}

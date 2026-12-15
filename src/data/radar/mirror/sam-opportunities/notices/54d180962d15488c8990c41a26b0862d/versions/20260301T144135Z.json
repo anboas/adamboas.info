@@ -1,0 +1,58 @@
+{
+  "id": "sam-54d180962d15488c8990c41a26b0862d",
+  "title": "BASE TELECOMMUNICATIONS SERVICES- NAS FALLON",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=54d180962d15488c8990c41a26b0862d",
+  "opportunity_url": "https://sam.gov/opp/54d180962d15488c8990c41a26b0862d/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/54d180962d15488c8990c41a26b0862d/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "54d180962d15488c8990c41a26b0862d",
+  "notice_type_code": "s",
+  "notice_type": "Special Notice",
+  "engagement_kinds": [
+    "Special Notice"
+  ],
+  "solicitation_number": "N00244-26-R-S002",
+  "agency_path": "DEPT OF DEFENSE.DEPT OF THE NAVY.NAVSUP.NAVSUP GLOBAL LOGISTICS SUPPORT.NAVSUP FLC SAN DIEGO.NAVSUP FLT LOG CTR  SAN DIEGO",
+  "posted_date": "2026-02-26",
+  "response_deadline": "2026-03-04",
+  "place_of_performance": null,
+  "relevance_score": 5,
+  "relevance_reasons": [
+    "Navy-linked organization or content",
+    "Signal notice type: Special Notice"
+  ],
+  "navy_related": true,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=54d180962d15488c8990c41a26b0862d",
+  "detail_text": "NAVSUP Fleet Logistics San Diego (FLCSD) intends to award a commercial Sole Source contract to CC Communications, Inc. (CAGE CODE: 2D516), 899 S. Maine St., Fallon, NV 89406, United States, in accordance with FAR 13.106-1(b)(1). This requirement is to provide telecommunication services to include the use of the Base Telephone Systems (BTS) at Naval Air Station Fallon, NV. The Contractor shall engineer, furnish, install and test (EFI&T), operate, and maintain all digital switching equipment, system software, network interconnections, base distribution cable plant (fiber and copper) features, voice mail systems components, digital services and equipment, 911 services, data circuits and channels, back-up power, and system capacity necessary to provide a Base Telecommunications System (BTS) that consists of state-of-art digital technologies including, but not limited to, integrated voice, and data. Request for services would be contracted for a base year and two (2) option years. The proposed contract action is for a Sole Source Firm-Fixed-Price contract under FAR Part 13 Simplified Acquisition Procedures. This Notice of Intent is not a request for competitive quotes nor proposals and no solicitation or RFP will be forthcoming. Interested parties may identify their interest and submit a capability statement in response to this notice by 04 March 2026 at 11:00 AM PST via e-mail to elisa.r.allison.civ@us.navy.mil. The information received will be considered for the sole purpose of determining whether to conduct competitive procurement. A determination by the Government not to compete this proposed contract is entirely at the discretion of the Government.",
+  "detail_text_length": 1676,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/367cd97d9f394bd5bea1c6c49a63c098/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/99b5b7072e2b4cf58a984f192747c6c3/download"
+  ],
+  "resource_count": 2,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/367cd97d9f394bd5bea1c6c49a63c098/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/36b4d2477a0256b4d910032423476c290d7463623fe016bf28e4a7f41f4f3e4a.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/36b4d2477a0256b4d910032423476c290d7463623fe016bf28e4a7f41f4f3e4a.pdf",
+      "file_id": "367cd97d9f394bd5bea1c6c49a63c098",
+      "file_name": "JA+Telecommunications_Redacted.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 1184375,
+      "sha256": "36b4d2477a0256b4d910032423476c290d7463623fe016bf28e4a7f41f4f3e4a"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/99b5b7072e2b4cf58a984f192747c6c3/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/8bdfa99d86c2bc21ce1710a889044cef93663b913c846e2c2e4eecd40e3648fd.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/8bdfa99d86c2bc21ce1710a889044cef93663b913c846e2c2e4eecd40e3648fd.pdf",
+      "file_id": "99b5b7072e2b4cf58a984f192747c6c3",
+      "file_name": "Notice+of+Intent+to+Sole+Source.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 39936,
+      "sha256": "8bdfa99d86c2bc21ce1710a889044cef93663b913c846e2c2e4eecd40e3648fd"
+    }
+  ],
+  "_mirror_hash": "3ff34f4728f637c602f51b54ea3b48f0b2248db47b75fffc2613065e8b12888a",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.285080+00:00"
+}

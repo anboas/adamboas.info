@@ -1,0 +1,46 @@
+{
+  "id": "sam-1820b5575a7141b2a293b7d627158ce7",
+  "title": "Manifold, Assembly",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=1820b5575a7141b2a293b7d627158ce7",
+  "opportunity_url": "https://sam.gov/opp/1820b5575a7141b2a293b7d627158ce7/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/1820b5575a7141b2a293b7d627158ce7/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "1820b5575a7141b2a293b7d627158ce7",
+  "notice_type_code": "r",
+  "notice_type": "Sources Sought",
+  "engagement_kinds": [
+    "Sources Sought"
+  ],
+  "solicitation_number": "FD20302601298",
+  "agency_path": "DEPT OF DEFENSE.DEFENSE LOGISTICS AGENCY.DLA AVIATION.DLA AVIATION OKLAHOMA CITY.DLA AVIATION AT OKLAHOMA CITY, OK",
+  "posted_date": "2026-02-27",
+  "response_deadline": "2026-03-06",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Sources Sought"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=1820b5575a7141b2a293b7d627158ce7",
+  "detail_text": "SEE ATTACHED",
+  "detail_text_length": 12,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/362c9ad7ed80440f857bdd90369fc72c/download"
+  ],
+  "resource_count": 1,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/362c9ad7ed80440f857bdd90369fc72c/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/53e41bc93689576539bf50cc608a75f639059e9207a61327b632ce9d38d206fe.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/53e41bc93689576539bf50cc608a75f639059e9207a61327b632ce9d38d206fe.pdf",
+      "file_id": "362c9ad7ed80440f857bdd90369fc72c",
+      "file_name": "MRSSS+Form+FD20302601298.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 708397,
+      "sha256": "53e41bc93689576539bf50cc608a75f639059e9207a61327b632ce9d38d206fe"
+    }
+  ],
+  "_mirror_hash": "4411df723a1040da38cb2df990dc3bf67e5a7cd1bb8c7abc99f98e570c875488",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.493769+00:00"
+}

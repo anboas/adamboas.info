@@ -1,0 +1,25 @@
+{
+  "run_id": "20260312T134210Z",
+  "generated_at": "2026-03-12T13:45:07.201703+00:00",
+  "output_prefix": "sam-opportunities",
+  "profile": "all",
+  "posted_from": "01/01/2026",
+  "posted_to": "03/12/2026",
+  "ptypes": [
+    "p",
+    "r",
+    "s",
+    "o",
+    "k"
+  ],
+  "candidate_count": 731,
+  "request_count": 50,
+  "query_failures": 0,
+  "detail_api_fetches": 271,
+  "detail_cache_hits": 460,
+  "resource_downloads": 226,
+  "resource_cache_hits": 555,
+  "resource_errors": 0,
+  "changed_notices": 273,
+  "snapshot": "src/data/radar/mirror/sam-opportunities/snapshots/20260312T134210Z.json"
+}

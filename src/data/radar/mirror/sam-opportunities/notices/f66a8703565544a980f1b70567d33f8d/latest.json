@@ -1,0 +1,68 @@
+{
+  "id": "sam-f66a8703565544a980f1b70567d33f8d",
+  "title": "DA01--Supply Chain GUI Overlay - New TO (VA-26-00023382)",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=f66a8703565544a980f1b70567d33f8d",
+  "opportunity_url": "https://sam.gov/opp/f66a8703565544a980f1b70567d33f8d/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/f66a8703565544a980f1b70567d33f8d/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "f66a8703565544a980f1b70567d33f8d",
+  "notice_type_code": "r",
+  "notice_type": "Sources Sought",
+  "engagement_kinds": [
+    "Sources Sought"
+  ],
+  "solicitation_number": "36C10B26Q0183",
+  "agency_path": "VETERANS AFFAIRS, DEPARTMENT OF.VETERANS AFFAIRS, DEPARTMENT OF.TECHNOLOGY ACQUISITION CENTER NJ (36C10B)",
+  "posted_date": "2026-02-27",
+  "response_deadline": "2026-02-27",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Sources Sought"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=f66a8703565544a980f1b70567d33f8d",
+  "detail_text": "The purpose of this notice is to close the loop from Request for Information (RFI) 36C10B26Q0183, for a Supply Chain GUI Overlay, which was posted on February 11, 2026. Â VA appreciates the interest for this effort from Industry that responded to the RFI, however, based on review of the submitted Market Research, VA intends to solicit and award this effort on a sole-source basis to Document Storage Systems, Inc. under the General Services Administration, Multiple Award Schedule. Â VA intends to release this Request for Quotation on or about March 15, 2026 for the renewal of the brand name maintenance and ancillary support services, and will be supported by an approved Limited Sources Justification. Questions related to this posting may be directed to the Contracting Officer, Michael Weckesser, at michael.weckesser@va.gov. Â",
+  "detail_text_length": 835,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/39ec1d40b4414fae9b3e3daf615aa869/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/651e2eedb2204b6cbdaaa49d2cb81db5/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/cbac383e1d724b26b15da441c072f91f/download"
+  ],
+  "resource_count": 3,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/39ec1d40b4414fae9b3e3daf615aa869/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/4c2f1fddb8b9d7a2e699f2972b18a81a57009e93482736dbf75983e2fbb7d223.docx",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/4c2f1fddb8b9d7a2e699f2972b18a81a57009e93482736dbf75983e2fbb7d223.docx",
+      "file_id": "39ec1d40b4414fae9b3e3daf615aa869",
+      "file_name": "36C10B26Q0183_2.docx",
+      "content_type": "application/octet-stream",
+      "size_bytes": 14924,
+      "sha256": "4c2f1fddb8b9d7a2e699f2972b18a81a57009e93482736dbf75983e2fbb7d223"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/651e2eedb2204b6cbdaaa49d2cb81db5/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/ea3d69d5e8cedb0c11073d95dec5cdc13abf9059db3ebf1a93e92c56cf72a3db.docx",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/ea3d69d5e8cedb0c11073d95dec5cdc13abf9059db3ebf1a93e92c56cf72a3db.docx",
+      "file_id": "651e2eedb2204b6cbdaaa49d2cb81db5",
+      "file_name": "36C10B26Q0183_1.docx",
+      "content_type": "application/octet-stream",
+      "size_bytes": 20895,
+      "sha256": "ea3d69d5e8cedb0c11073d95dec5cdc13abf9059db3ebf1a93e92c56cf72a3db"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/cbac383e1d724b26b15da441c072f91f/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/09b195fcbd5ca107867623da8f4ef25459cbaf9a8fdd2232fb5e09ff9ff9de65.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/09b195fcbd5ca107867623da8f4ef25459cbaf9a8fdd2232fb5e09ff9ff9de65.pdf",
+      "file_id": "cbac383e1d724b26b15da441c072f91f",
+      "file_name": "Performance+Work+Statement+SCGUI+-+V1.7.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 826643,
+      "sha256": "09b195fcbd5ca107867623da8f4ef25459cbaf9a8fdd2232fb5e09ff9ff9de65"
+    }
+  ],
+  "_mirror_hash": "6cdf91dc7211b8aed3a821e05f8a4984b7e0e583696db16b7e5b540d8e9f39a3",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.421039+00:00"
+}

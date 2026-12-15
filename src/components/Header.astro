@@ -1,0 +1,133 @@
+---
+import { SITE_TITLE } from '../consts';
+import HeaderLink from './HeaderLink.astro';
+import { withBase } from '../utils/withBase';
+import { STORE_URL } from '../data/store';
+
+const pathname = Astro.url.pathname.replace(import.meta.env.BASE_URL, '');
+const isToolsActive =
+	pathname.startsWith('/tools') || pathname.startsWith('/events') || pathname.startsWith('/opportunities');
+---
+
+<header class="site-header border-b border-slate-800 bg-slate-950">
+	<nav class="container flex items-center justify-between py-2 md:py-3.5" aria-label="Primary navigation">
+		<div class="flex items-center gap-3">
+			<a
+				href={withBase('/')}
+				class="site-brand text-base font-semibold tracking-tight text-slate-50 hover:text-slate-50"
+			>
+				{SITE_TITLE}
+			</a>
+		</div>
+
+		<div class="hidden items-center gap-1.5 md:flex">
+			<HeaderLink href={withBase('/writing/')} aria-keyshortcuts="g w">Writing</HeaderLink>
+			<HeaderLink href={withBase('/courses/')}>Courses</HeaderLink>
+			<a
+				class="inline-flex h-8 items-center rounded-none border border-transparent px-2.5 text-sm font-medium text-slate-300 hover:border-slate-700 hover:bg-slate-900/60 hover:text-slate-50"
+				href={STORE_URL}>Store</a
+			>
+
+			<details class="group relative">
+				<summary
+					class:list={[
+						'inline-flex h-8 list-none items-center rounded-none border px-2.5 text-sm font-medium cursor-pointer',
+						isToolsActive
+							? 'border-slate-700 bg-slate-900/90 text-slate-50'
+							: 'border-transparent text-slate-300 hover:border-slate-700 hover:bg-slate-900/60 hover:text-slate-50',
+					]}
+				>
+					Tools
+					<span class="ml-1 text-xs">▾</span>
+				</summary>
+				<div class="absolute right-0 z-40 mt-1 w-56 border border-slate-700 bg-slate-950/98 p-1 shadow-xl">
+					<a
+						class="block rounded-none px-2.5 py-1.5 text-sm text-slate-200 hover:bg-slate-900"
+						href={withBase('/tools/defense-budget-intelligence/')}>Defense Budget Intelligence</a
+					>
+					<a
+						class="mt-0.5 block rounded-none px-2.5 py-1.5 text-sm text-slate-200 hover:bg-slate-900"
+						href="https://policy-intelligence-full.pages.dev/"
+						target="_blank"
+						rel="noopener noreferrer">Policy Intelligence</a
+					>
+					<a
+						class="mt-0.5 block rounded-none px-2.5 py-1.5 text-sm text-slate-200 hover:bg-slate-900"
+						href="https://opportunity-intelligence-full.pages.dev/"
+						target="_blank"
+						rel="noopener noreferrer">Opportunity Intelligence</a
+					>
+					<a
+						class="mt-0.5 block rounded-none px-2.5 py-1.5 text-sm text-slate-200 hover:bg-slate-900"
+						href={withBase('/opportunities/')}>Opportunities</a
+					>
+					<a
+						class="mt-0.5 block rounded-none px-2.5 py-1.5 text-sm text-slate-200 hover:bg-slate-900"
+						href={withBase('/events/')}>Events</a
+					>
+				</div>
+			</details>
+			<HeaderLink href={withBase('/profile/')} aria-keyshortcuts="g p">About</HeaderLink>
+			<HeaderLink href={withBase('/contact/')} aria-keyshortcuts="g c">Contact</HeaderLink>
+		</div>
+
+		<div class="md:hidden">
+			<details class="group relative">
+				<summary
+					class="inline-flex h-11 list-none items-center rounded-none border border-slate-700 bg-slate-900/80 px-3 text-sm font-medium text-slate-100 cursor-pointer"
+				>
+					Navigation
+					<span class="ml-1 text-xs">▾</span>
+				</summary>
+				<div class="absolute right-0 z-40 mt-1 w-52 border border-slate-700 bg-slate-950/98 p-1 shadow-xl">
+					<a
+						class="flex min-h-11 items-center rounded-none px-3 text-sm text-slate-200 hover:bg-slate-900"
+						href={withBase('/writing/')}>Writing</a
+					>
+					<a
+						class="mt-0.5 flex min-h-11 items-center rounded-none px-3 text-sm text-slate-200 hover:bg-slate-900"
+						href={withBase('/courses/')}>Courses</a
+					>
+					<a
+						class="mt-0.5 flex min-h-11 items-center rounded-none px-3 text-sm text-slate-200 hover:bg-slate-900"
+						href={STORE_URL}>Store</a
+					>
+					<a
+						class="mt-0.5 flex min-h-11 items-center rounded-none px-3 text-sm text-slate-200 hover:bg-slate-900"
+						href={withBase('/tools/defense-budget-intelligence/')}>Defense Budget Intelligence</a
+					>
+					<a
+						class="mt-0.5 flex min-h-11 items-center rounded-none px-3 text-sm text-slate-200 hover:bg-slate-900"
+						href="https://policy-intelligence-full.pages.dev/"
+						target="_blank"
+						rel="noopener noreferrer">Policy Intelligence</a
+					>
+					<a
+						class="mt-0.5 flex min-h-11 items-center rounded-none px-3 text-sm text-slate-200 hover:bg-slate-900"
+						href="https://opportunity-intelligence-full.pages.dev/"
+						target="_blank"
+						rel="noopener noreferrer">Opportunity Intelligence</a
+					>
+					<a
+						class="mt-0.5 flex min-h-11 items-center rounded-none px-3 text-sm text-slate-200 hover:bg-slate-900"
+						href={withBase('/opportunities/')}>Opportunities</a
+					>
+					<a
+						class="mt-0.5 flex min-h-11 items-center rounded-none px-3 text-sm text-slate-200 hover:bg-slate-900"
+						href={withBase('/events/')}>Events</a
+					>
+					<a
+						class="mt-0.5 flex min-h-11 items-center rounded-none px-3 text-sm text-slate-200 hover:bg-slate-900"
+						href={withBase('/profile/')}>About</a
+					>
+					<a
+						class="mt-0.5 flex min-h-11 items-center rounded-none px-3 text-sm text-slate-200 hover:bg-slate-900"
+						href={withBase('/contact/')}>Contact</a
+					>
+				</div>
+			</details>
+		</div>
+
+		<!-- links moved to footer -->
+	</nav>
+</header>

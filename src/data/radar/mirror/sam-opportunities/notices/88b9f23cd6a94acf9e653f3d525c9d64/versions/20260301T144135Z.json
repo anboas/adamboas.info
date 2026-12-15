@@ -1,0 +1,57 @@
+{
+  "id": "sam-88b9f23cd6a94acf9e653f3d525c9d64",
+  "title": "Gym Equipment Maintenance",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=88b9f23cd6a94acf9e653f3d525c9d64",
+  "opportunity_url": "https://sam.gov/opp/88b9f23cd6a94acf9e653f3d525c9d64/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/88b9f23cd6a94acf9e653f3d525c9d64/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "88b9f23cd6a94acf9e653f3d525c9d64",
+  "notice_type_code": "p",
+  "notice_type": "Pre-solicitation",
+  "engagement_kinds": [
+    "Pre-solicitation"
+  ],
+  "solicitation_number": "F3H3A16029A001",
+  "agency_path": "DEPT OF DEFENSE.DEPT OF THE AIR FORCE.AIR COMBAT COMMAND.FA4600  55 CONS  PKP",
+  "posted_date": "2026-02-27",
+  "response_deadline": "2026-03-16",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Pre-solicitation"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=88b9f23cd6a94acf9e653f3d525c9d64",
+  "detail_text": "This is a non-personnel services contract to provide scheduled and unscheduled maintenance on all Cardio and Selectorized strength equipment at the Offutt AFB Field House. The Government shall not exercise any supervision or control over the contract service providers performing the services herein. Such contract service providers shall be accountable solely to the Contractor who, in turn is responsible to the Government. The place of performance will be on Offutt AFB, Nebraska at the Fieldhouse. 55 CONS intends to solicit this contract through Oral Solicitation using Simplified Acquisition Procedures IAW FAR Overhaul 12. All responsible sources may request to be included in the future Oral Solicitation by submitting an email with capabilities statement to the contracting office before 0700 CST 16 March 2026 . Questions regarding this notice may be sent via email to Mr. Casey Hupton(casey.hupton.1@us.af.mil) and SSgt Dominick Bogier (dominick.bogier@us.af.mil).",
+  "detail_text_length": 975,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/4d71b47072684aa7b75e3b7d79d4ec63/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/d06c7adc24da4a25ba75aab286f70d91/download"
+  ],
+  "resource_count": 2,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/4d71b47072684aa7b75e3b7d79d4ec63/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/e72a9c9d009c0644c76f5d46ba54119d1110c685870e2e52f7dc721439ec701c.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/e72a9c9d009c0644c76f5d46ba54119d1110c685870e2e52f7dc721439ec701c.pdf",
+      "file_id": "4d71b47072684aa7b75e3b7d79d4ec63",
+      "file_name": "SCA+Wage+Determination.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 472954,
+      "sha256": "e72a9c9d009c0644c76f5d46ba54119d1110c685870e2e52f7dc721439ec701c"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/d06c7adc24da4a25ba75aab286f70d91/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/9fe900c7869453c7a49c5e64768935ffb84489fced1ab81a56ff298330f2b279.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/9fe900c7869453c7a49c5e64768935ffb84489fced1ab81a56ff298330f2b279.pdf",
+      "file_id": "d06c7adc24da4a25ba75aab286f70d91",
+      "file_name": "Pre-Solicitation+Notice_Gym+Equipment+Maintenance_27+Feb+2026.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 113930,
+      "sha256": "9fe900c7869453c7a49c5e64768935ffb84489fced1ab81a56ff298330f2b279"
+    }
+  ],
+  "_mirror_hash": "922a986e6115bf3dfec9d4963c70621997e6e74967aeb133ecaf9d82be3b0fee",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.590275+00:00"
+}

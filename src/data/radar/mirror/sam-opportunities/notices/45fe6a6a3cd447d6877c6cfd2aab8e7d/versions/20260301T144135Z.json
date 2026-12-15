@@ -1,0 +1,68 @@
+{
+  "id": "sam-45fe6a6a3cd447d6877c6cfd2aab8e7d",
+  "title": "Building 51 Painting and Flooring Replacement",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=45fe6a6a3cd447d6877c6cfd2aab8e7d",
+  "opportunity_url": "https://sam.gov/opp/45fe6a6a3cd447d6877c6cfd2aab8e7d/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/45fe6a6a3cd447d6877c6cfd2aab8e7d/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "45fe6a6a3cd447d6877c6cfd2aab8e7d",
+  "notice_type_code": "r",
+  "notice_type": "Sources Sought",
+  "engagement_kinds": [
+    "Sources Sought"
+  ],
+  "solicitation_number": "NB194000-26-00788",
+  "agency_path": "COMMERCE, DEPARTMENT OF.NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY.DEPT OF COMMERCE NIST",
+  "posted_date": "2026-02-26",
+  "response_deadline": "2026-03-12",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Sources Sought"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=45fe6a6a3cd447d6877c6cfd2aab8e7d",
+  "detail_text": "The National Institute of Standards and Technology (NIST), Boulder Campus, anticipates a requirement for interior renovations in Building 51 consisting of approximately 1,500 square feet of flooring replacement and 1,500 square feet of interior wall painting. The project scope includes removal and replacement of existing carpet tile, VCT, cove base, and transition strips; installation of new ESD VCT in designated restrooms; installation of carpet tile in office and common areas; installation of new cove base and thresholds; and preparation and painting of interior corridor walls, door frames, and designated safety markings. Work also includes substrate preparation, wall patching and surface preparation, furniture and equipment relocation (including security equipment), and daily cleanup. The contractor shall provide all labor, materials, supervision, construction management, and safety-related equipment necessary to complete the work. Night and weekend work will be required to avoid disruption to building security operations. The contractor must submit and obtain approval of required deliverables including a site-specific Safety Plan, project schedule, product specifications, and an emergency egress plan. Work will be performed at the NIST Boulder Campus, 325 Broadway, Boulder, CO. The anticipated period of performance is four (4) months from date of award.",
+  "detail_text_length": 1379,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/29475e74e71b432ebf840dbede41a84c/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/38deab43ce944a18a9c9376e618b74bb/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/c60a2fe6112f4189ae98e3d07efeee50/download"
+  ],
+  "resource_count": 3,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/29475e74e71b432ebf840dbede41a84c/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/13270c4e11b9a73b05fee772bf4a45a137fc6061da7c41eba4a072468987f23a.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/13270c4e11b9a73b05fee772bf4a45a137fc6061da7c41eba4a072468987f23a.pdf",
+      "file_id": "29475e74e71b432ebf840dbede41a84c",
+      "file_name": "Attach+5+B51+Floorplan.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 48000,
+      "sha256": "13270c4e11b9a73b05fee772bf4a45a137fc6061da7c41eba4a072468987f23a"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/38deab43ce944a18a9c9376e618b74bb/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/7e2b5962bc7fca534a15a2f95d72a6736b608fe9aa8859eac685b0a60021c7e9.docx",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/7e2b5962bc7fca534a15a2f95d72a6736b608fe9aa8859eac685b0a60021c7e9.docx",
+      "file_id": "38deab43ce944a18a9c9376e618b74bb",
+      "file_name": "SS+Notice.docx",
+      "content_type": "application/octet-stream",
+      "size_bytes": 29890,
+      "sha256": "7e2b5962bc7fca534a15a2f95d72a6736b608fe9aa8859eac685b0a60021c7e9"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/c60a2fe6112f4189ae98e3d07efeee50/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/268718621e1bda0f0734250b98b89aff3de3ba1602589a2f6a64565735b09ecd.docx",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/268718621e1bda0f0734250b98b89aff3de3ba1602589a2f6a64565735b09ecd.docx",
+      "file_id": "c60a2fe6112f4189ae98e3d07efeee50",
+      "file_name": "Building+51+Painting+and+Flooring+Replacement+SOW+.docx",
+      "content_type": "application/octet-stream",
+      "size_bytes": 51754,
+      "sha256": "268718621e1bda0f0734250b98b89aff3de3ba1602589a2f6a64565735b09ecd"
+    }
+  ],
+  "_mirror_hash": "a768f9c4f2269d03485b2bed10ce6eea3f8b03a878122fea9e31f0dbcc40ba49",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.544019+00:00"
+}

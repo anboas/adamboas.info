@@ -1,0 +1,3689 @@
+{
+	"schema_version": "2.0",
+	"slug": "caf-ra",
+	"audio_path": "/audio/writing/caf-ra-narration.m4a",
+	"duration_seconds": 3056.46,
+	"alignment": "preserved-render-segments+whisper-word-timestamps+canonical-sentence-mapping",
+	"cues": [
+		{
+			"start": 0.0,
+			"end": 68.2,
+			"section_id": "continuous-assurance-fabric-reference-architecture-cafra",
+			"label": "Continuous Assurance Fabric Reference Architecture (CAF-RA)"
+		},
+		{
+			"start": 68.2,
+			"end": 180.39,
+			"section_id": "cafra-at-a-glance",
+			"label": "CAF-RA Overview"
+		},
+		{
+			"start": 180.39,
+			"end": 306.06,
+			"section_id": "operational-problem-statement",
+			"label": "Operational Problem Statement"
+		},
+		{
+			"start": 306.06,
+			"end": 372.24,
+			"section_id": "scope-and-non-goals",
+			"label": "Scope and Non-Goals"
+		},
+		{
+			"start": 372.24,
+			"end": 545.42,
+			"section_id": "strategic-drivers",
+			"label": "Strategic Drivers"
+		},
+		{
+			"start": 545.42,
+			"end": 564.58,
+			"section_id": "architectural-principles",
+			"label": "Architectural Principles"
+		},
+		{
+			"start": 564.58,
+			"end": 592.68,
+			"section_id": "p1-producers-and-enforcers-are-non-person-entities-not-tools",
+			"label": "P1\n— Producers and Enforcers Are Principals (Including Agents), Not\n“Tools”"
+		},
+		{
+			"start": 592.68,
+			"end": 610.35,
+			"section_id": "p2-centralize-policy-decisions-distribute-enforcement",
+			"label": "P2 —\nCentralize Policy Decisions; Distribute Enforcement"
+		},
+		{
+			"start": 610.35,
+			"end": 629.13,
+			"section_id": "p3-default-deny-for-consequential-change-allow-by-explicit-tolerance",
+			"label": "P3\n— Default Deny for Consequential Change; Allow by Explicit Tolerance"
+		},
+		{
+			"start": 629.13,
+			"end": 645.19,
+			"section_id": "p4-the-change-boundary-is-explicit",
+			"label": "P4 — The “Change Boundary”\nIs Explicit"
+		},
+		{
+			"start": 645.19,
+			"end": 660.69,
+			"section_id": "p5-evidence-and-replay-are-first-class",
+			"label": "P5 — Evidence and Replay Are First-Class"
+		},
+		{
+			"start": 660.69,
+			"end": 675.55,
+			"section_id": "p6-rollback-and-containment-are-routine-capabilities",
+			"label": "P6 —\nRollback and Containment Are Routine Capabilities"
+		},
+		{
+			"start": 675.55,
+			"end": 693.03,
+			"section_id": "p7-context-is-governed-data-movement",
+			"label": "P7 — Context Is Governed Data Movement"
+		},
+		{
+			"start": 693.03,
+			"end": 705.83,
+			"section_id": "p8-evaluation-and-validation-are-gates",
+			"label": "P8 — Evaluation and Validation Are Gates"
+		},
+		{
+			"start": 705.83,
+			"end": 721.84,
+			"section_id": "p9-confidence-is-explicit-uncertainty-drives-safe-behavior",
+			"label": "P9 —\nConfidence Is Explicit; Uncertainty Drives Safe Behavior"
+		},
+		{
+			"start": 721.84,
+			"end": 739.08,
+			"section_id": "p10-interfaces-are-government-owned-components-are-replaceable",
+			"label": "P10\n— Interfaces Are Government-Owned; Components Are Replaceable"
+		},
+		{
+			"start": 739.08,
+			"end": 766.2,
+			"section_id": "reference-architecture-structure",
+			"label": "Reference Architecture Structure"
+		},
+		{
+			"start": 766.2,
+			"end": 805.06,
+			"section_id": "conceptual-view-caf-as-a-governed-loop",
+			"label": "Conceptual View: CAF as a Governed Loop"
+		},
+		{
+			"start": 805.06,
+			"end": 943.06,
+			"section_id": "core-vocabulary",
+			"label": "Core Vocabulary"
+		},
+		{
+			"start": 943.06,
+			"end": 973.22,
+			"section_id": "the-caf-loop",
+			"label": "The CAF Loop"
+		},
+		{
+			"start": 973.22,
+			"end": 1171.16,
+			"section_id": "emit",
+			"label": "EMIT"
+		},
+		{
+			"start": 1171.16,
+			"end": 1358.99,
+			"section_id": "enrich",
+			"label": "ENRICH"
+		},
+		{
+			"start": 1358.99,
+			"end": 1613.99,
+			"section_id": "score",
+			"label": "SCORE"
+		},
+		{
+			"start": 1613.99,
+			"end": 1727.98,
+			"section_id": "surface",
+			"label": "SURFACE"
+		},
+		{
+			"start": 1727.98,
+			"end": 2144.04,
+			"section_id": "act",
+			"label": "ACT"
+		},
+		{
+			"start": 2144.04,
+			"end": 2166.52,
+			"section_id": "cross-cutting-the-governance-overlay",
+			"label": "Cross-Cutting: The Governance Overlay"
+		},
+		{
+			"start": 2166.52,
+			"end": 2291.21,
+			"section_id": "authority-assurance-scope-manifests-and-policy-bundles",
+			"label": "Authority: Assurance Scope Manifests and Policy Bundles"
+		},
+		{
+			"start": 2291.21,
+			"end": 2334.39,
+			"section_id": "overrides-and-exceptions",
+			"label": "Overrides and Exceptions"
+		},
+		{
+			"start": 2334.39,
+			"end": 2403.37,
+			"section_id": "degraded-mode-survivability",
+			"label": "Degraded-Mode Survivability"
+		},
+		{
+			"start": 2403.37,
+			"end": 2450.59,
+			"section_id": "federation-and-cross-domain-posture-exchange",
+			"label": "Federation and Cross-Domain Posture Exchange"
+		},
+		{
+			"start": 2450.59,
+			"end": 2462.72,
+			"section_id": "conformance-profiles",
+			"label": "Conformance Profiles"
+		},
+		{
+			"start": 2462.72,
+			"end": 2482.7,
+			"section_id": "cafcore-fieldable-baseline",
+			"label": "CAF-Core (Fieldable Baseline)"
+		},
+		{
+			"start": 2482.7,
+			"end": 2502.42,
+			"section_id": "cafstandard-enterprise-scale-continuous-authorization",
+			"label": "CAF-Standard (Enterprise-Scale Continuous Authorization)"
+		},
+		{
+			"start": 2502.42,
+			"end": 2568.9,
+			"section_id": "cafhigh-assurance-contested-multi-enclave-high-consequence",
+			"label": "CAF-High Assurance (Contested, Multi-Enclave, High Consequence)"
+		},
+		{
+			"start": 2568.9,
+			"end": 2697.35,
+			"section_id": "patterns",
+			"label": "Patterns"
+		},
+		{
+			"start": 2697.35,
+			"end": 2749.63,
+			"section_id": "acquisition-and-governance-alignment",
+			"label": "Acquisition and Governance Alignment"
+		},
+		{
+			"start": 2749.63,
+			"end": 2815.06,
+			"section_id": "adoption-path-how-caf-becomes-real",
+			"label": "Adoption Path (How CAF Becomes Real)"
+		},
+		{
+			"start": 2815.06,
+			"end": 2928.03,
+			"section_id": "minimal-schema-appendix-illustrative",
+			"label": "Minimal Schema Appendix (Illustrative)"
+		},
+		{
+			"start": 2928.03,
+			"end": 2969.31,
+			"section_id": "recommendations",
+			"label": "Recommendations"
+		},
+		{
+			"start": 2969.31,
+			"end": 3056.46,
+			"section_id": "conclusion",
+			"label": "Conclusion"
+		}
+	],
+	"sentences": [
+		{
+			"start": 17.14,
+			"end": 26.54,
+			"section_id": "continuous-assurance-fabric-reference-architecture-cafra",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 151,
+			"text": "A reference architecture for governed, scalable continuous assurance—designed for mission tempo, federated enclaves, and contested/degraded operations."
+		},
+		{
+			"start": 26.54,
+			"end": 28.92,
+			"section_id": "continuous-assurance-fabric-reference-architecture-cafra",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 41,
+			"text": "CAF is written for an agentic enterprise."
+		},
+		{
+			"start": 28.92,
+			"end": 38.36,
+			"section_id": "continuous-assurance-fabric-reference-architecture-cafra",
+			"block_index": 1,
+			"text_start": 42,
+			"text_end": 191,
+			"text": "As autonomy shifts from human operators to non-person principals, governance cannot remain a periodic documentation workflow or a monitoring program."
+		},
+		{
+			"start": 38.36,
+			"end": 52.04,
+			"section_id": "continuous-assurance-fabric-reference-architecture-cafra",
+			"block_index": 1,
+			"text_start": 192,
+			"text_end": 433,
+			"text": "CAF treats assurance as an executable control plane that constrains autonomous change at runtime boundaries, preserves replayable proof of what was known and done, and keeps human authority relevant by making it enforceable at machine tempo."
+		},
+		{
+			"start": 52.04,
+			"end": 58.0,
+			"section_id": "continuous-assurance-fabric-reference-architecture-cafra",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 90,
+			"text": "Normative language: “MUST/SHOULD/MAY” indicate requirements, recommendations, and options."
+		},
+		{
+			"start": 58.0,
+			"end": 67.65,
+			"section_id": "continuous-assurance-fabric-reference-architecture-cafra",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 148,
+			"text": "CAF keeps baseline complexity to a single governed loop; additional capabilities are implemented as profiles and patterns, not as baseline ontology."
+		},
+		{
+			"start": 71.18,
+			"end": 74.26,
+			"section_id": "cafra-at-a-glance",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 37,
+			"text": "CAF is a control plane for assurance."
+		},
+		{
+			"start": 74.26,
+			"end": 85.47,
+			"section_id": "cafra-at-a-glance",
+			"block_index": 0,
+			"text_start": 38,
+			"text_end": 249,
+			"text": "It exists because the unit of operational change is now smaller than the unit of human governance, and because an increasing share of that change is initiated by non-person principals operating at machine tempo."
+		},
+		{
+			"start": 85.47,
+			"end": 101.19,
+			"section_id": "cafra-at-a-glance",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 250,
+			"text": "When code ships hourly, posture shifts continuously, and agents can propose and execute bounded actions, assurance cannot remain a point-in-time document workflow without becoming either irrelevant (rubber-stamp) or destructive (paralyzing friction)."
+		},
+		{
+			"start": 101.19,
+			"end": 111.21,
+			"section_id": "cafra-at-a-glance",
+			"block_index": 1,
+			"text_start": 251,
+			"text_end": 424,
+			"text": "In a continuous enterprise, authorization is not an event; it is a continuously maintained state produced by governed evidence, explicit authority, and mediated enforcement."
+		},
+		{
+			"start": 111.21,
+			"end": 116.21,
+			"section_id": "cafra-at-a-glance",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 59,
+			"text": "CAF solves that by standardizing a single operational loop:"
+		},
+		{
+			"start": 116.21,
+			"end": 120.17,
+			"section_id": "cafra-at-a-glance",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 29,
+			"text": "EMIT→ENRICH→SCORE→SURFACE→ACT"
+		},
+		{
+			"start": 120.17,
+			"end": 122.01,
+			"section_id": "cafra-at-a-glance",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 28,
+			"text": "This loop is not a metaphor."
+		},
+		{
+			"start": 122.01,
+			"end": 123.75,
+			"section_id": "cafra-at-a-glance",
+			"block_index": 4,
+			"text_start": 29,
+			"text_end": 52,
+			"text": "It is the architecture."
+		},
+		{
+			"start": 123.75,
+			"end": 129.09,
+			"section_id": "cafra-at-a-glance",
+			"block_index": 4,
+			"text_start": 53,
+			"text_end": 147,
+			"text": "Each verb names a responsibility boundary, a contract surface, and an audit trail requirement."
+		},
+		{
+			"start": 129.09,
+			"end": 144.61,
+			"section_id": "cafra-at-a-glance",
+			"block_index": 4,
+			"text_start": 148,
+			"text_end": 416,
+			"text": "If CAF is implemented as ten services or fifty does not matter; what matters is that the five responsibilities remain distinct and governed, and that they produce evidence and replay sufficient to sustain continuous authorization state and after-action reconstruction."
+		},
+		{
+			"start": 144.61,
+			"end": 162.65,
+			"section_id": "cafra-at-a-glance",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 284,
+			"text": "CAF is deliberately aligned to the same “control shift” posture found in Stand Up Delegated Autonomy Directorate (DAD) as a Joint Control Plane Authority and ACP-RA: this is not a tooling cycle; it is a shift in how authority is executed when non-person entities act at machine tempo."
+		},
+		{
+			"start": 162.65,
+			"end": 171.7,
+			"section_id": "cafra-at-a-glance",
+			"block_index": 5,
+			"text_start": 285,
+			"text_end": 457,
+			"text": "CAF provides the assurance control plane that keeps autonomous execution governable, with acquisition leverage and conformance as the mechanism that prevents fragmentation."
+		},
+		{
+			"start": 172.79,
+			"end": 179.8,
+			"section_id": "cafra-at-a-glance",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 107,
+			"text": "Point-in-time approval drifts; CAF maintains authorization state continuously at governed change boundaries"
+		},
+		{
+			"start": 182.17,
+			"end": 194.61,
+			"section_id": "operational-problem-statement",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 210,
+			"text": "The operating environment is continuous: dependencies mutate, identity posture changes, configuration drifts, network policy evolves, detection logic changes, and adversaries move faster than governance cycles."
+		},
+		{
+			"start": 194.61,
+			"end": 196.83,
+			"section_id": "operational-problem-statement",
+			"block_index": 0,
+			"text_start": 211,
+			"text_end": 252,
+			"text": "The problem is not that we lack evidence."
+		},
+		{
+			"start": 196.83,
+			"end": 210.25,
+			"section_id": "operational-problem-statement",
+			"block_index": 0,
+			"text_start": 253,
+			"text_end": 477,
+			"text": "The problem is that evidence is rarely decision-grade: it is not attributable to strong identity, not schema-consistent, not labeled for cross-enclave operation, not confidence-scored, and not bound to enforceable authority."
+		},
+		{
+			"start": 210.25,
+			"end": 217.65,
+			"section_id": "operational-problem-statement",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 115,
+			"text": "CAF makes assurance decision-grade by enforcing three non-negotiables that remain valid even as autonomy increases."
+		},
+		{
+			"start": 217.65,
+			"end": 231.85,
+			"section_id": "operational-problem-statement",
+			"block_index": 1,
+			"text_start": 116,
+			"text_end": 374,
+			"text": "Authority is explicit and enforceable: human risk authority is represented as a signed, versioned manifest and signed policy bundles that constrain what actions are allowed, in what environment, at what consequence tier, and under what uncertainty tolerance."
+		},
+		{
+			"start": 231.85,
+			"end": 241.11,
+			"section_id": "operational-problem-statement",
+			"block_index": 1,
+			"text_start": 375,
+			"text_end": 489,
+			"text": "This is the assurance analogue to ACP-RA’s trust-scope posture: intent is not authority; manifests and policy are."
+		},
+		{
+			"start": 241.11,
+			"end": 251.55,
+			"section_id": "operational-problem-statement",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 185,
+			"text": "Evidence is portable and replayable: evidence is emitted in sealed envelopes, admitted through an ingestion gateway, anchored in a tamper-evident mechanism, and queryable by stable IDs."
+		},
+		{
+			"start": 251.55,
+			"end": 263.0,
+			"section_id": "operational-problem-statement",
+			"block_index": 2,
+			"text_start": 186,
+			"text_end": 396,
+			"text": "If you cannot reconstruct what was known at the time and bind it to who asserted it, you cannot credibly claim you governed the decision—especially when agents and automation act faster than human recollection."
+		},
+		{
+			"start": 263.0,
+			"end": 268.76,
+			"section_id": "operational-problem-statement",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 74,
+			"text": "Enforcement is mediated and attributable: CAF does not “recommend” safety."
+		},
+		{
+			"start": 268.76,
+			"end": 285.44,
+			"section_id": "operational-problem-statement",
+			"block_index": 3,
+			"text_start": 75,
+			"text_end": 343,
+			"text": "It makes safety enforceable at the boundaries where change becomes real—pipeline gates, admission gates, segmentation gates, data-access gates, and bounded response automation—under signed decision records that bind policy hash, manifest hash, and evidence references."
+		},
+		{
+			"start": 285.44,
+			"end": 288.14,
+			"section_id": "operational-problem-statement",
+			"block_index": 3,
+			"text_start": 344,
+			"text_end": 389,
+			"text": "Centralize decisions; distribute enforcement."
+		},
+		{
+			"start": 288.14,
+			"end": 300.14,
+			"section_id": "operational-problem-statement",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 186,
+			"text": "Everything else—risk graphs, ensemble scoring, digital twins, formal policy coherence checks, autonomous validation agents—can and should exist, but they belong in profiles and patterns."
+		},
+		{
+			"start": 300.14,
+			"end": 305.37,
+			"section_id": "operational-problem-statement",
+			"block_index": 4,
+			"text_start": 187,
+			"text_end": 286,
+			"text": "They must not bloat the core mental model, and they must never become accidental authority sources."
+		},
+		{
+			"start": 307.94,
+			"end": 311.66,
+			"section_id": "scope-and-non-goals",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 53,
+			"text": "Before debating design details, we bound the problem."
+		},
+		{
+			"start": 311.66,
+			"end": 319.26,
+			"section_id": "scope-and-non-goals",
+			"block_index": 0,
+			"text_start": 54,
+			"text_end": 154,
+			"text": "CAF-RA focuses on the control-plane mechanisms that make assurance governable at scale and at tempo."
+		},
+		{
+			"start": 319.26,
+			"end": 325.0,
+			"section_id": "scope-and-non-goals",
+			"block_index": 0,
+			"text_start": 155,
+			"text_end": 252,
+			"text": "It guides and constrains downstream architectures; it does not prescribe a single implementation."
+		},
+		{
+			"start": 325.0,
+			"end": 349.28,
+			"section_id": "scope-and-non-goals",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 375,
+			"text": "CAF-RA is in scope for enterprise cloud and platform services, software factories and delivery pipelines, mission runtimes (containers/VMs/managed services), tactical/edge deployments (including disconnected operations), multi-enclave operation (including cross-domain posture exchange), and integration with operations centers, change control, and audit/assurance functions."
+		},
+		{
+			"start": 349.28,
+			"end": 358.52,
+			"section_id": "scope-and-non-goals",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 112,
+			"text": "CAF-RA is out of scope for selecting vendors, mandating a single scoring algorithm, or defining mission tactics."
+		},
+		{
+			"start": 358.52,
+			"end": 371.65,
+			"section_id": "scope-and-non-goals",
+			"block_index": 2,
+			"text_start": 113,
+			"text_end": 331,
+			"text": "Where CAF integrates into safety-critical or mission-critical effects chains, additional safety doctrine applies; CAF’s role remains the same: make authority explicit, mediate actions, and preserve evidence and replay."
+		},
+		{
+			"start": 373.16,
+			"end": 376.8,
+			"section_id": "strategic-drivers",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 41,
+			"text": "CAF is shaped by constraints, not trends."
+		},
+		{
+			"start": 376.8,
+			"end": 379.68,
+			"section_id": "strategic-drivers",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 26,
+			"text": "A posture of acceleration."
+		},
+		{
+			"start": 379.68,
+			"end": 387.64,
+			"section_id": "strategic-drivers",
+			"block_index": 1,
+			"text_start": 27,
+			"text_end": 168,
+			"text": "When the Department adopts a posture of acceleration, the architecture must assume high change rates rather than “best-effort modernization.”"
+		},
+		{
+			"start": 387.64,
+			"end": 391.58,
+			"section_id": "strategic-drivers",
+			"block_index": 1,
+			"text_start": 169,
+			"text_end": 224,
+			"text": "A control plane that cannot keep pace will be bypassed."
+		},
+		{
+			"start": 391.58,
+			"end": 395.88,
+			"section_id": "strategic-drivers",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 71,
+			"text": "Agentic execution changes the identity of “who changes the enterprise.”"
+		},
+		{
+			"start": 395.88,
+			"end": 404.08,
+			"section_id": "strategic-drivers",
+			"block_index": 2,
+			"text_start": 72,
+			"text_end": 207,
+			"text": "Non-person principals can generate, configure, and remediate continuously, sometimes faster than humans can observe, much less convene."
+		},
+		{
+			"start": 404.08,
+			"end": 412.2,
+			"section_id": "strategic-drivers",
+			"block_index": 2,
+			"text_start": 208,
+			"text_end": 352,
+			"text": "Governance that assumes humans initiate consequential change will either be routed around or will collapse operations into serialized approvals."
+		},
+		{
+			"start": 412.2,
+			"end": 420.91,
+			"section_id": "strategic-drivers",
+			"block_index": 2,
+			"text_start": 353,
+			"text_end": 497,
+			"text": "CAF exists to keep autonomous action governable by pre-binding authority in enforceable artifacts and mediating side effects at real boundaries."
+		},
+		{
+			"start": 420.91,
+			"end": 424.91,
+			"section_id": "strategic-drivers",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 54,
+			"text": "Agentic execution will not arrive as a single “agent.”"
+		},
+		{
+			"start": 424.91,
+			"end": 435.89,
+			"section_id": "strategic-drivers",
+			"block_index": 3,
+			"text_start": 55,
+			"text_end": 219,
+			"text": "It will arrive as populations of specialized non-person principals: validators, triage agents, detection-tuning agents, remediation planners, and bounded effectors."
+		},
+		{
+			"start": 435.89,
+			"end": 441.83,
+			"section_id": "strategic-drivers",
+			"block_index": 3,
+			"text_start": 220,
+			"text_end": 318,
+			"text": "In that environment, resilience cannot depend on the correctness of any one producer or one model."
+		},
+		{
+			"start": 441.83,
+			"end": 453.59,
+			"section_id": "strategic-drivers",
+			"block_index": 3,
+			"text_start": 319,
+			"text_end": 514,
+			"text": "CAF therefore treats multiplicity as a security primitive: posture and action eligibility should be derived from independent principals, and adjudicated for agreement, disagreement, and outliers."
+		},
+		{
+			"start": 453.59,
+			"end": 467.99,
+			"section_id": "strategic-drivers",
+			"block_index": 3,
+			"text_start": 515,
+			"text_end": 758,
+			"text": "Consensus does not grant authority—manifests and policy bundles remain the only authority sources—but consensus raises confidence and increases adversary cost by forcing corruption across multiple independent paths to move governance outcomes."
+		},
+		{
+			"start": 467.99,
+			"end": 473.29,
+			"section_id": "strategic-drivers",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 83,
+			"text": "Continuous monitoring alone cannot produce assurance in a machine-tempo enterprise."
+		},
+		{
+			"start": 473.29,
+			"end": 481.77,
+			"section_id": "strategic-drivers",
+			"block_index": 4,
+			"text_start": 84,
+			"text_end": 237,
+			"text": "Monitoring observes after-the-fact; assurance governs before-the-fact by constraining what actions are eligible under what authority and what confidence."
+		},
+		{
+			"start": 481.77,
+			"end": 490.85,
+			"section_id": "strategic-drivers",
+			"block_index": 4,
+			"text_start": 238,
+			"text_end": 391,
+			"text": "CAF therefore treats monitoring as evidence input to a governed loop, not as a substitute for decision records, enforcement points, and replayable proof."
+		},
+		{
+			"start": 490.85,
+			"end": 497.05,
+			"section_id": "strategic-drivers",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 98,
+			"text": "The core problem shifts from “can we collect evidence?” to “can we decide with evidence at tempo?”"
+		},
+		{
+			"start": 497.05,
+			"end": 499.03,
+			"section_id": "strategic-drivers",
+			"block_index": 5,
+			"text_start": 99,
+			"text_end": 120,
+			"text": "Evidence is abundant."
+		},
+		{
+			"start": 499.03,
+			"end": 501.07,
+			"section_id": "strategic-drivers",
+			"block_index": 5,
+			"text_start": 121,
+			"text_end": 152,
+			"text": "Decision-grade evidence is not."
+		},
+		{
+			"start": 501.07,
+			"end": 509.6,
+			"section_id": "strategic-drivers",
+			"block_index": 5,
+			"text_start": 153,
+			"text_end": 291,
+			"text": "CAF exists to transform raw telemetry into attributable, replayable, confidence-scored artifacts that can safely gate change and response."
+		},
+		{
+			"start": 509.6,
+			"end": 514.22,
+			"section_id": "strategic-drivers",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 72,
+			"text": "Contested and degraded environments are the baseline, not the exception."
+		},
+		{
+			"start": 514.22,
+			"end": 521.08,
+			"section_id": "strategic-drivers",
+			"block_index": 6,
+			"text_start": 73,
+			"text_end": 183,
+			"text": "CAF assumes partial connectivity, delayed evidence arrival, time skew, sensor failure, and deception attempts."
+		},
+		{
+			"start": 521.08,
+			"end": 526.6,
+			"section_id": "strategic-drivers",
+			"block_index": 6,
+			"text_start": 184,
+			"text_end": 275,
+			"text": "The control plane must degrade safely without collapsing into either paralysis or optimism."
+		},
+		{
+			"start": 526.6,
+			"end": 529.62,
+			"section_id": "strategic-drivers",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 48,
+			"text": "Interoperability and federation are unavoidable."
+		},
+		{
+			"start": 529.62,
+			"end": 531.52,
+			"section_id": "strategic-drivers",
+			"block_index": 7,
+			"text_start": 49,
+			"text_end": 77,
+			"text": "The Department is federated."
+		},
+		{
+			"start": 531.52,
+			"end": 538.86,
+			"section_id": "strategic-drivers",
+			"block_index": 7,
+			"text_start": 78,
+			"text_end": 199,
+			"text": "CAF must be protocol-neutral and vendor-neutral while enforcing a consistent policy surface across enclaves and programs."
+		},
+		{
+			"start": 538.86,
+			"end": 544.39,
+			"section_id": "strategic-drivers",
+			"block_index": 7,
+			"text_start": 200,
+			"text_end": 318,
+			"text": "That consistency is achieved through contracts and conformance, not through central procurement of a single toolchain."
+		},
+		{
+			"start": 546.94,
+			"end": 564.01,
+			"section_id": "architectural-principles",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 233,
+			"text": "CAF-RA adopts the same architecture posture used in ACP-RA and related papers: explicit authority artifacts, mediated side effects through gateways, governance-as-code with gates, evidence and replay, and degraded-mode survivability."
+		},
+		{
+			"start": 570.88,
+			"end": 577.22,
+			"section_id": "p1-producers-and-enforcers-are-non-person-entities-not-tools",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 121,
+			"text": "Evidence producers and enforcement points are actors with identity, attributes, credential lifecycle, and accountability."
+		},
+		{
+			"start": 577.22,
+			"end": 583.38,
+			"section_id": "p1-producers-and-enforcers-are-non-person-entities-not-tools",
+			"block_index": 0,
+			"text_start": 122,
+			"text_end": 230,
+			"text": "This includes autonomous validation agents and other agentic producers whose outputs may be policy-relevant."
+		},
+		{
+			"start": 583.38,
+			"end": 592.68,
+			"section_id": "p1-producers-and-enforcers-are-non-person-entities-not-tools",
+			"block_index": 0,
+			"text_start": 231,
+			"text_end": 401,
+			"text": "Anonymous producers create anonymous evidence; anonymous evidence creates unauditable governance; and unauditable governance cannot safely authorize machine-tempo action."
+		},
+		{
+			"start": 598.04,
+			"end": 604.3,
+			"section_id": "p2-centralize-policy-decisions-distribute-enforcement",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 112,
+			"text": "CAF uses a policy decision function and multiple enforcement points at the boundaries where change becomes real."
+		},
+		{
+			"start": 604.3,
+			"end": 610.25,
+			"section_id": "p2-centralize-policy-decisions-distribute-enforcement",
+			"block_index": 0,
+			"text_start": 113,
+			"text_end": 226,
+			"text": "Central decisioning without enforcement is theater; enforcement without centralized decisioning is fragmentation."
+		},
+		{
+			"start": 616.67,
+			"end": 621.85,
+			"section_id": "p3-default-deny-for-consequential-change-allow-by-explicit-tolerance",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 95,
+			"text": "Change is permitted because authority artifacts and policies allow it under defined conditions."
+		},
+		{
+			"start": 621.85,
+			"end": 628.5,
+			"section_id": "p3-default-deny-for-consequential-change-allow-by-explicit-tolerance",
+			"block_index": 0,
+			"text_start": 96,
+			"text_end": 190,
+			"text": "When authority is ambiguous or confidence is low, CAF fails safe: block, contain, or escalate."
+		},
+		{
+			"start": 632.59,
+			"end": 636.91,
+			"section_id": "p4-the-change-boundary-is-explicit",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 74,
+			"text": "Systems may compute posture, propose remediation, or recommend exceptions."
+		},
+		{
+			"start": 636.91,
+			"end": 638.95,
+			"section_id": "p4-the-change-boundary-is-explicit",
+			"block_index": 0,
+			"text_start": 75,
+			"text_end": 117,
+			"text": "They do not execute side effects directly."
+		},
+		{
+			"start": 638.95,
+			"end": 644.7,
+			"section_id": "p4-the-change-boundary-is-explicit",
+			"block_index": 0,
+			"text_start": 118,
+			"text_end": 217,
+			"text": "All consequential effects are mediated through gatekeepers that enforce policy and record evidence."
+		},
+		{
+			"start": 648.89,
+			"end": 656.43,
+			"section_id": "p5-evidence-and-replay-are-first-class",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 121,
+			"text": "CAF must support deterministic reconstruction: what was known, what was decided, what was done, and under what authority."
+		},
+		{
+			"start": 656.43,
+			"end": 660.2,
+			"section_id": "p5-evidence-and-replay-are-first-class",
+			"block_index": 0,
+			"text_start": 122,
+			"text_end": 188,
+			"text": "Without replay, continuous authorization collapses into narrative."
+		},
+		{
+			"start": 664.21,
+			"end": 668.51,
+			"section_id": "p6-rollback-and-containment-are-routine-capabilities",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 49,
+			"text": "Speed wins only when reversal is fast and scoped."
+		},
+		{
+			"start": 668.51,
+			"end": 675.22,
+			"section_id": "p6-rollback-and-containment-are-routine-capabilities",
+			"block_index": 0,
+			"text_start": 50,
+			"text_end": 157,
+			"text": "CAF treats rollback, quarantine, and compensating controls as normal operations, not heroic improvisations."
+		},
+		{
+			"start": 679.15,
+			"end": 682.95,
+			"section_id": "p7-context-is-governed-data-movement",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 58,
+			"text": "Context influences decisions; it must not grant authority."
+		},
+		{
+			"start": 682.95,
+			"end": 688.93,
+			"section_id": "p7-context-is-governed-data-movement",
+			"block_index": 0,
+			"text_start": 59,
+			"text_end": 150,
+			"text": "Context must be provenance-preserving, minimized, labeled, freshness-aware, and replayable."
+		},
+		{
+			"start": 688.93,
+			"end": 693.03,
+			"section_id": "p7-context-is-governed-data-movement",
+			"block_index": 0,
+			"text_start": 151,
+			"text_end": 233,
+			"text": "This is the assurance analogue to “context engineering is governed data movement.”"
+		},
+		{
+			"start": 697.47,
+			"end": 703.11,
+			"section_id": "p8-evaluation-and-validation-are-gates",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 91,
+			"text": "Tests, drift checks, detection-fidelity checks, and adversarial validation are not reports."
+		},
+		{
+			"start": 703.11,
+			"end": 705.4,
+			"section_id": "p8-evaluation-and-validation-are-gates",
+			"block_index": 0,
+			"text_start": 92,
+			"text_end": 133,
+			"text": "They are release gates and runtime gates."
+		},
+		{
+			"start": 710.4,
+			"end": 714.46,
+			"section_id": "p9-confidence-is-explicit-uncertainty-drives-safe-behavior",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 47,
+			"text": "CAF treats confidence as policy-relevant input."
+		},
+		{
+			"start": 714.46,
+			"end": 721.47,
+			"section_id": "p9-confidence-is-explicit-uncertainty-drives-safe-behavior",
+			"block_index": 0,
+			"text_start": 48,
+			"text_end": 155,
+			"text": "Evidence completeness, provenance, freshness, and consistency drive whether CAF allows action or escalates."
+		},
+		{
+			"start": 726.9,
+			"end": 729.84,
+			"section_id": "p10-interfaces-are-government-owned-components-are-replaceable",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 38,
+			"text": "CAF is an architecture, not a product."
+		},
+		{
+			"start": 729.84,
+			"end": 739.08,
+			"section_id": "p10-interfaces-are-government-owned-components-are-replaceable",
+			"block_index": 0,
+			"text_start": 39,
+			"text_end": 199,
+			"text": "Replaceability is enforced through stable schemas, API contracts, and conformance tests—consistent with the broader “code-as-policy/governance-as-code” posture."
+		},
+		{
+			"start": 741.82,
+			"end": 751.2,
+			"section_id": "reference-architecture-structure",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 101,
+			"text": "CAF-RA is organized as: strategic purpose, principles, technical positions, patterns, and vocabulary."
+		},
+		{
+			"start": 751.2,
+			"end": 760.8,
+			"section_id": "reference-architecture-structure",
+			"block_index": 0,
+			"text_start": 102,
+			"text_end": 280,
+			"text": "The loop provides the narrative spine; technical positions define the hard edges that make the loop governable; patterns show how to implement without prescribing a vendor stack."
+		},
+		{
+			"start": 760.8,
+			"end": 765.77,
+			"section_id": "reference-architecture-structure",
+			"block_index": 0,
+			"text_start": 281,
+			"text_end": 345,
+			"text": "This is deliberately congruent with ACP-RA’s structure and tone."
+		},
+		{
+			"start": 769.78,
+			"end": 789.12,
+			"section_id": "conceptual-view-caf-as-a-governed-loop",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 304,
+			"text": "CAF is a control system with two planes: the runtime plane, where the enterprise actually changes (factories, registries, clusters, identity, networks, data stores, mission services), and the assurance control plane, where authority, evidence, posture, decisions, and enforcement are mediated and proven."
+		},
+		{
+			"start": 789.12,
+			"end": 798.33,
+			"section_id": "conceptual-view-caf-as-a-governed-loop",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 123,
+			"text": "Here’s the minimal mental model; everything in CAF-RA is a refinement of these boxes, not an expansion into a new ontology:"
+		},
+		{
+			"start": 799.72,
+			"end": 804.61,
+			"section_id": "conceptual-view-caf-as-a-governed-loop",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 87,
+			"text": "CAF core loop with complete governance touchpoints and proof-ledger anchoring substrate"
+		},
+		{
+			"start": 806.11,
+			"end": 809.53,
+			"section_id": "core-vocabulary",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 41,
+			"text": "CAF keeps vocabulary intentionally small."
+		},
+		{
+			"start": 809.53,
+			"end": 814.91,
+			"section_id": "core-vocabulary",
+			"block_index": 0,
+			"text_start": 42,
+			"text_end": 133,
+			"text": "If the first ten pages introduce thirty nouns, the architecture will feel like bureaucracy."
+		},
+		{
+			"start": 814.91,
+			"end": 816.77,
+			"section_id": "core-vocabulary",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 31,
+			"text": "Assurance Scope Manifest (ASM)."
+		},
+		{
+			"start": 816.77,
+			"end": 823.09,
+			"section_id": "core-vocabulary",
+			"block_index": 1,
+			"text_start": 32,
+			"text_end": 134,
+			"text": "A signed, versioned artifact that represents delegated authority for assurance actions within a scope."
+		},
+		{
+			"start": 823.09,
+			"end": 831.43,
+			"section_id": "core-vocabulary",
+			"block_index": 1,
+			"text_start": 135,
+			"text_end": 258,
+			"text": "It binds four parameters that must be explicit and testable: Authority × Consequence × Environment × Uncertainty tolerance."
+		},
+		{
+			"start": 831.43,
+			"end": 837.43,
+			"section_id": "core-vocabulary",
+			"block_index": 1,
+			"text_start": 259,
+			"text_end": 365,
+			"text": "This structure mirrors the trust-scope decomposition used in the related papers, but applied to assurance."
+		},
+		{
+			"start": 837.43,
+			"end": 838.57,
+			"section_id": "core-vocabulary",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 14,
+			"text": "Policy bundle."
+		},
+		{
+			"start": 838.57,
+			"end": 845.77,
+			"section_id": "core-vocabulary",
+			"block_index": 2,
+			"text_start": 15,
+			"text_end": 108,
+			"text": "A signed, versioned set of executable rules consumed by CAF decisions and enforcement points."
+		},
+		{
+			"start": 845.77,
+			"end": 854.77,
+			"section_id": "core-vocabulary",
+			"block_index": 2,
+			"text_start": 109,
+			"text_end": 233,
+			"text": "Policy bundles encode ABAC constraints, gate conditions, exception constraints, degraded-mode rules, and action eligibility."
+		},
+		{
+			"start": 854.77,
+			"end": 855.87,
+			"section_id": "core-vocabulary",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 18,
+			"text": "Evidence envelope."
+		},
+		{
+			"start": 855.87,
+			"end": 867.97,
+			"section_id": "core-vocabulary",
+			"block_index": 3,
+			"text_start": 19,
+			"text_end": 221,
+			"text": "A sealed wrapper around an evidence event that binds producer identity, schema reference, time and clock confidence, handling labels, integrity hashes, anti-replay fields, and pointers to raw artifacts."
+		},
+		{
+			"start": 867.97,
+			"end": 880.59,
+			"section_id": "core-vocabulary",
+			"block_index": 3,
+			"text_start": 222,
+			"text_end": 439,
+			"text": "For agentic producers, the envelope also binds model/toolchain identifiers and explicit references to the governed context and tool outputs used to form the claim, so that after-action reconstruction remains possible."
+		},
+		{
+			"start": 880.59,
+			"end": 881.87,
+			"section_id": "core-vocabulary",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 16,
+			"text": "Decision record."
+		},
+		{
+			"start": 881.87,
+			"end": 898.72,
+			"section_id": "core-vocabulary",
+			"block_index": 4,
+			"text_start": 17,
+			"text_end": 263,
+			"text": "A signed record binding policy hash + ASM hash + evidence references to a decision (permit, deny, contain, require approval, advisory), with confidence, expiry, and pointers sufficient to replay the decisioning function that produced the verdict."
+		},
+		{
+			"start": 898.72,
+			"end": 900.54,
+			"section_id": "core-vocabulary",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 23,
+			"text": "Enforcement point (EP)."
+		},
+		{
+			"start": 900.54,
+			"end": 912.34,
+			"section_id": "core-vocabulary",
+			"block_index": 5,
+			"text_start": 24,
+			"text_end": 197,
+			"text": "A mediated boundary where decisions become real effects: merge gates, promotion gates, admission gates, segmentation gates, data-access gates, and response automation gates."
+		},
+		{
+			"start": 912.34,
+			"end": 913.38,
+			"section_id": "core-vocabulary",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 13,
+			"text": "Proof ledger."
+		},
+		{
+			"start": 913.38,
+			"end": 918.4,
+			"section_id": "core-vocabulary",
+			"block_index": 6,
+			"text_start": 14,
+			"text_end": 104,
+			"text": "A tamper-evident anchor for evidence envelopes, decision records, and enforcement actions."
+		},
+		{
+			"start": 918.4,
+			"end": 922.54,
+			"section_id": "core-vocabulary",
+			"block_index": 6,
+			"text_start": 105,
+			"text_end": 161,
+			"text": "Its purpose is replay and tamper detection, not novelty."
+		},
+		{
+			"start": 922.54,
+			"end": 924.02,
+			"section_id": "core-vocabulary",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 20,
+			"text": "Assurance work unit."
+		},
+		{
+			"start": 924.02,
+			"end": 927.36,
+			"section_id": "core-vocabulary",
+			"block_index": 7,
+			"text_start": 21,
+			"text_end": 63,
+			"text": "A bounded thread of assurance supervision."
+		},
+		{
+			"start": 927.36,
+			"end": 934.5,
+			"section_id": "core-vocabulary",
+			"block_index": 7,
+			"text_start": 64,
+			"text_end": 177,
+			"text": "Humans supervise work units (changes, incidents, releases, environments) rather than individual low-level events."
+		},
+		{
+			"start": 934.5,
+			"end": 942.59,
+			"section_id": "core-vocabulary",
+			"block_index": 7,
+			"text_start": 178,
+			"text_end": 292,
+			"text": "This mirrors ACP-RA’s use of work units as the supervised unit of long-running execution, translated to assurance."
+		},
+		{
+			"start": 944.18,
+			"end": 949.14,
+			"section_id": "the-caf-loop",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 68,
+			"text": "CAF is written as five verbs because the verbs are the architecture."
+		},
+		{
+			"start": 949.14,
+			"end": 956.9,
+			"section_id": "the-caf-loop",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 106,
+			"text": "CAF loop contract cards: each stage specifies question, artifact, unsafe failure mode, and primary control"
+		},
+		{
+			"start": 956.9,
+			"end": 973.22,
+			"section_id": "the-caf-loop",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 283,
+			"text": "Figure 3 defines the contract language used in the next five sections: each stage is written as a governed answer to a specific question, produces an explicit artifact, names its unsafe failure mode, and identifies the control that prevents that failure from becoming mission impact."
+		},
+		{
+			"start": 974.26,
+			"end": 978.56,
+			"section_id": "emit",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 56,
+			"text": "CAF begins by turning operational reality into evidence."
+		},
+		{
+			"start": 978.56,
+			"end": 984.1,
+			"section_id": "emit",
+			"block_index": 1,
+			"text_start": 57,
+			"text_end": 153,
+			"text": "This sounds obvious until you try to do it across enclaves, vendors, and contested environments."
+		},
+		{
+			"start": 984.1,
+			"end": 986.46,
+			"section_id": "emit",
+			"block_index": 1,
+			"text_start": 154,
+			"text_end": 188,
+			"text": "The failure mode is not “no logs.”"
+		},
+		{
+			"start": 986.46,
+			"end": 995.52,
+			"section_id": "emit",
+			"block_index": 1,
+			"text_start": 189,
+			"text_end": 341,
+			"text": "The failure mode is that evidence is not attributable, not labeled, not schema-consistent, and not confidence-scored, so it cannot safely gate anything."
+		},
+		{
+			"start": 995.52,
+			"end": 999.58,
+			"section_id": "emit",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 66,
+			"text": "CAF therefore treats evidence producers as first-class principals."
+		},
+		{
+			"start": 999.58,
+			"end": 1007.4,
+			"section_id": "emit",
+			"block_index": 2,
+			"text_start": 67,
+			"text_end": 198,
+			"text": "Evidence comes from pipelines, runtime sensors, identity systems, network controls, data-access controls, and validation harnesses."
+		},
+		{
+			"start": 1007.4,
+			"end": 1018.02,
+			"section_id": "emit",
+			"block_index": 2,
+			"text_start": 199,
+			"text_end": 378,
+			"text": "But “comes from” is not enough: each producer must be onboarded as a non-person entity with identity and lifecycle controls, because evidence without provenance becomes narrative."
+		},
+		{
+			"start": 1018.02,
+			"end": 1028.4,
+			"section_id": "emit",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 187,
+			"text": "In an agentic enterprise, some evidence is generated by reasoning systems rather than sensors: autonomous validators, triage agents, detection-tuning agents, and response planning agents."
+		},
+		{
+			"start": 1028.4,
+			"end": 1032.2,
+			"section_id": "emit",
+			"block_index": 3,
+			"text_start": 188,
+			"text_end": 231,
+			"text": "CAF treats these as producers, not oracles."
+		},
+		{
+			"start": 1032.2,
+			"end": 1045.08,
+			"section_id": "emit",
+			"block_index": 3,
+			"text_start": 232,
+			"text_end": 474,
+			"text": "Their outputs become decision-grade only when the producer is an attributable principal and the output is sealed into an envelope that binds inputs, confidence, and provenance so the Department can later reconstruct what was asserted and why."
+		},
+		{
+			"start": 1045.08,
+			"end": 1062.95,
+			"section_id": "emit",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 310,
+			"text": "The EMIT contract is explicit: it answers “what changed, and who is asserting it?”; it emits a sealed evidence envelope from an attributable producer; its unsafe failure mode is anonymous or spoofed claims entering governance; and its primary control is identity-bound producer admission plus envelope sealing."
+		},
+		{
+			"start": 1062.95,
+			"end": 1067.43,
+			"section_id": "emit",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 71,
+			"text": "Technical position (EMIT-1): Producers MUST be attributable principals."
+		},
+		{
+			"start": 1067.43,
+			"end": 1076.31,
+			"section_id": "emit",
+			"block_index": 5,
+			"text_start": 72,
+			"text_end": 202,
+			"text": "Every producer that can influence posture or gating MUST have identity, credentials, and attributes sufficient for ABAC and audit."
+		},
+		{
+			"start": 1076.31,
+			"end": 1084.27,
+			"section_id": "emit",
+			"block_index": 5,
+			"text_start": 203,
+			"text_end": 334,
+			"text": "“The scanner said…” is not an assurance claim unless “scanner” is a principal whose evidence can be verified, rotated, and revoked."
+		},
+		{
+			"start": 1084.27,
+			"end": 1093.93,
+			"section_id": "emit",
+			"block_index": 5,
+			"text_start": 335,
+			"text_end": 470,
+			"text": "This aligns directly to the control-plane posture in ACP-RA: identity for non-person entities is the foundation of governed automation."
+		},
+		{
+			"start": 1093.93,
+			"end": 1099.17,
+			"section_id": "emit",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 82,
+			"text": "Technical position (EMIT-2): Emissions MUST be sealable into an evidence envelope."
+		},
+		{
+			"start": 1099.17,
+			"end": 1102.75,
+			"section_id": "emit",
+			"block_index": 6,
+			"text_start": 83,
+			"text_end": 141,
+			"text": "CAF does not mandate what every producer emits internally."
+		},
+		{
+			"start": 1102.75,
+			"end": 1108.41,
+			"section_id": "emit",
+			"block_index": 6,
+			"text_start": 142,
+			"text_end": 248,
+			"text": "It mandates that what enters the fabric can be sealed into a standard envelope and verified independently."
+		},
+		{
+			"start": 1108.41,
+			"end": 1112.71,
+			"section_id": "emit",
+			"block_index": 6,
+			"text_start": 249,
+			"text_end": 320,
+			"text": "Producers that cannot be enveloped cannot be treated as decision-grade."
+		},
+		{
+			"start": 1112.71,
+			"end": 1116.91,
+			"section_id": "emit",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 75,
+			"text": "Technical position (EMIT-3): Continuous validation is an evidence producer."
+		},
+		{
+			"start": 1116.91,
+			"end": 1123.99,
+			"section_id": "emit",
+			"block_index": 7,
+			"text_start": 76,
+			"text_end": 188,
+			"text": "CAF integrates autonomous assessment concepts by treating validation outcomes as first-class evidence emissions."
+		},
+		{
+			"start": 1123.99,
+			"end": 1131.83,
+			"section_id": "emit",
+			"block_index": 7,
+			"text_start": 189,
+			"text_end": 317,
+			"text": "Scenario-as-code suites, adversarial emulation (bounded), drift probes, and detection-fidelity checks are not separate programs."
+		},
+		{
+			"start": 1131.83,
+			"end": 1137.15,
+			"section_id": "emit",
+			"block_index": 7,
+			"text_start": 318,
+			"text_end": 421,
+			"text": "They are producers that emit evidence with the same integrity and labeling rules as any other producer."
+		},
+		{
+			"start": 1137.15,
+			"end": 1146.65,
+			"section_id": "emit",
+			"block_index": 8,
+			"text_start": 0,
+			"text_end": 160,
+			"text": "This is the point where CAF gains power without gaining complexity: validation is not a new plane; it is a privileged emitter whose outputs are policy-relevant."
+		},
+		{
+			"start": 1146.65,
+			"end": 1151.75,
+			"section_id": "emit",
+			"block_index": 9,
+			"text_start": 0,
+			"text_end": 73,
+			"text": "Technical position (EMIT-4): Agentic assertions MUST be provenance-bound."
+		},
+		{
+			"start": 1151.75,
+			"end": 1163.67,
+			"section_id": "emit",
+			"block_index": 9,
+			"text_start": 74,
+			"text_end": 298,
+			"text": "When a producer’s output is derived from model reasoning, the evidence envelope MUST include a model identifier/version, policy-governed context references, and a rationale pointer sufficient for after-action reconstruction."
+		},
+		{
+			"start": 1163.67,
+			"end": 1170.1,
+			"section_id": "emit",
+			"block_index": 9,
+			"text_start": 299,
+			"text_end": 401,
+			"text": "Agent outputs without provenance are advisory at most and MUST NOT directly gate consequential change."
+		},
+		{
+			"start": 1172.37,
+			"end": 1178.13,
+			"section_id": "enrich",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 95,
+			"text": "ENRICH is the most important word in the loop, because it is where “telemetry” becomes “proof.”"
+		},
+		{
+			"start": 1178.13,
+			"end": 1183.65,
+			"section_id": "enrich",
+			"block_index": 1,
+			"text_start": 96,
+			"text_end": 184,
+			"text": "CAF’s ENRICH function is a gateway that normalizes, labels, seals, and anchors evidence."
+		},
+		{
+			"start": 1183.65,
+			"end": 1193.49,
+			"section_id": "enrich",
+			"block_index": 1,
+			"text_start": 185,
+			"text_end": 364,
+			"text": "The gateway is a security boundary: it is where the Department prevents replay, schema confusion, mislabeled data movement, and producer spoofing from becoming governance failure."
+		},
+		{
+			"start": 1193.49,
+			"end": 1198.73,
+			"section_id": "enrich",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 71,
+			"text": "Agentic systems expand the same failure modes ENRICH exists to prevent."
+		},
+		{
+			"start": 1198.73,
+			"end": 1206.89,
+			"section_id": "enrich",
+			"block_index": 2,
+			"text_start": 72,
+			"text_end": 200,
+			"text": "Context can be spoofed, tool outputs can be substituted, and ungoverned retrieval can smuggle mislabeled data across boundaries."
+		},
+		{
+			"start": 1206.89,
+			"end": 1217.23,
+			"section_id": "enrich",
+			"block_index": 2,
+			"text_start": 201,
+			"text_end": 385,
+			"text": "ENRICH therefore treats “context” and “agent outputs” as data that must be admitted, labeled, and anchored under the same discipline as any other evidence, or it is not decision-grade."
+		},
+		{
+			"start": 1217.23,
+			"end": 1239.18,
+			"section_id": "enrich",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 354,
+			"text": "The ENRICH contract is explicit: it answers “is this evidence admissible, transportable, and replay-safe?”; it emits labeled and anchored evidence ready for policy use; its unsafe failure mode is schema confusion, replay, or mislabeled movement; and its primary control is a governed ingestion gateway that verifies, labels, and anchors before admission."
+		},
+		{
+			"start": 1239.18,
+			"end": 1247.7,
+			"section_id": "enrich",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 125,
+			"text": "ENRICH gateway threat-controls: producer admission, anti-replay/schema/label controls, quarantine, and proof-ledger anchoring"
+		},
+		{
+			"start": 1247.7,
+			"end": 1253.38,
+			"section_id": "enrich",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 90,
+			"text": "Technical position (ENRICH-1): Evidence ingestion MUST be a gateway, not an open endpoint."
+		},
+		{
+			"start": 1253.38,
+			"end": 1269.06,
+			"section_id": "enrich",
+			"block_index": 5,
+			"text_start": 91,
+			"text_end": 348,
+			"text": "CAF requires an ingestion gateway that verifies signatures (or applies sealing signatures where appropriate), enforces schema compatibility, applies labeling rules, checks anti-replay fields, and enforces throttling and quarantine for misbehaving producers."
+		},
+		{
+			"start": 1269.06,
+			"end": 1275.92,
+			"section_id": "enrich",
+			"block_index": 5,
+			"text_start": 349,
+			"text_end": 451,
+			"text": "If ingestion is not a gate, then adversaries—and accidental misconfiguration—can inject false posture."
+		},
+		{
+			"start": 1275.92,
+			"end": 1280.06,
+			"section_id": "enrich",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 69,
+			"text": "Technical position (ENRICH-2): Evidence MUST be labeled at ingestion."
+		},
+		{
+			"start": 1280.06,
+			"end": 1283.38,
+			"section_id": "enrich",
+			"block_index": 6,
+			"text_start": 70,
+			"text_end": 120,
+			"text": "Cross-enclave operation cannot be bolted on later."
+		},
+		{
+			"start": 1283.38,
+			"end": 1287.64,
+			"section_id": "enrich",
+			"block_index": 6,
+			"text_start": 121,
+			"text_end": 199,
+			"text": "Evidence must carry handling metadata from the moment it is admitted into CAF."
+		},
+		{
+			"start": 1287.64,
+			"end": 1292.72,
+			"section_id": "enrich",
+			"block_index": 6,
+			"text_start": 200,
+			"text_end": 280,
+			"text": "Labeling is not a UI attribute; it is part of the security and governance model."
+		},
+		{
+			"start": 1292.72,
+			"end": 1296.38,
+			"section_id": "enrich",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 68,
+			"text": "Technical position (ENRICH-3): Evidence MUST be anchored for replay."
+		},
+		{
+			"start": 1296.38,
+			"end": 1304.4,
+			"section_id": "enrich",
+			"block_index": 7,
+			"text_start": 69,
+			"text_end": 200,
+			"text": "CAF requires that evidence envelopes are anchored in a tamper-evident mechanism (proof ledger) and retained with queryable indices."
+		},
+		{
+			"start": 1304.4,
+			"end": 1313.6,
+			"section_id": "enrich",
+			"block_index": 7,
+			"text_start": 201,
+			"text_end": 366,
+			"text": "You cannot do continuous authorization or credible after-action reconstruction if evidence can be silently altered or is not replayable at the same semantic version."
+		},
+		{
+			"start": 1313.6,
+			"end": 1320.65,
+			"section_id": "enrich",
+			"block_index": 7,
+			"text_start": 367,
+			"text_end": 467,
+			"text": "This is the same “evidence and replay” posture that ACP-RA treats as baseline for governed autonomy."
+		},
+		{
+			"start": 1320.65,
+			"end": 1326.71,
+			"section_id": "enrich",
+			"block_index": 8,
+			"text_start": 0,
+			"text_end": 92,
+			"text": "Technical position (ENRICH-4): Schema discipline MUST exist, but it is not the mental model."
+		},
+		{
+			"start": 1326.71,
+			"end": 1333.31,
+			"section_id": "enrich",
+			"block_index": 8,
+			"text_start": 93,
+			"text_end": 200,
+			"text": "CAF requires schema versioning rules and compatibility policies because replay depends on stable semantics."
+		},
+		{
+			"start": 1333.31,
+			"end": 1340.95,
+			"section_id": "enrich",
+			"block_index": 8,
+			"text_start": 201,
+			"text_end": 324,
+			"text": "But schema registries and mapping layers belong under ENRICH as implementation detail, not as top-level architecture nouns."
+		},
+		{
+			"start": 1340.95,
+			"end": 1345.25,
+			"section_id": "enrich",
+			"block_index": 9,
+			"text_start": 0,
+			"text_end": 66,
+			"text": "ENRICH is also where CAF performs controlled context augmentation."
+		},
+		{
+			"start": 1345.25,
+			"end": 1354.01,
+			"section_id": "enrich",
+			"block_index": 9,
+			"text_start": 67,
+			"text_end": 203,
+			"text": "It adds producer metadata (provenance score, freshness, attestation state), but it does not allow arbitrary context to become authority."
+		},
+		{
+			"start": 1354.01,
+			"end": 1355.47,
+			"section_id": "enrich",
+			"block_index": 9,
+			"text_start": 204,
+			"text_end": 225,
+			"text": "Context remains data."
+		},
+		{
+			"start": 1355.47,
+			"end": 1358.32,
+			"section_id": "enrich",
+			"block_index": 9,
+			"text_start": 226,
+			"text_end": 265,
+			"text": "Authority remains manifests and policy."
+		},
+		{
+			"start": 1359.99,
+			"end": 1366.27,
+			"section_id": "score",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 115,
+			"text": "SCORE converts decision-grade evidence into a posture statement that can be used to gate change and bound response."
+		},
+		{
+			"start": 1366.27,
+			"end": 1368.61,
+			"section_id": "score",
+			"block_index": 1,
+			"text_start": 116,
+			"text_end": 146,
+			"text": "The key idea is not “a score.”"
+		},
+		{
+			"start": 1368.61,
+			"end": 1376.97,
+			"section_id": "score",
+			"block_index": 1,
+			"text_start": 147,
+			"text_end": 277,
+			"text": "The key idea is decision-grade posture with explicit confidence, so that uncertainty drives safe behavior rather than hidden risk."
+		},
+		{
+			"start": 1376.97,
+			"end": 1379.93,
+			"section_id": "score",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 46,
+			"text": "CAF assumes that posture is multi-dimensional."
+		},
+		{
+			"start": 1379.93,
+			"end": 1388.45,
+			"section_id": "score",
+			"block_index": 2,
+			"text_start": 47,
+			"text_end": 194,
+			"text": "It includes supply chain integrity, configuration drift, identity posture, network boundary fidelity, detection readiness, and validation outcomes."
+		},
+		{
+			"start": 1388.45,
+			"end": 1392.03,
+			"section_id": "score",
+			"block_index": 2,
+			"text_start": 195,
+			"text_end": 255,
+			"text": "Some of these can be measured directly; others are inferred."
+		},
+		{
+			"start": 1392.03,
+			"end": 1394.31,
+			"section_id": "score",
+			"block_index": 2,
+			"text_start": 256,
+			"text_end": 288,
+			"text": "CAF does not prohibit inference."
+		},
+		{
+			"start": 1394.31,
+			"end": 1395.97,
+			"section_id": "score",
+			"block_index": 2,
+			"text_start": 289,
+			"text_end": 319,
+			"text": "It prohibits opaque inference."
+		},
+		{
+			"start": 1395.97,
+			"end": 1407.63,
+			"section_id": "score",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 180,
+			"text": "SCORE therefore must support adjudication across multiple independent producers: sensors collect, assessors augment, the ensemble judges, and CAF records the basis for the verdict."
+		},
+		{
+			"start": 1407.63,
+			"end": 1429.85,
+			"section_id": "score",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 387,
+			"text": "This can be implemented as “swarm voting” in operational terms: a governed set of attributable principals emit posture-relevant claims with explicit rationales; SCORE aggregates them into a confidence-bearing posture statement; and the system preserves both the consensus and the dissent so the Department can later reconstruct why the decisioning function trusted one path over another."
+		},
+		{
+			"start": 1429.85,
+			"end": 1446.85,
+			"section_id": "score",
+			"block_index": 4,
+			"text_start": 388,
+			"text_end": 664,
+			"text": "For quorum purposes, “independent” means producers drawn from disjoint classes (e.g., distinct telemetry stacks + distinct validation methods + distinct agentic assessors); correlated producers SHOULD be treated as one vote to avoid false confidence from shared failure modes."
+		},
+		{
+			"start": 1446.85,
+			"end": 1451.75,
+			"section_id": "score",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 66,
+			"text": "Swarm adjudication does not relax CAF’s authority/data separation."
+		},
+		{
+			"start": 1451.75,
+			"end": 1456.47,
+			"section_id": "score",
+			"block_index": 5,
+			"text_start": 67,
+			"text_end": 148,
+			"text": "Votes and ensembles inform the decisioning function; they never become authority."
+		},
+		{
+			"start": 1456.47,
+			"end": 1468.11,
+			"section_id": "score",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 185,
+			"text": "Signed policy bundles MUST define quorum thresholds, producer weighting, and outlier rejection criteria, and decision records MUST capture that adjudication rule so teams can replay it."
+		},
+		{
+			"start": 1468.11,
+			"end": 1473.79,
+			"section_id": "score",
+			"block_index": 6,
+			"text_start": 186,
+			"text_end": 288,
+			"text": "Policy owners set these adjudication parameters explicitly, and reviewers test them before deployment."
+		},
+		{
+			"start": 1473.79,
+			"end": 1487.52,
+			"section_id": "score",
+			"block_index": 6,
+			"text_start": 289,
+			"text_end": 506,
+			"text": "The decision record remains the accountable artifact: it binds manifest + policy hash to the evidence set, including the vote set and dissent references, and records why CAF permitted, denied, contained, or escalated."
+		},
+		{
+			"start": 1487.52,
+			"end": 1504.9,
+			"section_id": "score",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 289,
+			"text": "Technical position (SCORE-4): For moderate and higher consequence tiers, CAF SHOULD require corroboration across independent producers (including agentic assessors) and MUST preserve the adjudication set—consensus and dissent—as replayable evidence references bound to the decision record."
+		},
+		{
+			"start": 1504.9,
+			"end": 1526.52,
+			"section_id": "score",
+			"block_index": 7,
+			"text_start": 290,
+			"text_end": 639,
+			"text": "The SCORE contract is explicit: it answers “given admitted evidence, what is posture now and how certain are we?”; it emits confidence-bearing posture claims traceable to evidence IDs; its unsafe failure mode is opaque scoring that is treated as authority; and its primary control is explainability with authority/data separation enforced in policy."
+		},
+		{
+			"start": 1526.52,
+			"end": 1531.2,
+			"section_id": "score",
+			"block_index": 8,
+			"text_start": 0,
+			"text_end": 70,
+			"text": "Technical position (SCORE-1): Posture outputs MUST include confidence."
+		},
+		{
+			"start": 1531.2,
+			"end": 1539.96,
+			"section_id": "score",
+			"block_index": 8,
+			"text_start": 71,
+			"text_end": 225,
+			"text": "Every posture claim used for gating or enforcement must include confidence fields driven by evidence completeness, provenance, freshness, and consistency."
+		},
+		{
+			"start": 1539.96,
+			"end": 1544.54,
+			"section_id": "score",
+			"block_index": 8,
+			"text_start": 226,
+			"text_end": 292,
+			"text": "When confidence drops, CAF must tighten authority and/or escalate."
+		},
+		{
+			"start": 1544.54,
+			"end": 1549.12,
+			"section_id": "score",
+			"block_index": 8,
+			"text_start": 293,
+			"text_end": 365,
+			"text": "This is the assurance analogue to uncertainty tolerance in trust scopes."
+		},
+		{
+			"start": 1549.12,
+			"end": 1554.52,
+			"section_id": "score",
+			"block_index": 9,
+			"text_start": 0,
+			"text_end": 79,
+			"text": "Technical position (SCORE-2): Posture MUST be explainable back to evidence IDs."
+		},
+		{
+			"start": 1554.52,
+			"end": 1566.56,
+			"section_id": "score",
+			"block_index": 9,
+			"text_start": 80,
+			"text_end": 267,
+			"text": "If an AO, commander, or platform lead cannot drill from “red posture” to “these evidence envelopes caused this policy decision,” the control plane becomes distrusted and will be bypassed."
+		},
+		{
+			"start": 1566.56,
+			"end": 1570.51,
+			"section_id": "score",
+			"block_index": 9,
+			"text_start": 268,
+			"text_end": 338,
+			"text": "Explainability is not a dashboard feature; it is an audit requirement."
+		},
+		{
+			"start": 1570.51,
+			"end": 1575.37,
+			"section_id": "score",
+			"block_index": 10,
+			"text_start": 0,
+			"text_end": 68,
+			"text": "Technical position (SCORE-3): SCORE MUST not be an authority source."
+		},
+		{
+			"start": 1575.37,
+			"end": 1579.09,
+			"section_id": "score",
+			"block_index": 10,
+			"text_start": 69,
+			"text_end": 129,
+			"text": "A score can influence decisions; it cannot grant privileges."
+		},
+		{
+			"start": 1579.09,
+			"end": 1584.09,
+			"section_id": "score",
+			"block_index": 10,
+			"text_start": 130,
+			"text_end": 220,
+			"text": "The only authority sources are authenticated principals and signed manifests and policies."
+		},
+		{
+			"start": 1584.09,
+			"end": 1595.15,
+			"section_id": "score",
+			"block_index": 10,
+			"text_start": 221,
+			"text_end": 386,
+			"text": "This separation prevents “model says allow” from becoming accidental authority, which is the same separation ACP-RA draws between authority sources and data sources."
+		},
+		{
+			"start": 1595.15,
+			"end": 1602.71,
+			"section_id": "score",
+			"block_index": 11,
+			"text_start": 0,
+			"text_end": 115,
+			"text": "CAF may implement SCORE using graphs, attack-path reasoning, ensemble scoring, Bayesian inference, or simple rules."
+		},
+		{
+			"start": 1602.71,
+			"end": 1608.99,
+			"section_id": "score",
+			"block_index": 11,
+			"text_start": 116,
+			"text_end": 225,
+			"text": "The architecture does not care, as long as the outputs remain replayable, confidence-scored, and explainable."
+		},
+		{
+			"start": 1608.99,
+			"end": 1613.58,
+			"section_id": "score",
+			"block_index": 11,
+			"text_start": 226,
+			"text_end": 322,
+			"text": "Advanced techniques belong to high-assurance profiles; they should not complicate the core loop."
+		},
+		{
+			"start": 1614.85,
+			"end": 1621.05,
+			"section_id": "surface",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 108,
+			"text": "SURFACE exists because human authority remains the ultimate authority, even when execution is machine-speed."
+		},
+		{
+			"start": 1621.05,
+			"end": 1634.43,
+			"section_id": "surface",
+			"block_index": 1,
+			"text_start": 109,
+			"text_end": 335,
+			"text": "CAF therefore treats human supervision as a first-class function: the system must show its work, make decision boundaries explicit, and provide fast, governed paths for exceptions and overrides without destroying auditability."
+		},
+		{
+			"start": 1634.43,
+			"end": 1638.81,
+			"section_id": "surface",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 69,
+			"text": "SURFACE is also where CAF becomes operational rather than conceptual."
+		},
+		{
+			"start": 1638.81,
+			"end": 1643.01,
+			"section_id": "surface",
+			"block_index": 2,
+			"text_start": 70,
+			"text_end": 137,
+			"text": "A control plane that is not operationally usable becomes shadow IT."
+		},
+		{
+			"start": 1643.01,
+			"end": 1645.66,
+			"section_id": "surface",
+			"block_index": 2,
+			"text_start": 138,
+			"text_end": 174,
+			"text": "SURFACE is how CAF earns legitimacy."
+		},
+		{
+			"start": 1645.66,
+			"end": 1667.72,
+			"section_id": "surface",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 372,
+			"text": "The SURFACE contract is explicit: it answers “what decision is pending, under what authority, and with what evidence?”; it emits a supervised assurance work unit with drillable traceability; its unsafe failure mode is dashboard theater or human bypass; and its primary control is decision surfaces that preserve provenance, exception discipline, and review accountability."
+		},
+		{
+			"start": 1667.72,
+			"end": 1672.68,
+			"section_id": "surface",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 78,
+			"text": "Technical position (SURFACE-1): CAF MUST provide a drillable decision surface."
+		},
+		{
+			"start": 1672.68,
+			"end": 1680.98,
+			"section_id": "surface",
+			"block_index": 4,
+			"text_start": 79,
+			"text_end": 208,
+			"text": "The decision surface must show posture, confidence, and change over time, and allow drill-down to the evidence and policies used."
+		},
+		{
+			"start": 1680.98,
+			"end": 1684.58,
+			"section_id": "surface",
+			"block_index": 4,
+			"text_start": 209,
+			"text_end": 256,
+			"text": "“Green/red” without provenance becomes theater."
+		},
+		{
+			"start": 1684.58,
+			"end": 1690.78,
+			"section_id": "surface",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 89,
+			"text": "Technical position (SURFACE-2): CAF MUST surface “assurance work units,” not just events."
+		},
+		{
+			"start": 1690.78,
+			"end": 1696.7,
+			"section_id": "surface",
+			"block_index": 5,
+			"text_start": 90,
+			"text_end": 191,
+			"text": "Humans supervise bounded threads: a release, an incident, a platform baseline, a mission environment."
+		},
+		{
+			"start": 1696.7,
+			"end": 1706.44,
+			"section_id": "surface",
+			"block_index": 5,
+			"text_start": 192,
+			"text_end": 330,
+			"text": "Surfacing work units prevents supervision from devolving into log watching, and mirrors ACP-RA’s work-unit model for scalable supervision."
+		},
+		{
+			"start": 1706.44,
+			"end": 1712.58,
+			"section_id": "surface",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 94,
+			"text": "Technical position (SURFACE-3): Cross-enclave posture summaries MUST be first-class artifacts."
+		},
+		{
+			"start": 1712.58,
+			"end": 1715.3,
+			"section_id": "surface",
+			"block_index": 6,
+			"text_start": 95,
+			"text_end": 143,
+			"text": "Federation cannot require raw evidence movement."
+		},
+		{
+			"start": 1715.3,
+			"end": 1723.24,
+			"section_id": "surface",
+			"block_index": 6,
+			"text_start": 144,
+			"text_end": 280,
+			"text": "CAF therefore treats posture summaries and approved evidence packages as portable artifacts with defined schemas and minimization rules."
+		},
+		{
+			"start": 1723.24,
+			"end": 1727.98,
+			"section_id": "surface",
+			"block_index": 6,
+			"text_start": 281,
+			"text_end": 376,
+			"text": "SURFACE includes “what can be shared” views by design, rather than by ad hoc report generation."
+		},
+		{
+			"start": 1729.07,
+			"end": 1732.17,
+			"section_id": "act",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 30,
+			"text": "ACT is where CAF becomes real."
+		},
+		{
+			"start": 1732.17,
+			"end": 1738.97,
+			"section_id": "act",
+			"block_index": 1,
+			"text_start": 31,
+			"text_end": 144,
+			"text": "If CAF cannot mediate and enforce at the boundaries where change becomes irreversible, it is not a control plane."
+		},
+		{
+			"start": 1738.97,
+			"end": 1740.45,
+			"section_id": "act",
+			"block_index": 1,
+			"text_start": 145,
+			"text_end": 160,
+			"text": "It is advisory."
+		},
+		{
+			"start": 1740.45,
+			"end": 1743.99,
+			"section_id": "act",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 47,
+			"text": "ACT is also where CAF must be most disciplined."
+		},
+		{
+			"start": 1743.99,
+			"end": 1748.81,
+			"section_id": "act",
+			"block_index": 2,
+			"text_start": 48,
+			"text_end": 118,
+			"text": "Unbounded automation is not acceleration; it is fragile risk transfer."
+		},
+		{
+			"start": 1748.81,
+			"end": 1756.07,
+			"section_id": "act",
+			"block_index": 2,
+			"text_start": 119,
+			"text_end": 235,
+			"text": "CAF uses consequence tiers and bounded orchestration so that action remains attributable, reversible, and contained."
+		},
+		{
+			"start": 1756.07,
+			"end": 1761.81,
+			"section_id": "act",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 81,
+			"text": "In agentic operations, autonomous agents may propose and execute bounded actions."
+		},
+		{
+			"start": 1761.81,
+			"end": 1766.27,
+			"section_id": "act",
+			"block_index": 3,
+			"text_start": 82,
+			"text_end": 148,
+			"text": "CAF’s rule is simple: agents do not execute side effects directly."
+		},
+		{
+			"start": 1766.27,
+			"end": 1777.57,
+			"section_id": "act",
+			"block_index": 3,
+			"text_start": 149,
+			"text_end": 352,
+			"text": "All consequential effects are mediated through enforcement points that verify decision records, enforce consequence-tier constraints, apply rate limits, and preserve rollback and verification discipline."
+		},
+		{
+			"start": 1777.57,
+			"end": 1781.02,
+			"section_id": "act",
+			"block_index": 3,
+			"text_start": 353,
+			"text_end": 415,
+			"text": "This makes agentic speed compatible with governable authority."
+		},
+		{
+			"start": 1782.25,
+			"end": 1785.13,
+			"section_id": "act",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 45,
+			"text": "Sensor-to-swarm-to-verified-remediation loop."
+		},
+		{
+			"start": 1785.13,
+			"end": 1805.63,
+			"section_id": "act",
+			"block_index": 4,
+			"text_start": 46,
+			"text_end": 362,
+			"text": "Sensors emit sealed evidence; an assurance swarm adjudicates with quorum/outlier rejection to produce posture + confidence and bounded recommendations; policy + manifests issue a signed decision record; enforcement points execute bounded action; independent verification closes the loop and anchors proof for replay."
+		},
+		{
+			"start": 1805.63,
+			"end": 1809.23,
+			"section_id": "act",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 47,
+			"text": "Automated remediation in CAF is not “auto-fix.”"
+		},
+		{
+			"start": 1809.23,
+			"end": 1813.43,
+			"section_id": "act",
+			"block_index": 5,
+			"text_start": 48,
+			"text_end": 117,
+			"text": "It is governed change executed at machine tempo under explicit scope."
+		},
+		{
+			"start": 1813.43,
+			"end": 1822.07,
+			"section_id": "act",
+			"block_index": 5,
+			"text_start": 118,
+			"text_end": 258,
+			"text": "Drift and issues are detected through EMIT/ENRICH, adjudicated through SCORE, and surfaced as supervised work units with traceable evidence."
+		},
+		{
+			"start": 1822.07,
+			"end": 1828.93,
+			"section_id": "act",
+			"block_index": 6,
+			"text_start": 0,
+			"text_end": 112,
+			"text": "Remediation agents then propose bounded plans that are attributable, consequence-tiered, and verification-first."
+		},
+		{
+			"start": 1828.93,
+			"end": 1841.13,
+			"section_id": "act",
+			"block_index": 6,
+			"text_start": 113,
+			"text_end": 309,
+			"text": "The plan is itself evidence: it must reference the triggering envelopes, declare intended effects and blast radius, and specify how independent verification will confirm success or force rollback."
+		},
+		{
+			"start": 1841.13,
+			"end": 1847.47,
+			"section_id": "act",
+			"block_index": 7,
+			"text_start": 0,
+			"text_end": 93,
+			"text": "When policy and confidence allow, CAF authorizes remediation only through enforcement points."
+		},
+		{
+			"start": 1847.47,
+			"end": 1858.89,
+			"section_id": "act",
+			"block_index": 7,
+			"text_start": 94,
+			"text_end": 305,
+			"text": "Agents do not execute side effects directly; they submit plans and requests that enforcement points validate against signed decision records, rate limits, rollback requirements, and consequence-tier constraints."
+		},
+		{
+			"start": 1858.89,
+			"end": 1865.29,
+			"section_id": "act",
+			"block_index": 8,
+			"text_start": 0,
+			"text_end": 107,
+			"text": "After execution, ACT emits action evidence and requires independent verification signals to close the loop."
+		},
+		{
+			"start": 1865.29,
+			"end": 1878.15,
+			"section_id": "act",
+			"block_index": 8,
+			"text_start": 108,
+			"text_end": 311,
+			"text": "If verification fails or confidence collapses, CAF tightens authority automatically—contain, reduce privileges, and escalate—rather than allowing “optimistic remediation” to become drift by another name."
+		},
+		{
+			"start": 1878.15,
+			"end": 1879.75,
+			"section_id": "act",
+			"block_index": 9,
+			"text_start": 0,
+			"text_end": 15,
+			"text": "Agents propose."
+		},
+		{
+			"start": 1879.75,
+			"end": 1881.65,
+			"section_id": "act",
+			"block_index": 9,
+			"text_start": 16,
+			"text_end": 43,
+			"text": "Enforcement points execute."
+		},
+		{
+			"start": 1881.65,
+			"end": 1883.75,
+			"section_id": "act",
+			"block_index": 9,
+			"text_start": 44,
+			"text_end": 73,
+			"text": "Verification closes the loop."
+		},
+		{
+			"start": 1883.75,
+			"end": 1906.26,
+			"section_id": "act",
+			"block_index": 10,
+			"text_start": 0,
+			"text_end": 383,
+			"text": "The ACT contract is explicit: it answers “what bounded action is eligible now?”; it emits an action record cryptographically bound to a decision record and verification evidence; its unsafe failure mode is unmediated side effects or runaway remediation; and its primary control is enforcement-point mediation with consequence-tier constraints, rollback, and independent verification."
+		},
+		{
+			"start": 1906.26,
+			"end": 1912.68,
+			"section_id": "act",
+			"block_index": 11,
+			"text_start": 0,
+			"text_end": 96,
+			"text": "Figures 5 through 7 should be read as one continuous doctrine, not three separate illustrations."
+		},
+		{
+			"start": 1912.68,
+			"end": 1918.4,
+			"section_id": "act",
+			"block_index": 11,
+			"text_start": 97,
+			"text_end": 188,
+			"text": "Figure 5 shows how consequence tiers mechanize risk tolerance into enforceable constraints."
+		},
+		{
+			"start": 1918.4,
+			"end": 1937.32,
+			"section_id": "act",
+			"block_index": 11,
+			"text_start": 189,
+			"text_end": 495,
+			"text": "Figure 6 shows the sensor-to-swarm-to-verified-remediation loop: sensors and assessors produce evidence, swarm adjudication produces posture and bounded recommendations, policy and manifests issue the decision record, enforcement points execute bounded action, and independent verification closes the loop."
+		},
+		{
+			"start": 1937.32,
+			"end": 1945.54,
+			"section_id": "act",
+			"block_index": 11,
+			"text_start": 496,
+			"text_end": 631,
+			"text": "Figure 7 shows the replay chain that proves, after the fact, what was known, what was decided, and what was done under which authority."
+		},
+		{
+			"start": 1945.54,
+			"end": 1950.88,
+			"section_id": "act",
+			"block_index": 12,
+			"text_start": 0,
+			"text_end": 78,
+			"text": "Technical position (ACT-1): No consequential action without a decision record."
+		},
+		{
+			"start": 1950.88,
+			"end": 1959.64,
+			"section_id": "act",
+			"block_index": 12,
+			"text_start": 79,
+			"text_end": 211,
+			"text": "Any enforcement beyond advisory MUST be preceded by a signed decision record binding evidence references, policy hash, and ASM hash."
+		},
+		{
+			"start": 1959.64,
+			"end": 1965.34,
+			"section_id": "act",
+			"block_index": 12,
+			"text_start": 212,
+			"text_end": 292,
+			"text": "This single position prevents silent operator drift and silent automation drift."
+		},
+		{
+			"start": 1965.34,
+			"end": 1971.2,
+			"section_id": "act",
+			"block_index": 13,
+			"text_start": 0,
+			"text_end": 86,
+			"text": "Technical position (ACT-2): Consequence tiers MUST constrain authority and automation."
+		},
+		{
+			"start": 1971.2,
+			"end": 1976.14,
+			"section_id": "act",
+			"block_index": 13,
+			"text_start": 87,
+			"text_end": 157,
+			"text": "CAF must represent consequence explicitly and enforce it mechanically."
+		},
+		{
+			"start": 1976.14,
+			"end": 1986.0,
+			"section_id": "act",
+			"block_index": 13,
+			"text_start": 158,
+			"text_end": 338,
+			"text": "Low consequence allows automation; high consequence requires stronger evidence thresholds, explicit approvals, dual control, tighter rate limits, and tighter rollback requirements."
+		},
+		{
+			"start": 1986.0,
+			"end": 1993.32,
+			"section_id": "act",
+			"block_index": 13,
+			"text_start": 339,
+			"text_end": 441,
+			"text": "This is how CAF turns “risk tolerance” from a meeting artifact into an enforceable runtime constraint."
+		},
+		{
+			"start": 1993.32,
+			"end": 2001.89,
+			"section_id": "act",
+			"block_index": 13,
+			"text_start": 442,
+			"text_end": 593,
+			"text": "Figure 5 illustrates the minimal tier ladder and the way higher consequence mechanically tightens evidence, approval, rollback, and action eligibility."
+		},
+		{
+			"start": 2003.5,
+			"end": 2008.29,
+			"section_id": "act",
+			"block_index": 14,
+			"text_start": 0,
+			"text_end": 85,
+			"text": "Consequence tiers tighten evidence/approval constraints and narrow action eligibility"
+		},
+		{
+			"start": 2008.29,
+			"end": 2013.83,
+			"section_id": "act",
+			"block_index": 15,
+			"text_start": 0,
+			"text_end": 74,
+			"text": "Technical position (ACT-3): Enforcement points MUST be at real boundaries."
+		},
+		{
+			"start": 2013.83,
+			"end": 2029.69,
+			"section_id": "act",
+			"block_index": 15,
+			"text_start": 75,
+			"text_end": 332,
+			"text": "CAF enforcement points must exist where change becomes real: merge/promotion in the factory, admission at deployment, segmentation at network boundaries, token issuance in identity, policy at data access, and bounded response automation in incident tooling."
+		},
+		{
+			"start": 2029.69,
+			"end": 2034.61,
+			"section_id": "act",
+			"block_index": 15,
+			"text_start": 333,
+			"text_end": 409,
+			"text": "If CAF lacks enforcement at those boundaries, delivery will route around it."
+		},
+		{
+			"start": 2034.61,
+			"end": 2039.75,
+			"section_id": "act",
+			"block_index": 16,
+			"text_start": 0,
+			"text_end": 68,
+			"text": "Technical position (ACT-4): Every action MUST emit its own evidence."
+		},
+		{
+			"start": 2039.75,
+			"end": 2048.25,
+			"section_id": "act",
+			"block_index": 16,
+			"text_start": 69,
+			"text_end": 211,
+			"text": "ACT closes the loop by emitting action evidence: what was done, where, by whom (principal), under which decision record, and with what result."
+		},
+		{
+			"start": 2048.25,
+			"end": 2052.49,
+			"section_id": "act",
+			"block_index": 16,
+			"text_start": 212,
+			"text_end": 269,
+			"text": "Without this, CAF cannot prove it acted within authority."
+		},
+		{
+			"start": 2052.49,
+			"end": 2057.01,
+			"section_id": "act",
+			"block_index": 17,
+			"text_start": 0,
+			"text_end": 61,
+			"text": "Technical position (ACT-5): Verification MUST close the loop."
+		},
+		{
+			"start": 2057.01,
+			"end": 2062.13,
+			"section_id": "act",
+			"block_index": 17,
+			"text_start": 62,
+			"text_end": 143,
+			"text": "CAF must verify that an action had the intended effect using independent signals."
+		},
+		{
+			"start": 2062.13,
+			"end": 2064.57,
+			"section_id": "act",
+			"block_index": 17,
+			"text_start": 144,
+			"text_end": 187,
+			"text": "Quarantine without verification is a story."
+		},
+		{
+			"start": 2064.57,
+			"end": 2067.75,
+			"section_id": "act",
+			"block_index": 17,
+			"text_start": 188,
+			"text_end": 226,
+			"text": "Rollback without verification is hope."
+		},
+		{
+			"start": 2067.75,
+			"end": 2071.37,
+			"section_id": "act",
+			"block_index": 17,
+			"text_start": 227,
+			"text_end": 270,
+			"text": "CAF is built to replace hope with evidence."
+		},
+		{
+			"start": 2071.37,
+			"end": 2076.27,
+			"section_id": "act",
+			"block_index": 18,
+			"text_start": 0,
+			"text_end": 67,
+			"text": "Technical position (ACT-6): Agentic orchestrators MUST be mediated."
+		},
+		{
+			"start": 2076.27,
+			"end": 2088.1,
+			"section_id": "act",
+			"block_index": 18,
+			"text_start": 68,
+			"text_end": 300,
+			"text": "Any agent or automation that can trigger side effects MUST do so through an enforcement point that enforces policy, rate limits, and rollback discipline, and that emits action evidence cryptographically bound to the decision record."
+		},
+		{
+			"start": 2088.1,
+			"end": 2100.97,
+			"section_id": "act",
+			"block_index": 19,
+			"text_start": 0,
+			"text_end": 215,
+			"text": "Technical position (ACT-7): Remediation plans MUST be treated as change proposals with bounded scope and verification requirements, and MUST execute only through CAF enforcement points under signed decision records."
+		},
+		{
+			"start": 2102.04,
+			"end": 2108.46,
+			"section_id": "act",
+			"block_index": 20,
+			"text_start": 0,
+			"text_end": 103,
+			"text": "CAF decision trace from evidence to replay, including explicit proof-ledger anchoring on core artifacts"
+		},
+		{
+			"start": 2108.46,
+			"end": 2114.56,
+			"section_id": "act",
+			"block_index": 21,
+			"text_start": 0,
+			"text_end": 112,
+			"text": "The operational effect of these three figures is that CAF becomes a control plane rather than a reporting plane."
+		},
+		{
+			"start": 2114.56,
+			"end": 2127.8,
+			"section_id": "act",
+			"block_index": 21,
+			"text_start": 113,
+			"text_end": 344,
+			"text": "Consequence constrains what automation is eligible; swarm adjudication and bounded remediation preserve authority discipline at machine tempo; and replay ensures the Department can reconstruct governance under contested conditions."
+		},
+		{
+			"start": 2127.8,
+			"end": 2143.19,
+			"section_id": "act",
+			"block_index": 21,
+			"text_start": 345,
+			"text_end": 627,
+			"text": "With that operational discipline established, the governance overlay exists to preserve trust categories: authority artifacts remain authoritative, data artifacts remain informative, and proof-ledger anchoring makes both replayable without collapsing them into the same trust class."
+		},
+		{
+			"start": 2145.34,
+			"end": 2147.82,
+			"section_id": "cross-cutting-the-governance-overlay",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 22,
+			"text": "The loop is the spine."
+		},
+		{
+			"start": 2147.82,
+			"end": 2152.36,
+			"section_id": "cross-cutting-the-governance-overlay",
+			"block_index": 0,
+			"text_start": 23,
+			"text_end": 109,
+			"text": "Governance is the overlay that prevents the loop from becoming an untrusted dashboard."
+		},
+		{
+			"start": 2152.36,
+			"end": 2159.73,
+			"section_id": "cross-cutting-the-governance-overlay",
+			"block_index": 0,
+			"text_start": 110,
+			"text_end": 245,
+			"text": "Figure 8 is the doctrinal guardrail: authority artifacts and data artifacts cooperate, but never collapse into the same trust category."
+		},
+		{
+			"start": 2160.78,
+			"end": 2165.71,
+			"section_id": "cross-cutting-the-governance-overlay",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 91,
+			"text": "Authority artifacts and data artifacts remain separate while sharing proof-ledger anchoring"
+		},
+		{
+			"start": 2169.64,
+			"end": 2173.98,
+			"section_id": "authority-assurance-scope-manifests-and-policy-bundles",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 81,
+			"text": "CAF requires that authority is explicit and enforceable through signed artifacts."
+		},
+		{
+			"start": 2173.98,
+			"end": 2179.42,
+			"section_id": "authority-assurance-scope-manifests-and-policy-bundles",
+			"block_index": 0,
+			"text_start": 82,
+			"text_end": 167,
+			"text": "The manifest is not bureaucracy; it is how human authority remains relevant at tempo."
+		},
+		{
+			"start": 2179.42,
+			"end": 2185.52,
+			"section_id": "authority-assurance-scope-manifests-and-policy-bundles",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 94,
+			"text": "In an agentic enterprise, these authority artifacts also constrain autonomous action surfaces."
+		},
+		{
+			"start": 2185.52,
+			"end": 2198.62,
+			"section_id": "authority-assurance-scope-manifests-and-policy-bundles",
+			"block_index": 1,
+			"text_start": 95,
+			"text_end": 321,
+			"text": "A manifest and its policy bundles must be able to express which non-person principals are permitted to act, what classes of actions are eligible, what tool interfaces may be invoked, and what rate and consequence limits apply."
+		},
+		{
+			"start": 2198.62,
+			"end": 2208.76,
+			"section_id": "authority-assurance-scope-manifests-and-policy-bundles",
+			"block_index": 1,
+			"text_start": 322,
+			"text_end": 478,
+			"text": "This keeps “agent capability” from becoming accidental authority by ensuring that capability is always subordinate to signed, reviewable, enforceable scope."
+		},
+		{
+			"start": 2208.76,
+			"end": 2213.3,
+			"section_id": "authority-assurance-scope-manifests-and-policy-bundles",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 57,
+			"text": "CAF does not define tool-call governance; it consumes it."
+		},
+		{
+			"start": 2213.3,
+			"end": 2225.82,
+			"section_id": "authority-assurance-scope-manifests-and-policy-bundles",
+			"block_index": 2,
+			"text_start": 58,
+			"text_end": 263,
+			"text": "Tool invocation is an action surface, and the authority artifacts must constrain it explicitly: which tools may be called, under what parameters, at what budget/rate, and with what consequence-tier limits."
+		},
+		{
+			"start": 2225.82,
+			"end": 2241.98,
+			"section_id": "authority-assurance-scope-manifests-and-policy-bundles",
+			"block_index": 2,
+			"text_start": 264,
+			"text_end": 507,
+			"text": "ACP-RA defines the control-plane discipline for governed tool use by non-person principals; CAF treats those tool-call records and tool outputs as admissible evidence when they influence posture, gating, exceptions, or remediation eligibility."
+		},
+		{
+			"start": 2241.98,
+			"end": 2255.23,
+			"section_id": "authority-assurance-scope-manifests-and-policy-bundles",
+			"block_index": 2,
+			"text_start": 508,
+			"text_end": 743,
+			"text": "If a claim depends on a tool call, the system must bind the tool-call transcript (or a cryptographic reference to it), its outputs, and the governing policy context into evidence envelopes and replay them alongside the decision record."
+		},
+		{
+			"start": 2256.34,
+			"end": 2268.89,
+			"section_id": "authority-assurance-scope-manifests-and-policy-bundles",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 239,
+			"text": "CAF’s manifest structure deliberately mirrors the “authority × consequence × environment × uncertainty tolerance” decomposition used in the related writing, because it is the minimum sufficient structure to bound machine-speed decisioning."
+		},
+		{
+			"start": 2268.89,
+			"end": 2272.77,
+			"section_id": "authority-assurance-scope-manifests-and-policy-bundles",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 51,
+			"text": "Policies become enforceable only as signed bundles."
+		},
+		{
+			"start": 2272.77,
+			"end": 2278.37,
+			"section_id": "authority-assurance-scope-manifests-and-policy-bundles",
+			"block_index": 4,
+			"text_start": 52,
+			"text_end": 148,
+			"text": "Drafts, discussions, or tickets may be recorded as evidence, but they are not authority sources."
+		},
+		{
+			"start": 2278.37,
+			"end": 2290.14,
+			"section_id": "authority-assurance-scope-manifests-and-policy-bundles",
+			"block_index": 4,
+			"text_start": 149,
+			"text_end": 355,
+			"text": "The code-as-policy posture exists because large organizations cannot scale governance through serialized document workflows; they scale through versioned artifacts, review, and automated verification gates."
+		},
+		{
+			"start": 2293.23,
+			"end": 2297.03,
+			"section_id": "overrides-and-exceptions",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 43,
+			"text": "CAF assumes reality will demand exceptions."
+		},
+		{
+			"start": 2297.03,
+			"end": 2300.05,
+			"section_id": "overrides-and-exceptions",
+			"block_index": 0,
+			"text_start": 44,
+			"text_end": 85,
+			"text": "CAF’s requirement is not “no exceptions.”"
+		},
+		{
+			"start": 2300.05,
+			"end": 2305.51,
+			"section_id": "overrides-and-exceptions",
+			"block_index": 0,
+			"text_start": 86,
+			"text_end": 178,
+			"text": "CAF’s requirement is that exceptions are scoped, time-bounded, compensating, and replayable."
+		},
+		{
+			"start": 2305.51,
+			"end": 2315.97,
+			"section_id": "overrides-and-exceptions",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 194,
+			"text": "Overrides are treated as privileged actions with mandatory evidence, because under pressure the Department cannot rely on memory and chat logs to reconstruct why a decision boundary was crossed."
+		},
+		{
+			"start": 2315.97,
+			"end": 2325.86,
+			"section_id": "overrides-and-exceptions",
+			"block_index": 1,
+			"text_start": 195,
+			"text_end": 345,
+			"text": "This is directly aligned to the control-plane posture described in ACP-RA: mediated action and evidence are non-negotiable under contested conditions."
+		},
+		{
+			"start": 2327.09,
+			"end": 2334.0,
+			"section_id": "overrides-and-exceptions",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 119,
+			"text": "Exceptions and overrides remain governed loop actions with signed records, enforcement, verification, and expiry review"
+		},
+		{
+			"start": 2336.57,
+			"end": 2340.03,
+			"section_id": "degraded-mode-survivability",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 50,
+			"text": "CAF is not allowed to assume perfect connectivity."
+		},
+		{
+			"start": 2340.03,
+			"end": 2344.13,
+			"section_id": "degraded-mode-survivability",
+			"block_index": 0,
+			"text_start": 51,
+			"text_end": 116,
+			"text": "Degraded mode is not a “failure case”; it is a mode of operation."
+		},
+		{
+			"start": 2344.13,
+			"end": 2347.89,
+			"section_id": "degraded-mode-survivability",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 66,
+			"text": "In degraded mode, CAF must tighten authority rather than relax it."
+		},
+		{
+			"start": 2347.89,
+			"end": 2351.29,
+			"section_id": "degraded-mode-survivability",
+			"block_index": 1,
+			"text_start": 67,
+			"text_end": 120,
+			"text": "That does not necessarily mean “stop all operations.”"
+		},
+		{
+			"start": 2351.29,
+			"end": 2364.45,
+			"section_id": "degraded-mode-survivability",
+			"block_index": 1,
+			"text_start": 121,
+			"text_end": 355,
+			"text": "It means that operations proceed only within what can be credibly governed locally: cached manifests and policy bundles, local evidence buffering, bounded local enforcement, and explicit reconciliation rules when connectivity returns."
+		},
+		{
+			"start": 2364.45,
+			"end": 2377.78,
+			"section_id": "degraded-mode-survivability",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 234,
+			"text": "CAF therefore supports “autonomy cells” not as a separate architecture, but as a deployment pattern: local enforcement points and local evidence buffering that can operate under denial while preserving replay and later reconciliation."
+		},
+		{
+			"start": 2379.09,
+			"end": 2387.25,
+			"section_id": "degraded-mode-survivability",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 134,
+			"text": "Autonomy cell deployment pattern: cached authority artifacts, bounded local enforcement, local buffering, and reconnect reconciliation"
+		},
+		{
+			"start": 2387.25,
+			"end": 2395.08,
+			"section_id": "degraded-mode-survivability",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 136,
+			"text": "Figure 11 then makes the expected state transitions explicit so degraded behavior is governable in advance, not improvised mid-incident."
+		},
+		{
+			"start": 2396.21,
+			"end": 2403.34,
+			"section_id": "degraded-mode-survivability",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 127,
+			"text": "Degraded-mode state transitions with explicit authority-tightening rule, local evidence buffering, and reconciliation anchoring"
+		},
+		{
+			"start": 2406.45,
+			"end": 2409.21,
+			"section_id": "federation-and-cross-domain-posture-exchange",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 28,
+			"text": "CAF is federated by default."
+		},
+		{
+			"start": 2409.21,
+			"end": 2414.15,
+			"section_id": "federation-and-cross-domain-posture-exchange",
+			"block_index": 0,
+			"text_start": 29,
+			"text_end": 114,
+			"text": "Authority composes by intersection across manifests and policy bundles, not by union."
+		},
+		{
+			"start": 2414.15,
+			"end": 2417.55,
+			"section_id": "federation-and-cross-domain-posture-exchange",
+			"block_index": 0,
+			"text_start": 115,
+			"text_end": 175,
+			"text": "This prevents accidental over-permission as systems connect."
+		},
+		{
+			"start": 2417.55,
+			"end": 2424.95,
+			"section_id": "federation-and-cross-domain-posture-exchange",
+			"block_index": 0,
+			"text_start": 176,
+			"text_end": 266,
+			"text": "ACP-RA makes the same point for delegated autonomy; CAF adopts it for assurance authority."
+		},
+		{
+			"start": 2424.95,
+			"end": 2430.69,
+			"section_id": "federation-and-cross-domain-posture-exchange",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 107,
+			"text": "Cross-domain behavior is handled by treating posture summaries and evidence packages as explicit artifacts."
+		},
+		{
+			"start": 2430.69,
+			"end": 2438.03,
+			"section_id": "federation-and-cross-domain-posture-exchange",
+			"block_index": 1,
+			"text_start": 108,
+			"text_end": 233,
+			"text": "The default is to exchange posture summaries with strict minimization; raw evidence movement is exception-based and governed."
+		},
+		{
+			"start": 2438.03,
+			"end": 2444.84,
+			"section_id": "federation-and-cross-domain-posture-exchange",
+			"block_index": 1,
+			"text_start": 234,
+			"text_end": 359,
+			"text": "Figure 12 shows the summary-first posture that keeps federation useful without normalizing unnecessary raw evidence movement."
+		},
+		{
+			"start": 2445.95,
+			"end": 2450.59,
+			"section_id": "federation-and-cross-domain-posture-exchange",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 93,
+			"text": "Federated posture exchange with summary-by-default discipline and intersection authority rule"
+		},
+		{
+			"start": 2452.69,
+			"end": 2458.23,
+			"section_id": "conformance-profiles",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 87,
+			"text": "Profiles are how CAF preserves baseline simplicity while enabling high-assurance depth."
+		},
+		{
+			"start": 2458.23,
+			"end": 2459.95,
+			"section_id": "conformance-profiles",
+			"block_index": 0,
+			"text_start": 88,
+			"text_end": 118,
+			"text": "The core loop does not change."
+		},
+		{
+			"start": 2459.95,
+			"end": 2462.72,
+			"section_id": "conformance-profiles",
+			"block_index": 0,
+			"text_start": 119,
+			"text_end": 174,
+			"text": "The profile determines what sophistication is required."
+		},
+		{
+			"start": 2466.02,
+			"end": 2477.36,
+			"section_id": "cafcore-fieldable-baseline",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 187,
+			"text": "CAF-Core requires the loop and the three non-negotiables: explicit authority artifacts, decision-grade evidence envelopes anchored for replay, and mediated enforcement at real boundaries."
+		},
+		{
+			"start": 2477.36,
+			"end": 2482.21,
+			"section_id": "cafcore-fieldable-baseline",
+			"block_index": 0,
+			"text_start": 188,
+			"text_end": 273,
+			"text": "It is the minimum profile that prevents CAF from collapsing into advisory dashboards."
+		},
+		{
+			"start": 2486.92,
+			"end": 2490.64,
+			"section_id": "cafstandard-enterprise-scale-continuous-authorization",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 65,
+			"text": "CAF-Standard adds disciplined inheritance and validation-as-gate."
+		},
+		{
+			"start": 2490.64,
+			"end": 2501.87,
+			"section_id": "cafstandard-enterprise-scale-continuous-authorization",
+			"block_index": 0,
+			"text_start": 66,
+			"text_end": 259,
+			"text": "It expects continuous validation results to be produced as evidence, bounded remediation actions to exist at moderate consequence tiers, and degraded-mode behavior to be rehearsed, not assumed."
+		},
+		{
+			"start": 2507.08,
+			"end": 2513.12,
+			"section_id": "cafhigh-assurance-contested-multi-enclave-high-consequence",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 85,
+			"text": "CAF-High Assurance assumes contested conditions, partial truth, and active deception."
+		},
+		{
+			"start": 2513.12,
+			"end": 2522.24,
+			"section_id": "cafhigh-assurance-contested-multi-enclave-high-consequence",
+			"block_index": 0,
+			"text_start": 86,
+			"text_end": 229,
+			"text": "It therefore reduces reliance on any single sensor, any single model, or any single enclave narrative by requiring redundancy and adjudication."
+		},
+		{
+			"start": 2522.24,
+			"end": 2541.4,
+			"section_id": "cafhigh-assurance-contested-multi-enclave-high-consequence",
+			"block_index": 0,
+			"text_start": 230,
+			"text_end": 551,
+			"text": "Consensus/outlier detection is not a dashboard feature; it is a control-plane mechanism: posture claims and high-consequence action eligibility SHOULD require quorum across independent producer classes (e.g., multiple sensor stacks plus independent agentic assessors), with explicit handling of disagreement and outliers."
+		},
+		{
+			"start": 2541.4,
+			"end": 2554.5,
+			"section_id": "cafhigh-assurance-contested-multi-enclave-high-consequence",
+			"block_index": 0,
+			"text_start": 552,
+			"text_end": 757,
+			"text": "When the swarm cannot converge, CAF treats that as uncertainty and tightens authority—contain, narrow eligibility, or require explicit human review—rather than averaging disagreement into false confidence."
+		},
+		{
+			"start": 2554.5,
+			"end": 2568.57,
+			"section_id": "cafhigh-assurance-contested-multi-enclave-high-consequence",
+			"block_index": 0,
+			"text_start": 758,
+			"text_end": 1023,
+			"text": "The proof-ledger anchors not only the resulting posture claim, but also the underlying vote set and dissent references, so after-action review can reconstruct which paths agreed, which paths resisted, and why the decisioning function selected the governing verdict."
+		},
+		{
+			"start": 2569.48,
+			"end": 2577.54,
+			"section_id": "patterns",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 131,
+			"text": "Patterns are not mandatory components; they are reusable moves that preserve conformance while allowing implementation flexibility."
+		},
+		{
+			"start": 2577.54,
+			"end": 2586.15,
+			"section_id": "patterns",
+			"block_index": 0,
+			"text_start": 132,
+			"text_end": 294,
+			"text": "Their purpose is to capture the quickest ways to get operational leverage from the loop without expanding the core ontology or turning CAF into a product catalog."
+		},
+		{
+			"start": 2586.15,
+			"end": 2591.55,
+			"section_id": "patterns",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 84,
+			"text": "Evidence-first releases treat promotion as a proof act rather than a calendar event."
+		},
+		{
+			"start": 2591.55,
+			"end": 2608.15,
+			"section_id": "patterns",
+			"block_index": 1,
+			"text_start": 85,
+			"text_end": 372,
+			"text": "Promotion becomes contingent on decision-grade evidence and explicit authority, so progressive delivery is not only a resilience mechanism but also an assurance mechanism: it produces bounded proof of what changed, what was observed, what was decided, and what was rolled back if needed."
+		},
+		{
+			"start": 2608.15,
+			"end": 2614.13,
+			"section_id": "patterns",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 114,
+			"text": "Validation-as-gate treats scenario suites as governed artifacts and treats their outcomes as first-class evidence."
+		},
+		{
+			"start": 2614.13,
+			"end": 2623.25,
+			"section_id": "patterns",
+			"block_index": 2,
+			"text_start": 115,
+			"text_end": 261,
+			"text": "In this pattern, automated validation—including bounded adversarial emulation and detection-fidelity checks—is not an external reporting activity."
+		},
+		{
+			"start": 2623.25,
+			"end": 2632.75,
+			"section_id": "patterns",
+			"block_index": 2,
+			"text_start": 262,
+			"text_end": 419,
+			"text": "It is a producer whose outputs are enveloped, anchored, and made policy-relevant so that promotion and runtime escalation can be gated by verifiable results."
+		},
+		{
+			"start": 2632.75,
+			"end": 2639.97,
+			"section_id": "patterns",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 137,
+			"text": "Control inheritance as proof treats inheritance as a lineage graph bound to evidence and policy versions rather than a spreadsheet claim."
+		},
+		{
+			"start": 2639.97,
+			"end": 2653.85,
+			"section_id": "patterns",
+			"block_index": 3,
+			"text_start": 138,
+			"text_end": 367,
+			"text": "Inheritance remains auditable because the inherited control is tied to specific evidence envelopes, specific policy bundles, and specific decision records, so an inherited claim can be replayed and validated rather than asserted."
+		},
+		{
+			"start": 2653.85,
+			"end": 2660.33,
+			"section_id": "patterns",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 107,
+			"text": "Bulkhead gateways treat ingestion, export, and orchestration boundaries as bulkheads that prevent cascades."
+		},
+		{
+			"start": 2660.33,
+			"end": 2673.71,
+			"section_id": "patterns",
+			"block_index": 4,
+			"text_start": 108,
+			"text_end": 347,
+			"text": "This pattern focuses on failure containment: schema confusion, replay attempts, poisoned producers, and runaway remediation are contained at controlled boundaries where throttling, quarantine, and rollback are enforceable and attributable."
+		},
+		{
+			"start": 2673.71,
+			"end": 2684.81,
+			"section_id": "patterns",
+			"block_index": 5,
+			"text_start": 0,
+			"text_end": 174,
+			"text": "Assurance work units make supervision scalable by organizing human oversight around bounded threads—releases, incidents, environments, and baselines—rather than event floods."
+		},
+		{
+			"start": 2684.81,
+			"end": 2696.64,
+			"section_id": "patterns",
+			"block_index": 5,
+			"text_start": 175,
+			"text_end": 362,
+			"text": "This mirrors the scalable supervision posture in ACP-RA and keeps human authority operationally relevant even when machine-tempo actors are generating and acting on evidence continuously."
+		},
+		{
+			"start": 2699.15,
+			"end": 2702.73,
+			"section_id": "acquisition-and-governance-alignment",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 43,
+			"text": "CAF cannot succeed as a “platform feature.”"
+		},
+		{
+			"start": 2702.73,
+			"end": 2705.35,
+			"section_id": "acquisition-and-governance-alignment",
+			"block_index": 0,
+			"text_start": 44,
+			"text_end": 81,
+			"text": "It succeeds as a conformance surface."
+		},
+		{
+			"start": 2705.35,
+			"end": 2721.31,
+			"section_id": "acquisition-and-governance-alignment",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 239,
+			"text": "The core insight from Stand Up Delegated Autonomy Directorate (DAD) as a Joint Control Plane Authority applies: governed control planes scale when they have (1) technical enforcement, (2) operational doctrine, and (3) acquisition leverage."
+		},
+		{
+			"start": 2721.31,
+			"end": 2731.47,
+			"section_id": "acquisition-and-governance-alignment",
+			"block_index": 1,
+			"text_start": 240,
+			"text_end": 415,
+			"text": "CAF’s governance should be designed for that dual reality: enforcement plumbing and doctrine are both required, and procurement must be able to say “no conformance, no scale.”"
+		},
+		{
+			"start": 2731.47,
+			"end": 2744.49,
+			"section_id": "acquisition-and-governance-alignment",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 205,
+			"text": "CAF also aligns with the code-as-policy posture: the artifacts that grant authority (manifests, policy bundles, conformance tests, scenario suites) must be versioned, reviewable, and continuously verified."
+		},
+		{
+			"start": 2744.49,
+			"end": 2748.84,
+			"section_id": "acquisition-and-governance-alignment",
+			"block_index": 2,
+			"text_start": 206,
+			"text_end": 282,
+			"text": "Otherwise, CAF will drift into informal exceptions and untraceable variance."
+		},
+		{
+			"start": 2752.31,
+			"end": 2759.26,
+			"section_id": "adoption-path-how-caf-becomes-real",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 109,
+			"text": "CAF is adopted in phases because trust is earned through safe enforcement, not asserted through architecture."
+		},
+		{
+			"start": 2759.26,
+			"end": 2768.46,
+			"section_id": "adoption-path-how-caf-becomes-real",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 142,
+			"text": "In the beginning, CAF runs in shadow mode: it emits and enriches, computes posture and confidence, and surfaces decisions without enforcement."
+		},
+		{
+			"start": 2768.46,
+			"end": 2772.36,
+			"section_id": "adoption-path-how-caf-becomes-real",
+			"block_index": 1,
+			"text_start": 143,
+			"text_end": 212,
+			"text": "This phase is about proving that evidence can be made decision-grade."
+		},
+		{
+			"start": 2772.36,
+			"end": 2780.86,
+			"section_id": "adoption-path-how-caf-becomes-real",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 124,
+			"text": "Next, CAF enforces low-consequence gates (promotion and admission constraints) where rollback is cheap and lessons are fast."
+		},
+		{
+			"start": 2780.86,
+			"end": 2792.92,
+			"section_id": "adoption-path-how-caf-becomes-real",
+			"block_index": 2,
+			"text_start": 125,
+			"text_end": 329,
+			"text": "Then it graduates into bounded containment and remediation, including agentic remediation executed only through CAF enforcement points under signed decision records, where blast radius can be constrained."
+		},
+		{
+			"start": 2792.92,
+			"end": 2801.31,
+			"section_id": "adoption-path-how-caf-becomes-real",
+			"block_index": 2,
+			"text_start": 330,
+			"text_end": 475,
+			"text": "Finally, it scales across enclaves through posture summaries and conformance governance, with explicit phase-exit criteria as shown in Figure 13."
+		},
+		{
+			"start": 2802.58,
+			"end": 2809.22,
+			"section_id": "adoption-path-how-caf-becomes-real",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 98,
+			"text": "CAF adoption progression and phase-exit criteria, including bounded agentic containment in Phase 3"
+		},
+		{
+			"start": 2809.22,
+			"end": 2812.2,
+			"section_id": "adoption-path-how-caf-becomes-real",
+			"block_index": 4,
+			"text_start": 0,
+			"text_end": 40,
+			"text": "CAF is not deployed when software ships."
+		},
+		{
+			"start": 2812.2,
+			"end": 2815.06,
+			"section_id": "adoption-path-how-caf-becomes-real",
+			"block_index": 4,
+			"text_start": 41,
+			"text_end": 90,
+			"text": "CAF is deployed when governance behavior changes."
+		},
+		{
+			"start": 2819.02,
+			"end": 2820.78,
+			"section_id": "minimal-schema-appendix-illustrative",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 28,
+			"text": "CAF’s schemas are contracts."
+		},
+		{
+			"start": 2820.78,
+			"end": 2830.52,
+			"section_id": "minimal-schema-appendix-illustrative",
+			"block_index": 0,
+			"text_start": 29,
+			"text_end": 181,
+			"text": "The exact fields evolve, but the invariants do not: attributable identity, handling labels, integrity anchoring, anti-replay, and replayable references."
+		},
+		{
+			"start": 2830.52,
+			"end": 2840.58,
+			"section_id": "minimal-schema-appendix-illustrative",
+			"block_index": 0,
+			"text_start": 182,
+			"text_end": 367,
+			"text": "The purpose of the schema is not to standardize every internal producer format; it is to standardize what enters the fabric and what can be audited, gated, and replayed across enclaves."
+		},
+		{
+			"start": 2840.58,
+			"end": 2852.46,
+			"section_id": "minimal-schema-appendix-illustrative",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 187,
+			"text": "An evidence envelope binds a producer principal, schema reference, time and clock confidence, handling labels, subject identifiers, integrity anchors, anti-replay fields, and a signature."
+		},
+		{
+			"start": 2852.46,
+			"end": 2867.36,
+			"section_id": "minimal-schema-appendix-illustrative",
+			"block_index": 1,
+			"text_start": 188,
+			"text_end": 451,
+			"text": "When the producer is agentic, the envelope also binds model/toolchain identifiers and explicit references to the governed context and tool outputs used to produce the claim, so that later reconstruction is possible even when the reasoning system is probabilistic."
+		},
+		{
+			"start": 2867.36,
+			"end": 2877.34,
+			"section_id": "minimal-schema-appendix-illustrative",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 142,
+			"text": "A decision record binds policy hash, ASM hash, and evidence references to a verdict, with explicit confidence, expiry, and rationale pointers."
+		},
+		{
+			"start": 2877.34,
+			"end": 2889.52,
+			"section_id": "minimal-schema-appendix-illustrative",
+			"block_index": 2,
+			"text_start": 143,
+			"text_end": 368,
+			"text": "The record exists to prove that a consequential action was eligible under a specific authority scope and policy version, based on specific evidence, at a specific time, and through a decisioning function that can be replayed."
+		},
+		{
+			"start": 2889.52,
+			"end": 2902.82,
+			"section_id": "minimal-schema-appendix-illustrative",
+			"block_index": 2,
+			"text_start": 369,
+			"text_end": 616,
+			"text": "When adjudication is performed by multiple assessors, the decision record SHOULD include explicit references to the adjudication set (the set of posture-relevant assessment envelopes) and any dissent references that materially affected confidence."
+		},
+		{
+			"start": 2902.82,
+			"end": 2908.87,
+			"section_id": "minimal-schema-appendix-illustrative",
+			"block_index": 2,
+			"text_start": 617,
+			"text_end": 726,
+			"text": "This allows CAF to replay not only the verdict, but the basis of consensus and disagreement that produced it."
+		},
+		{
+			"start": 2908.87,
+			"end": 2922.89,
+			"section_id": "minimal-schema-appendix-illustrative",
+			"block_index": 3,
+			"text_start": 0,
+			"text_end": 238,
+			"text": "An action record binds a decision record ID to the principal that executed the effect, the scope and boundary where it was enforced, the observed result, and the verification evidence that confirms the action achieved its intended effect."
+		},
+		{
+			"start": 2922.89,
+			"end": 2927.3,
+			"section_id": "minimal-schema-appendix-illustrative",
+			"block_index": 3,
+			"text_start": 239,
+			"text_end": 319,
+			"text": "This closes the loop by turning enforcement into evidence rather than narrative."
+		},
+		{
+			"start": 2929.23,
+			"end": 2937.43,
+			"section_id": "recommendations",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 134,
+			"text": "Adopt CAF as a loop-first control-plane architecture and keep the core vocabulary constrained so it remains operable at mission tempo."
+		},
+		{
+			"start": 2937.43,
+			"end": 2951.31,
+			"section_id": "recommendations",
+			"block_index": 0,
+			"text_start": 135,
+			"text_end": 343,
+			"text": "Require signed ASMs and policy bundles before any consequential automation, and treat evidence envelopes, proof-ledger anchoring, and decision records as mandatory contracts for anything that can gate change."
+		},
+		{
+			"start": 2951.31,
+			"end": 2960.77,
+			"section_id": "recommendations",
+			"block_index": 0,
+			"text_start": 344,
+			"text_end": 506,
+			"text": "Establish enforcement points at pipeline, admission, segmentation, data-access, and bounded response boundaries so the control plane is real rather than advisory."
+		},
+		{
+			"start": 2960.77,
+			"end": 2969.31,
+			"section_id": "recommendations",
+			"block_index": 0,
+			"text_start": 507,
+			"text_end": 664,
+			"text": "Define confidence-driven escalation thresholds and rehearsed degraded-mode operating rules so uncertainty tightens authority instead of silently relaxing it."
+		},
+		{
+			"start": 2969.61,
+			"end": 2977.33,
+			"section_id": "conclusion",
+			"block_index": 0,
+			"text_start": 0,
+			"text_end": 91,
+			"text": "CAF-RA is a practical control-plane architecture for continuous assurance at mission tempo."
+		},
+		{
+			"start": 2977.33,
+			"end": 2980.07,
+			"section_id": "conclusion",
+			"block_index": 0,
+			"text_start": 92,
+			"text_end": 136,
+			"text": "It does not add complexity for its own sake."
+		},
+		{
+			"start": 2980.07,
+			"end": 2987.15,
+			"section_id": "conclusion",
+			"block_index": 0,
+			"text_start": 137,
+			"text_end": 264,
+			"text": "It limits baseline complexity to one governed loop and uses profiles to scale depth only where mission consequence requires it."
+		},
+		{
+			"start": 2987.15,
+			"end": 2998.37,
+			"section_id": "conclusion",
+			"block_index": 1,
+			"text_start": 0,
+			"text_end": 183,
+			"text": "The architecture is successful when it does three things consistently: it keeps authority explicit, it keeps evidence replayable, and it keeps enforcement mediated at real boundaries."
+		},
+		{
+			"start": 2998.37,
+			"end": 3005.18,
+			"section_id": "conclusion",
+			"block_index": 1,
+			"text_start": 184,
+			"text_end": 308,
+			"text": "When those conditions hold, continuous authorization becomes operationally credible in federated and contested environments."
+		},
+		{
+			"start": 3006.23,
+			"end": 3015.11,
+			"section_id": "conclusion",
+			"block_index": 2,
+			"text_start": 0,
+			"text_end": 163,
+			"text": "CAF’s central claim is doctrinal as much as technical: in a continuous, agentic enterprise, authorization is not a point-in-time approval attached to a deployment."
+		},
+		{
+			"start": 3015.11,
+			"end": 3027.59,
+			"section_id": "conclusion",
+			"block_index": 2,
+			"text_start": 164,
+			"text_end": 360,
+			"text": "It is a continuously maintained state produced by explicit authority artifacts, replayable evidence, confidence-aware posture, and mediated enforcement at the boundaries where change becomes real."
+		},
+		{
+			"start": 3027.59,
+			"end": 3042.37,
+			"section_id": "conclusion",
+			"block_index": 2,
+			"text_start": 361,
+			"text_end": 629,
+			"text": "CAF makes autonomous speed compatible with governable control by ensuring that capability never becomes authority, that every consequential action is attributable to a decision record, and that every decision remains replayable under contested and degraded operations."
+		},
+		{
+			"start": 3042.37,
+			"end": 3053.24,
+			"section_id": "conclusion",
+			"block_index": 2,
+			"text_start": 630,
+			"text_end": 816,
+			"text": "The loop-contract framing in Figure 3 is therefore not presentation style; it is the operational doctrine that keeps assurance governable when machine-tempo actors are part of the force."
+		}
+	]
+}

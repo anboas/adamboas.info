@@ -1,0 +1,46 @@
+{
+  "id": "sam-4b8a16d5691043a19fb637ea6e7b5cb1",
+  "title": "30-Day Passenger Time Charter",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=4b8a16d5691043a19fb637ea6e7b5cb1",
+  "opportunity_url": "https://sam.gov/opp/4b8a16d5691043a19fb637ea6e7b5cb1/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/4b8a16d5691043a19fb637ea6e7b5cb1/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "4b8a16d5691043a19fb637ea6e7b5cb1",
+  "notice_type_code": "r",
+  "notice_type": "Sources Sought",
+  "engagement_kinds": [
+    "Sources Sought"
+  ],
+  "solicitation_number": "N32205-SS-N321-26-063",
+  "agency_path": "DEPT OF DEFENSE.DEPT OF THE NAVY.MSC.MSC HQS.MSCHQ NORFOLK",
+  "posted_date": "2026-02-26",
+  "response_deadline": "2026-03-02",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Sources Sought"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=4b8a16d5691043a19fb637ea6e7b5cb1",
+  "detail_text": "Please see attached Sources Sought Notice N32205-SS-N321-26-063.",
+  "detail_text_length": 64,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/7d8848ef39184ea496872d118b9d6a91/download"
+  ],
+  "resource_count": 1,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/7d8848ef39184ea496872d118b9d6a91/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/d479b46da516fea762bc5dfd5493a747c96de0fb74414cfe05fcb87b208e25c3.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/d479b46da516fea762bc5dfd5493a747c96de0fb74414cfe05fcb87b208e25c3.pdf",
+      "file_id": "7d8848ef39184ea496872d118b9d6a91",
+      "file_name": "26-063+Sources+Sough+Notice.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 104591,
+      "sha256": "d479b46da516fea762bc5dfd5493a747c96de0fb74414cfe05fcb87b208e25c3"
+    }
+  ],
+  "_mirror_hash": "064d05ebc78d8b15b81b00c34087fdc4459c8c043b0eb7535af6bea00c62500f",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.427629+00:00"
+}

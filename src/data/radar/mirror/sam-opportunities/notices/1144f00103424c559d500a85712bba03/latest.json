@@ -1,0 +1,68 @@
+{
+  "id": "sam-1144f00103424c559d500a85712bba03",
+  "title": "B26 Hot Water Recirculation",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=1144f00103424c559d500a85712bba03",
+  "opportunity_url": "https://sam.gov/opp/1144f00103424c559d500a85712bba03/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/1144f00103424c559d500a85712bba03/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "1144f00103424c559d500a85712bba03",
+  "notice_type_code": "r",
+  "notice_type": "Sources Sought",
+  "engagement_kinds": [
+    "Sources Sought"
+  ],
+  "solicitation_number": "NB194000-26-00820",
+  "agency_path": "COMMERCE, DEPARTMENT OF.NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY.DEPT OF COMMERCE NIST",
+  "posted_date": "2026-02-26",
+  "response_deadline": "2026-03-12",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Sources Sought"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=1144f00103424c559d500a85712bba03",
+  "detail_text": "The National Institute of Standards and Technology (NIST), Boulder Campus, intends to procure a contractor to provide all labor, materials, equipment, and supervision necessary to install a hot water recirculation line and two associated recirculation pumps in Building 26 (Daycare Center). Work includes mechanical piping modifications, electrical connections to existing panelboards with new breakers and disconnects as required, and compliance with current NEC and NIST site standards. Due to the facility’s daycare operations, work will require close coordination and may include off-hour activities. The project will also include an optional line item for furnishing and installing a new water heater with associated piping in Building 111. All work will be performed at the NIST Boulder Campus, Boulder, Colorado.",
+  "detail_text_length": 819,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/19d745bba19b476e937d0709073ebfd2/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/1ab405f41cd64d36b5db7e7736bd5b8b/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/996878cad7a5436281e87472984e9d94/download"
+  ],
+  "resource_count": 3,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/19d745bba19b476e937d0709073ebfd2/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/33d60dfa1321d9da6d80bf37972bbc487efe55f1a372bc304eb1afceea95b48b.docx",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/33d60dfa1321d9da6d80bf37972bbc487efe55f1a372bc304eb1afceea95b48b.docx",
+      "file_id": "19d745bba19b476e937d0709073ebfd2",
+      "file_name": "B26+HW+Recirc+Line+SOW.docx",
+      "content_type": "application/octet-stream",
+      "size_bytes": 47280,
+      "sha256": "33d60dfa1321d9da6d80bf37972bbc487efe55f1a372bc304eb1afceea95b48b"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/1ab405f41cd64d36b5db7e7736bd5b8b/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/ab6ef3f66f99219bd112d4fc28da7eec7a848b3e69281a3a1d297aa410c70e15.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/ab6ef3f66f99219bd112d4fc28da7eec7a848b3e69281a3a1d297aa410c70e15.pdf",
+      "file_id": "1ab405f41cd64d36b5db7e7736bd5b8b",
+      "file_name": "B26+HW+Recirc+-+Plumbing+Floorplan-M-3.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 117318,
+      "sha256": "ab6ef3f66f99219bd112d4fc28da7eec7a848b3e69281a3a1d297aa410c70e15"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/996878cad7a5436281e87472984e9d94/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/89f91b757be4b0cd2e6062071b56c9c7f1efde45f0d47c4c1d0908286fdcca56.docx",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/89f91b757be4b0cd2e6062071b56c9c7f1efde45f0d47c4c1d0908286fdcca56.docx",
+      "file_id": "996878cad7a5436281e87472984e9d94",
+      "file_name": "SS+Notice.docx",
+      "content_type": "application/octet-stream",
+      "size_bytes": 37261,
+      "sha256": "89f91b757be4b0cd2e6062071b56c9c7f1efde45f0d47c4c1d0908286fdcca56"
+    }
+  ],
+  "_mirror_hash": "8f5bdb3d0d26abc8c19dd5e4dad48b062b405927ff913f93a790fa1911775dd9",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.543583+00:00"
+}

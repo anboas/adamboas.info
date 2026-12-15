@@ -1,0 +1,57 @@
+{
+  "id": "sam-9af2dc90db0e4ea3bcd13776333a513e",
+  "title": "BD PYXIS SYSTEM™ (INCLUDES THE BD PYXIS, BD LOGISTICS, AND BD IV PREP SYSTEMS)",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=9af2dc90db0e4ea3bcd13776333a513e",
+  "opportunity_url": "https://sam.gov/opp/9af2dc90db0e4ea3bcd13776333a513e/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/9af2dc90db0e4ea3bcd13776333a513e/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "9af2dc90db0e4ea3bcd13776333a513e",
+  "notice_type_code": "r",
+  "notice_type": "Sources Sought",
+  "engagement_kinds": [
+    "Sources Sought"
+  ],
+  "solicitation_number": "36C24126Q0295",
+  "agency_path": "VETERANS AFFAIRS, DEPARTMENT OF.VETERANS AFFAIRS, DEPARTMENT OF.241-NETWORK CONTRACT OFFICE 01 (36C241)",
+  "posted_date": "2026-02-26",
+  "response_deadline": "2026-03-05",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Sources Sought"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=9af2dc90db0e4ea3bcd13776333a513e",
+  "detail_text": "SOURCES SOUGHT(URGENT ACTION): The Pharmacy service at Providence VA utilizes BD equipment, servers and applications for medication dispensing, inventory management and IV compounding. This includes three major systems: (1) BD Pyxis, (2) BD Logistics, and (3) BD IV Prep. These systems are integrated with one another and with VISTA/CPRS. The Contractor shall provide onsite and remote service and support of both the hardware and software associated with all components of: (1) BD Pyxis, (2) BD Logistics and, (3) BD IV Prep systems located at Providence Veterans Affairs Medical Center (PVAMC), Rhode Island and outpatient clinics located in Rhode Island and Massachusetts. This procurement is for services and incidental supplies necessary to perform onsite and remote services and support for the BD Pyxis™, BD Logistics™, and BD IV Prep™ systems. All three of these sub-systems work together to interface with the BD Pyxis™ system. This system is designed to provide the VA with automated medication dispensing solutions along with pharmacy technologies. In addition to the services required for this procurement, the below equipment/supplies will be required. SEE ATTACHED STATEMENT OF WORK (SOW) for full procurement details.",
+  "detail_text_length": 1232,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/c41a11b8ae034cd99fd36d51705cde66/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/d5c85d70e0274c8c848165de3c0b2b39/download"
+  ],
+  "resource_count": 2,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/c41a11b8ae034cd99fd36d51705cde66/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/9b2dda476e67f3ae4c36be155261e9cf83e19b32a56d3a0c592ba533f7271bd8.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/9b2dda476e67f3ae4c36be155261e9cf83e19b32a56d3a0c592ba533f7271bd8.pdf",
+      "file_id": "c41a11b8ae034cd99fd36d51705cde66",
+      "file_name": "SOW+BD+Pyxis+System+2-26-26.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 279850,
+      "sha256": "9b2dda476e67f3ae4c36be155261e9cf83e19b32a56d3a0c592ba533f7271bd8"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/d5c85d70e0274c8c848165de3c0b2b39/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/336aaf3a3334ee5e888175cd0d6c0f41758977655aaa585b54be1fd19a021792.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/336aaf3a3334ee5e888175cd0d6c0f41758977655aaa585b54be1fd19a021792.pdf",
+      "file_id": "d5c85d70e0274c8c848165de3c0b2b39",
+      "file_name": "Sources+Sought+-Pyxis+BD+System+2-26-26.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 168834,
+      "sha256": "336aaf3a3334ee5e888175cd0d6c0f41758977655aaa585b54be1fd19a021792"
+    }
+  ],
+  "_mirror_hash": "ac51f4de44d0eff5bc631738b5344232ab85fd3811063c00681d4565c98c3e80",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.469764+00:00"
+}

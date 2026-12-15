@@ -1,0 +1,46 @@
+{
+  "id": "sam-15b55d11e49d42fa8b6eb1f7c1f7aed2",
+  "title": "Intent to Sole Source for Monaco Software Update",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=15b55d11e49d42fa8b6eb1f7c1f7aed2",
+  "opportunity_url": "https://sam.gov/opp/15b55d11e49d42fa8b6eb1f7c1f7aed2/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/15b55d11e49d42fa8b6eb1f7c1f7aed2/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "15b55d11e49d42fa8b6eb1f7c1f7aed2",
+  "notice_type_code": "s",
+  "notice_type": "Special Notice",
+  "engagement_kinds": [
+    "Special Notice"
+  ],
+  "solicitation_number": null,
+  "agency_path": "DEPT OF DEFENSE.DEPT OF THE AIR FORCE.PACIFIC AIR FORCES.FA5004  354 CONS PK",
+  "posted_date": "2026-02-26",
+  "response_deadline": "2026-03-13",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Special Notice"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=15b55d11e49d42fa8b6eb1f7c1f7aed2",
+  "detail_text": "THIS NOTICE OF INTENT IS NOT A REQUEST FOR QUOTES. A DETERMINATION NOT TO COMPETE THE PROPOSED PROCUREMENT BASED UPON RESPONSES TO THIS NOTICE IS SOLELY WITHIN THE DISCRETION OF THE GOVERNMENT. This is an Intent to sole source to Monaco Enterprises; please see attachment for related Statement of Work (SOW). The North American Industry Classification System (NAICS) has been determined to be 541512 Computer Systems Design Services, with a large business size standard of $34,000,000. The Product Service Code for this acquisition is DA01 - IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR). THIS NOTICE OF INTENT IS NOT A REQUEST FOR COMPETITIVE QUOTES; no solicitation or RFQ will be forthcoming. However, interested parties may identify their interest and capability to respond to this requirement no later than 13 March 2026 at 8:00 A.M. Alaska Time. All documents submitted will not be returned. If any vendor beilives they can meet the requirements listed in the SOW, please reach out to Contract Specialist Gabriel Jones by email at gabriel.jones.16@us.af.mil and Contracting Officer Gerrit Tamminga at gerrit.tamminga.1@us.af.mil The capability documentation should include general information and technical background describing in detail the prospective contractor's capabilities and experience that will demonstrate the ability to support these requirements",
+  "detail_text_length": 1406,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/51579707700f48dda7d322d7ac2463bb/download"
+  ],
+  "resource_count": 1,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/51579707700f48dda7d322d7ac2463bb/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/461120843f546dadd4f20745775a420211ca4104dc99afc67b1e04df41110357.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/461120843f546dadd4f20745775a420211ca4104dc99afc67b1e04df41110357.pdf",
+      "file_id": "51579707700f48dda7d322d7ac2463bb",
+      "file_name": "Monaco+SOW+-V.2-_Redacted.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 162199,
+      "sha256": "461120843f546dadd4f20745775a420211ca4104dc99afc67b1e04df41110357"
+    }
+  ],
+  "_mirror_hash": "6d6a23d21128eb006c2af1509404e23d5a503cf7ac71551d0ac9e5188b13c4bf",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.556553+00:00"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "sam-6c8a57349a4e473c8898fe946660fa00",
+  "title": "FY26 WiFi Equipment and Broadband",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=6c8a57349a4e473c8898fe946660fa00",
+  "opportunity_url": "https://sam.gov/opp/6c8a57349a4e473c8898fe946660fa00/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/6c8a57349a4e473c8898fe946660fa00/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "6c8a57349a4e473c8898fe946660fa00",
+  "notice_type_code": "r",
+  "notice_type": "Sources Sought",
+  "engagement_kinds": [
+    "Sources Sought"
+  ],
+  "solicitation_number": "MAXWF60036",
+  "agency_path": "DEPT OF DEFENSE.DEPT OF THE AIR FORCE.AIR EDUCATION AND TRAINING COMMAND.FA3300  42 CONS CC",
+  "posted_date": "2026-02-27",
+  "response_deadline": "2026-03-04",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Sources Sought"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=6c8a57349a4e473c8898fe946660fa00",
+  "detail_text": "The 42d Contracting Squadron, Maxwell AFB, AL is requesting information from industry to procure Broadband and Wi-Fi equipment for Mid-Bay Shores in Niceville, FL. The Government is seeking information from industry to assist in determining what types of products and capabilities are available in the market for this type of requirement outlined in the attached Draft Statement of Work (SOW).",
+  "detail_text_length": 393,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/7587d7681a4a4eedbffc4770c1deaa3f/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/913165afd21d4b4da515fac79b1c2fc5/download"
+  ],
+  "resource_count": 2,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/7587d7681a4a4eedbffc4770c1deaa3f/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/03268081cda094c0c8dedfc527c2df8c0486ca6ce61fc1b0a3232c30b1e2a3c1.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/03268081cda094c0c8dedfc527c2df8c0486ca6ce61fc1b0a3232c30b1e2a3c1.pdf",
+      "file_id": "7587d7681a4a4eedbffc4770c1deaa3f",
+      "file_name": "Statement+of+Work+for+Wi-Fi+Equipment+and+Broadband+Draft.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 105071,
+      "sha256": "03268081cda094c0c8dedfc527c2df8c0486ca6ce61fc1b0a3232c30b1e2a3c1"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/913165afd21d4b4da515fac79b1c2fc5/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/3feda6f8a691e82907d727cd030d053a213779065572cce547430e6948c25634.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/3feda6f8a691e82907d727cd030d053a213779065572cce547430e6948c25634.pdf",
+      "file_id": "913165afd21d4b4da515fac79b1c2fc5",
+      "file_name": "Sources+Sought+-+WiFi+Equipment+and+Broadband.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 132575,
+      "sha256": "3feda6f8a691e82907d727cd030d053a213779065572cce547430e6948c25634"
+    }
+  ],
+  "_mirror_hash": "924e81451b63a2a28dd905f51b778ad084c487d3249b25c8b55a1ec12dbe56b0",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.463274+00:00"
+}

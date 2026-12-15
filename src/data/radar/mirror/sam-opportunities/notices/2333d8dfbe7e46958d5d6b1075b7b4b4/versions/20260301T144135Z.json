@@ -1,0 +1,46 @@
+{
+  "id": "sam-2333d8dfbe7e46958d5d6b1075b7b4b4",
+  "title": "KG-175F TACLANEs",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=2333d8dfbe7e46958d5d6b1075b7b4b4",
+  "opportunity_url": "https://sam.gov/opp/2333d8dfbe7e46958d5d6b1075b7b4b4/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/2333d8dfbe7e46958d5d6b1075b7b4b4/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "2333d8dfbe7e46958d5d6b1075b7b4b4",
+  "notice_type_code": "s",
+  "notice_type": "Special Notice",
+  "engagement_kinds": [
+    "Special Notice"
+  ],
+  "solicitation_number": "D-26-TC-0076",
+  "agency_path": "JUSTICE, DEPARTMENT OF.DRUG ENFORCEMENT ADMINISTRATION",
+  "posted_date": "2026-02-26",
+  "response_deadline": "2026-03-13",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Special Notice"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=2333d8dfbe7e46958d5d6b1075b7b4b4",
+  "detail_text": "The U.S. Department of Justice, Drug Enforcement Administration intends to award a sole source purchase order to General Dynamics Mission Systems for KG-175F TACLANEs to securely communicate the Intel Support Systems classified networks. It is required that DEA utilizes NSA approved encryption devices that allow for remote administration/management, configuring, and encryption key management. The encryption devices must integrate with DEA’s key cryptography management system as well as the existing TACLANE devices currently in use. The KG-175F TACLANE is the only DEA and NSA approved encryption devices authorized on the Merlin and Speedway classified networks. The KG-175F is a Controlled Cryptographic Item (CCI) sold only by General Dynamics Mission Systems, therefore, no offers could be solicited from other sources. All communication regarding this posting shall be in writing and be received by the archive date of this notice effective March 13, 2026 at 4:00 PM Eastern Time. Point of contact is calvin.jackson@dea.gov. The proposed order is for services for which the Government intends to solicit and negotiate only with General Dynamics Mission Systems. In accordance with Competition in Contracting Act, 41 USC 253(c) (1), as implemented by FAR 6.302-1, other than full and open competition is authorized when there is only one responsible source and no other supplies and services will satisfy agency requirements. The following FAR Part 12.3 provisions and clauses are applicable to this acquisition: 52.212-4 (Feb 2007) Contract Terms and Conditions-Commercial Items and 52.212-5 (Apr 2008) Contract Terms and Conditions Required to Implement Statues or Executive Orders-Commercial Items. The full text of provisions and clauses may be accessed electronically at this internet address - www.acquisition.gov/far and are attached. The North American Industry Classification System (NAICS) is 334220. The Government anticipates the award of a firm-fixed price purchase order. A determination by the Government not to open the requirement to competition based on the responses to this notice is solely within the discretion of the Government. This notice of intent is not a request for a competitive quotation. A Request of Quotation (RFQ) is not available. All communication regarding this posting shall be in writing and be received by the archive date of this notice effective March 13, 2026 at 4:00 PM ET at calvin.jackson@dea.gov.",
+  "detail_text_length": 2453,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/599d761f139e4ea18d1a87afa9eb93d8/download"
+  ],
+  "resource_count": 1,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/599d761f139e4ea18d1a87afa9eb93d8/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/0989575ab5e0c7a8e4aecd3fa528c443474372842e19fa73547699f2e4cfd95b.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/0989575ab5e0c7a8e4aecd3fa528c443474372842e19fa73547699f2e4cfd95b.pdf",
+      "file_id": "599d761f139e4ea18d1a87afa9eb93d8",
+      "file_name": "JOFOC++2.26.2026.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 219618,
+      "sha256": "0989575ab5e0c7a8e4aecd3fa528c443474372842e19fa73547699f2e4cfd95b"
+    }
+  ],
+  "_mirror_hash": "0073f2e2cff0ed9c91c4c73e6e34923e06eda3b54c9c8375bd69f25bdec84081",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.557569+00:00"
+}

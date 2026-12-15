@@ -1,0 +1,58 @@
+{
+  "id": "sam-f5b83551eb1d44a98f797a0d74872cc7",
+  "title": "Sources Sought for Mainframe and Legacy System Modernization",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=f5b83551eb1d44a98f797a0d74872cc7",
+  "opportunity_url": "https://sam.gov/opp/f5b83551eb1d44a98f797a0d74872cc7/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/f5b83551eb1d44a98f797a0d74872cc7/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "f5b83551eb1d44a98f797a0d74872cc7",
+  "notice_type_code": "r",
+  "notice_type": "Sources Sought",
+  "engagement_kinds": [
+    "Sources Sought"
+  ],
+  "solicitation_number": "842673639",
+  "agency_path": "DEPT OF DEFENSE.DEFENSE INFORMATION SYSTEMS AGENCY (DISA).IT CONTRACTING DIVISION - PL84",
+  "posted_date": "2026-02-27",
+  "response_deadline": "2026-03-13",
+  "place_of_performance": null,
+  "relevance_score": 4,
+  "relevance_reasons": [
+    "Signal notice type: Sources Sought",
+    "Industry/sourcing signal keywords"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=f5b83551eb1d44a98f797a0d74872cc7",
+  "detail_text": "This is a SOURCES SOUGHT NOTICE to determine the availability and technical capability of certified 8 (a) small businesses to support the modernization of a wide variety of mainframe and legacy systems. Please see the attached Sources Sought Notice and Statement of Objectives for more information on this contract opportunity.",
+  "detail_text_length": 327,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/afbf710dcaad476c8ed8f0cfe67da572/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/fd5f7bdaa6f8463fa8cf1cd5dda13419/download"
+  ],
+  "resource_count": 2,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/afbf710dcaad476c8ed8f0cfe67da572/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/4ba329303868eb84ca5c2d69a02eab1aded3921c5b899487923df5805bfcd09b.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/4ba329303868eb84ca5c2d69a02eab1aded3921c5b899487923df5805bfcd09b.pdf",
+      "file_id": "afbf710dcaad476c8ed8f0cfe67da572",
+      "file_name": "Sources_Sought_Notice_842673639+1.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 366923,
+      "sha256": "4ba329303868eb84ca5c2d69a02eab1aded3921c5b899487923df5805bfcd09b"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/fd5f7bdaa6f8463fa8cf1cd5dda13419/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/28e3d5ad593429ffff0d405c37237f6916c69c58c475c6bca92fd6c9bca854c2.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/28e3d5ad593429ffff0d405c37237f6916c69c58c475c6bca92fd6c9bca854c2.pdf",
+      "file_id": "fd5f7bdaa6f8463fa8cf1cd5dda13419",
+      "file_name": "SOO_DRAFT_842673639+1.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 510119,
+      "sha256": "28e3d5ad593429ffff0d405c37237f6916c69c58c475c6bca92fd6c9bca854c2"
+    }
+  ],
+  "_mirror_hash": "d3dacc527846b2b2b91f8dcadf494e8ea489c26de87d52e61cfb92a5476ec654",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.358033+00:00"
+}

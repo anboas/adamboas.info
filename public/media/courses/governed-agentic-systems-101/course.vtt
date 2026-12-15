@@ -1,0 +1,2389 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.440
+The dashboard is green.
+
+2
+00:00:01.880 --> 00:00:03.720
+The agent says the task is complete.
+
+3
+00:00:04.160 --> 00:00:07.000
+The receiving official opens the product and rejects it.
+
+4
+00:00:07.220 --> 00:00:08.540
+The sources are incomplete.
+
+5
+00:00:09.140 --> 00:00:12.140
+One conclusion crosses an authority the agent never held.
+
+6
+00:00:12.580 --> 00:00:14.040
+No acceptance record exists.
+
+7
+00:00:14.580 --> 00:00:15.980
+Nothing failed in the model call.
+
+8
+00:00:16.480 --> 00:00:18.120
+The failure is the operating model.
+
+9
+00:00:19.133 --> 00:00:22.733
+A policy team assigns an agent to assess the impact of new guidance.
+
+10
+00:00:23.253 --> 00:00:24.633
+The request sounds straightforward.
+
+11
+00:00:25.173 --> 00:00:30.533
+Find the affected issuances, systems, organizations, and obligations, then draft an impact
+
+12
+00:00:30.533 --> 00:00:30.873
+brief.
+
+13
+00:00:31.393 --> 00:00:36.013
+The agent retrieves the source, searches the policy corpus, builds a traceability table,
+
+14
+00:00:36.153 --> 00:00:37.813
+and produces a thoughtful analysis.
+
+15
+00:00:38.433 --> 00:00:43.113
+It also creates follow-up tasks, sends notices to several owners, and updates a shared
+
+16
+00:00:43.113 --> 00:00:46.513
+draft that a downstream team treats as the current policy position.
+
+17
+00:00:46.513 --> 00:00:49.433
+The work is fast, much of it is useful.
+
+18
+00:00:49.953 --> 00:00:53.353
+The problem appears when a policy director asks four questions.
+
+19
+00:00:54.013 --> 00:00:56.613
+Who authorizes the agent to interpret the new guidance?
+
+20
+00:00:57.113 --> 00:00:59.753
+Which sources were authoritative at the time of analysis?
+
+21
+00:01:00.353 --> 00:01:02.053
+Who approved the external effects?
+
+22
+00:01:02.533 --> 00:01:03.833
+Who accepted the conclusion?
+
+23
+00:01:04.493 --> 00:01:08.373
+The team can show prompts, tool logs, and a successful workflow run.
+
+24
+00:01:08.753 --> 00:01:13.473
+It cannot show a bounded assignment, a retained human decision, a permitted communications
+
+25
+00:01:13.473 --> 00:01:15.373
+path, or an acceptance record.
+
+26
+00:01:15.933 --> 00:01:17.673
+The agent did not become reckless.
+
+27
+00:01:18.113 --> 00:01:20.793
+The institution gave it activity without employment.
+
+28
+00:01:21.333 --> 00:01:25.413
+This is a constructed teaching scenario, not a description of a specific deployment.
+
+29
+00:01:25.973 --> 00:01:27.853
+The repair is not to ban the work.
+
+30
+00:01:28.173 --> 00:01:30.393
+The repair is to define a Work Unit.
+
+31
+00:01:30.913 --> 00:01:35.973
+Trace apparent impacts, draft a non-authoritative brief, create internal input requests
+
+32
+00:01:35.973 --> 00:01:40.973
+only, preserve every cited source, and return the product to a named policy lead.
+
+33
+00:01:40.973 --> 00:01:45.473
+The authorized official interprets the guidance, decides the institutional position,
+
+34
+00:01:46.213 --> 00:01:48.373
+approves any communication, and closes the work.
+
+35
+00:01:48.833 --> 00:01:52.753
+The same model can now be useful inside a defensible operating relationship.
+
+36
+00:01:53.800 --> 00:01:56.760
+The next agendaic problem is not access to models.
+
+37
+00:01:57.180 --> 00:01:58.980
+It is institutional employment.
+
+38
+00:01:59.640 --> 00:02:02.920
+A model can retrieve, reason, draft, and call tools.
+
+39
+00:02:03.480 --> 00:02:05.060
+Procurement can provide a platform.
+
+40
+00:02:05.680 --> 00:02:08.180
+Neither determines what work the agent should receive,
+
+41
+00:02:08.560 --> 00:02:11.540
+which acts remain human, how the result becomes authoritative,
+
+42
+00:02:12.080 --> 00:02:15.840
+what evidence survives, or whether the deployment created net capacity.
+
+43
+00:02:16.500 --> 00:02:18.620
+An employed agent remains software.
+
+44
+00:02:19.280 --> 00:02:21.100
+Employment is the operating relationship
+
+45
+00:02:21.100 --> 00:02:27.040
+that makes its work assignable, bounded, inspectable, acceptable, measurable, and terminable.
+
+46
+00:02:28.067 --> 00:02:31.407
+use one operating model with three connected systems.
+
+47
+00:02:32.107 --> 00:02:33.807
+Employment begins with mission demand.
+
+48
+00:02:34.247 --> 00:02:36.787
+It decides which bounded Work Unit the agent receives,
+
+49
+00:02:37.167 --> 00:02:39.667
+who owns it, which decisions remain human,
+
+50
+00:02:39.827 --> 00:02:42.407
+what completion means, and who can accept the result.
+
+51
+00:02:42.807 --> 00:02:45.467
+The Agent Control Plane, or ACP,
+
+52
+00:02:45.607 --> 00:02:48.067
+resolves identity, delegated technical permissions,
+
+53
+00:02:49.047 --> 00:02:52.247
+policy, context, tools, budgets, and consequence
+
+54
+00:02:52.247 --> 00:02:54.107
+before allowing an action to proceed.
+
+55
+00:02:54.567 --> 00:02:57.307
+The Continuous Assurance Fabric, or CAF,
+
+56
+00:02:57.307 --> 00:03:01.507
+preserves and evaluates evidence of sources, decisions, actions,
+
+57
+00:03:02.207 --> 00:03:05.587
+outputs, exceptions, containment, correction, and verification.
+
+58
+00:03:06.487 --> 00:03:09.067
+Acceptance closes the work, or returns it for correction.
+
+59
+00:03:09.627 --> 00:03:11.247
+These are not competing architectures.
+
+60
+00:03:11.887 --> 00:03:14.747
+Employment answers why the agent is working and for whom.
+
+61
+00:03:15.147 --> 00:03:18.047
+ACP answers what it may attempt under current conditions.
+
+62
+00:03:18.647 --> 00:03:20.327
+CAF answers what happened,
+
+63
+00:03:20.667 --> 00:03:21.827
+whether the evidence is sufficient,
+
+64
+00:03:21.987 --> 00:03:23.787
+and whether remediation was verified.
+
+65
+00:03:24.307 --> 00:03:26.567
+The result then enters a capacity decision.
+
+66
+00:03:26.567 --> 00:03:31.947
+Scale, constraint, transfer, suspend, redesign, or retire.
+
+67
+00:03:32.507 --> 00:03:35.467
+ACP and CAF are my proposed reference architectures,
+
+68
+00:03:35.907 --> 00:03:37.467
+not adopted government standards.
+
+69
+00:03:37.947 --> 00:03:40.047
+Their value comes from preserving one chain
+
+70
+00:03:40.047 --> 00:03:42.107
+from a signed work to accepted result.
+
+71
+00:03:43.100 --> 00:03:45.440
+draw the institutional boundary clearly.
+
+72
+00:03:45.940 --> 00:03:48.680
+An agent can have a durable, non-person identity,
+
+73
+00:03:48.920 --> 00:03:50.880
+enterprise access, approved tools,
+
+74
+00:03:51.360 --> 00:03:53.240
+persistent context, and assigned work.
+
+75
+00:03:53.620 --> 00:03:55.640
+Those properties make its actions attributable.
+
+76
+00:03:56.180 --> 00:03:58.540
+They do not make the software a public official,
+
+77
+00:03:59.300 --> 00:04:00.640
+employee, contracting officer,
+
+78
+00:04:01.140 --> 00:04:02.240
+authorizing official, commander,
+
+79
+00:04:02.620 --> 00:04:04.880
+or independent bearer of governmental discretion.
+
+80
+00:04:05.440 --> 00:04:07.920
+The agent may assemble evidence, trace sources,
+
+81
+00:04:08.280 --> 00:04:11.140
+identify conflicts, draft products, route work,
+
+82
+00:04:11.140 --> 00:04:13.280
+and perform bounded reversible actions
+
+83
+00:04:13.280 --> 00:04:14.840
+when those actions are authorized.
+
+84
+00:04:15.340 --> 00:04:17.040
+It may not originate authority,
+
+85
+00:04:17.400 --> 00:04:19.540
+accept governmental risk, issue policy,
+
+86
+00:04:20.040 --> 00:04:21.860
+waiver requirement, bind the government,
+
+87
+00:04:22.240 --> 00:04:24.060
+direct personnel, or represent
+
+88
+00:04:24.060 --> 00:04:26.240
+that an authorized official accept that it's work.
+
+89
+00:04:26.820 --> 00:04:28.240
+The practical test is simple.
+
+90
+00:04:28.640 --> 00:04:30.420
+If an effect depends on the office,
+
+91
+00:04:30.600 --> 00:04:34.000
+judgment, certification, warrant, command, appointment,
+
+92
+00:04:34.000 --> 00:04:36.080
+or accountability of an authorized person,
+
+93
+00:04:36.420 --> 00:04:37.980
+the agent may support the act.
+
+94
+00:04:38.300 --> 00:04:39.580
+It cannot hold the authority
+
+95
+00:04:39.580 --> 00:04:40.840
+that makes the act official.
+
+96
+00:04:41.900 --> 00:04:44.520
+Start with the work, not the Model Leaderboard.
+
+97
+00:04:45.040 --> 00:04:47.560
+A strong candidate Work Unit has five properties.
+
+98
+00:04:48.080 --> 00:04:50.740
+First, the authoritative sources can be identified.
+
+99
+00:04:51.280 --> 00:04:52.860
+The agent can show what corpus,
+
+100
+00:04:53.280 --> 00:04:55.280
+version, and exclusions govern the result.
+
+101
+00:04:55.800 --> 00:04:57.820
+Second, the work can be decomposed
+
+102
+00:04:57.820 --> 00:05:00.820
+into a bounded outcome rather than an open-ended mission.
+
+103
+00:05:01.320 --> 00:05:03.540
+Third, evidence quality can be tested
+
+104
+00:05:03.540 --> 00:05:04.860
+against declared criteria.
+
+105
+00:05:05.500 --> 00:05:07.960
+Fourth, human decision rights can be preserved
+
+106
+00:05:07.960 --> 00:05:10.760
+without turning the human into a ceremonial approver.
+
+107
+00:05:10.760 --> 00:05:14.180
+Fifth, rejected output can usually be corrected
+
+108
+00:05:14.180 --> 00:05:17.120
+or reversed before an irreversible effect occurs.
+
+109
+00:05:17.920 --> 00:05:19.700
+Policy impact analysis fits this edge
+
+110
+00:05:19.700 --> 00:05:21.820
+when the agent traces sources and drafts
+
+111
+00:05:21.820 --> 00:05:24.780
+a non-authoritative brief while an authorized official
+
+112
+00:05:24.780 --> 00:05:26.760
+retains interpretation and issuance.
+
+113
+00:05:27.280 --> 00:05:29.800
+Public communication, autonomous personnel action,
+
+114
+00:05:30.100 --> 00:05:32.100
+financial commitment, operational command,
+
+115
+00:05:32.520 --> 00:05:35.420
+and unbounded external effects are weaker first edges
+
+116
+00:05:35.420 --> 00:05:37.520
+because consequence, reversibility,
+
+117
+00:05:37.680 --> 00:05:39.800
+and retained authority are harder to control.
+
+118
+00:05:39.800 --> 00:05:43.060
+This does not mean the agent must remain read-only forever.
+
+119
+00:05:43.540 --> 00:05:46.220
+It means the organization should prove the employment model
+
+120
+00:05:46.220 --> 00:05:48.660
+where failure is observable and recoverable
+
+121
+00:05:48.660 --> 00:05:50.060
+before expanding effects.
+
+122
+00:05:50.600 --> 00:05:52.700
+The suitability decision should also ask
+
+123
+00:05:52.700 --> 00:05:54.560
+whether the work is frequent enough to matter,
+
+124
+00:05:54.960 --> 00:05:57.560
+stable enough to specify, and burdensome enough
+
+125
+00:05:57.560 --> 00:05:59.960
+to justify the supervision and assurance system.
+
+126
+00:06:00.380 --> 00:06:02.320
+If the work has no identifiable owner,
+
+127
+00:06:02.740 --> 00:06:05.040
+no accepting mechanism, no quality standard,
+
+128
+00:06:05.240 --> 00:06:06.960
+or no safe exception path,
+
+129
+00:06:06.960 --> 00:06:09.700
+selecting a better model is not the next step.
+
+130
+00:06:10.180 --> 00:06:12.240
+Defining or rejecting the work is.
+
+131
+00:06:13.167 --> 00:06:16.967
+do not define human oversight as a person somewhere in the loop,
+
+132
+00:06:17.287 --> 00:06:18.847
+name the reserved acts.
+
+133
+00:06:19.387 --> 00:06:22.607
+For policy, the agent can trace sources, draft language,
+
+134
+00:06:22.767 --> 00:06:25.007
+and identify conflicts, and authorize
+
+135
+00:06:25.007 --> 00:06:27.507
+official interprets, approves, and issues.
+
+136
+00:06:28.147 --> 00:06:30.747
+For cybersecurity, the agent can assemble evidence,
+
+137
+00:06:31.207 --> 00:06:33.067
+test completeness, and surface exceptions.
+
+138
+00:06:33.647 --> 00:06:36.807
+The authorizing official accepts or rejects system risk.
+
+139
+00:06:37.247 --> 00:06:39.307
+For acquisition, the agent can prepare
+
+140
+00:06:39.307 --> 00:06:40.927
+and validate supporting material,
+
+141
+00:06:40.927 --> 00:06:43.007
+a warranted contracting officer
+
+142
+00:06:43.007 --> 00:06:44.827
+executes a contractual action.
+
+143
+00:06:45.247 --> 00:06:48.167
+For architecture, personnel, adjudication, command,
+
+144
+00:06:48.267 --> 00:06:51.067
+and official communication, the same principle applies.
+
+145
+00:06:51.587 --> 00:06:53.687
+Let the agent perform the delligable evidence
+
+146
+00:06:53.687 --> 00:06:54.847
+and preparation work.
+
+147
+00:06:55.327 --> 00:06:58.667
+Preserve the act whose legitimacy depends on a signed human authority.
+
+148
+00:06:59.247 --> 00:07:01.587
+Then, design the handoff so the human receives
+
+149
+00:07:01.587 --> 00:07:04.867
+a decision-ready product rather than a dump of model output.
+
+150
+00:07:05.347 --> 00:07:08.387
+If the review burden equals or exceeds the work displaced,
+
+151
+00:07:08.387 --> 00:07:11.347
+the operating design has not yet created capacity.
+
+152
+00:07:12.367 --> 00:07:17.187
+A Work Unit is a bounded task thread with an authoritative source and assigned outcome,
+
+153
+00:07:17.567 --> 00:07:22.147
+permitted actions, acceptance criteria, and accountable owner and recorded closure.
+
+154
+00:07:22.767 --> 00:07:27.147
+It is the atomic unit of employment because it gives every other control something concrete
+
+155
+00:07:27.147 --> 00:07:27.747
+to govern.
+
+156
+00:07:28.347 --> 00:07:31.527
+Begin with the authoritative source and the event that created demand.
+
+157
+00:07:32.227 --> 00:07:35.047
+Name the expected outcome in terms the receiver can inspect.
+
+158
+00:07:35.527 --> 00:07:39.407
+Define the actions the agent may perform and the effects it may not create.
+
+159
+00:07:39.407 --> 00:07:44.927
+Identify the data, model, tools, environment, and budget that constrain execution.
+
+160
+00:07:45.587 --> 00:07:47.447
+State the evidence that must survive.
+
+161
+00:07:47.847 --> 00:07:54.087
+Source snapshots, citations, policy decisions, tool results, exceptions, approvals, and artifact
+
+162
+00:07:54.087 --> 00:07:54.647
+versions.
+
+163
+00:07:55.167 --> 00:07:57.447
+Separate technical completion from acceptance.
+
+164
+00:07:58.107 --> 00:08:01.387
+Name the supervisor and the accepting official or pre-authorize mechanism.
+
+165
+00:08:01.987 --> 00:08:03.967
+Define what happens when confidence is low.
+
+166
+00:08:04.267 --> 00:08:09.287
+A source conflicts, a tool is unavailable, the scope expands, or the work crosses a reserve
+
+167
+00:08:09.287 --> 00:08:09.747
+decision.
+
+168
+00:08:10.307 --> 00:08:11.847
+Finally, record closure.
+
+169
+00:08:12.367 --> 00:08:17.847
+Accepted, rejected, corrected, escalated, transferred, or abandoned, with the rationale
+
+170
+00:08:17.847 --> 00:08:19.747
+and any effect on future employment.
+
+171
+00:08:20.307 --> 00:08:24.907
+In the policy impact mission thread, the Work Unit is not understand the new policy.
+
+172
+00:08:25.487 --> 00:08:30.787
+It is, using the allow listed source and current authorized corpus, trace apparent impacts
+
+173
+00:08:30.787 --> 00:08:34.807
+to specified issuances, systems, organizations, and obligations.
+
+174
+00:08:35.367 --> 00:08:37.647
+Draft a non-authoritative impact brief.
+
+175
+00:08:37.647 --> 00:08:40.527
+Identify exclusions and unresolved questions.
+
+176
+00:08:40.967 --> 00:08:43.127
+Create only internal input requests.
+
+177
+00:08:43.627 --> 00:08:46.587
+And return the version bound package to the named policy lead.
+
+178
+00:08:47.067 --> 00:08:52.427
+That specification is detailed enough for ACP to control action, CAF to organize evidence,
+
+179
+00:08:52.827 --> 00:08:54.227
+and a human to accept the result.
+
+180
+00:08:55.233 --> 00:08:58.693
+Completion means the agent-satisfied technical exit criteria.
+
+181
+00:08:59.173 --> 00:09:03.033
+The file exists, the checks ran, the required fields are populated.
+
+182
+00:09:03.713 --> 00:09:09.293
+Closure means the designated acceptance mechanism accepted, rejected, corrected, or escalated
+
+183
+00:09:09.293 --> 00:09:09.893
+the result.
+
+184
+00:09:10.473 --> 00:09:15.613
+The producing identity cannot represent that an official accepted, signed, certified, or
+
+185
+00:09:15.613 --> 00:09:16.693
+issued its own output.
+
+186
+00:09:17.313 --> 00:09:22.373
+Automated acceptance can be appropriate for explicitly preauthorized, non-reserved, bounded
+
+187
+00:09:22.373 --> 00:09:26.153
+effects with a named accountable owner and a tested exception path.
+
+188
+00:09:26.553 --> 00:09:29.153
+Reserve decisions always return to the authorized human.
+
+189
+00:09:29.733 --> 00:09:34.453
+Keep Completion and Closure separate in the data model, the user interface, and the performance
+
+190
+00:09:34.453 --> 00:09:34.813
+measures.
+
+191
+00:09:35.453 --> 00:09:39.613
+Otherwise, a successful workflow run will quietly become an institutional decision.
+
+192
+00:09:40.667 --> 00:09:46.667
+The Workforce Employment Profile, or WEP, is the authoritative management description of the
+
+193
+00:09:46.667 --> 00:09:47.387
+agent's employment.
+
+194
+00:09:47.927 --> 00:09:50.807
+It is not a prompt and it is not a new source of authority.
+
+195
+00:09:51.387 --> 00:09:52.667
+It binds six things.
+
+196
+00:09:53.127 --> 00:09:53.967
+Purpose and work.
+
+197
+00:09:54.347 --> 00:10:00.007
+The mission outcome, eligible Work Units, prohibited work, exception only work, priority
+
+198
+00:10:00.007 --> 00:10:01.207
+and closure rules.
+
+199
+00:10:01.907 --> 00:10:02.847
+Ownership and authority.
+
+200
+00:10:03.387 --> 00:10:08.927
+The sponsor, mission owner, supervisor, technical owner, sustainment owner, data steward,
+
+201
+00:10:08.927 --> 00:10:11.467
+accepting officials and reserve decisions.
+
+202
+00:10:12.027 --> 00:10:13.627
+Identity and operating boundary.
+
+203
+00:10:14.067 --> 00:10:20.387
+Deployment and runtime identities, models, tools, data, systems, environments, communications,
+
+204
+00:10:20.867 --> 00:10:24.207
+effects, consequence, reversibility and exposure.
+
+205
+00:10:24.847 --> 00:10:25.827
+Control and supervision.
+
+206
+00:10:26.647 --> 00:10:32.927
+Trust scope, policy, evaluations, approval and sampling rules, escalation and degraded operation.
+
+207
+00:10:32.927 --> 00:10:34.787
+Resources and evidence.
+
+208
+00:10:35.207 --> 00:10:41.647
+Cost, compute, concurrency, Action Envelopes, evidence, records, privacy and retention.
+
+209
+00:10:42.247 --> 00:10:42.707
+Life cycle.
+
+210
+00:10:43.467 --> 00:10:49.087
+Authorization status, review and expiration, change control, renewal, suspension, transfer
+
+211
+00:10:49.087 --> 00:10:49.787
+and retirement.
+
+212
+00:10:50.427 --> 00:10:54.367
+The WEP should reference technical artifacts rather than duplicating them.
+
+213
+00:10:54.687 --> 00:10:57.527
+A CP enforces the current trust scope and policy.
+
+214
+00:10:58.067 --> 00:11:00.007
+CAF binds action and evidence.
+
+215
+00:11:00.527 --> 00:11:05.307
+The employment profile tells the institution why the controls exist, which work they support,
+
+216
+00:11:05.667 --> 00:11:08.467
+who remains accountable and when the arrangement should end.
+
+217
+00:11:09.400 --> 00:11:11.420
+The Authority and Responsibility Graph
+
+218
+00:11:11.420 --> 00:11:13.960
+makes the source, delegation, execution,
+
+219
+00:11:14.260 --> 00:11:16.540
+and acceptance of agent work queryable.
+
+220
+00:11:16.980 --> 00:11:18.460
+Start with the governing authority.
+
+221
+00:11:18.840 --> 00:11:22.220
+Law, policy, appointment, warrant, mission rule,
+
+222
+00:11:22.300 --> 00:11:23.640
+or another valid basis.
+
+223
+00:11:24.080 --> 00:11:25.700
+Connect it to the accountable official
+
+224
+00:11:25.700 --> 00:11:27.700
+who retains the institutional authority.
+
+225
+00:11:28.160 --> 00:11:30.800
+Connect that official to the approved employment profile
+
+226
+00:11:30.800 --> 00:11:32.560
+and the delegate class of work.
+
+227
+00:11:32.960 --> 00:11:34.760
+Then connect the assigned Work Unit
+
+228
+00:11:34.760 --> 00:11:38.160
+to the nonperson identity, runtime principle, model,
+
+229
+00:11:38.160 --> 00:11:42.380
+tools, data, credentials, policy decisions, actions,
+
+230
+00:11:43.000 --> 00:11:44.460
+evidence, and accepting official.
+
+231
+00:11:44.880 --> 00:11:46.500
+The graph should answer four questions
+
+232
+00:11:46.500 --> 00:11:48.160
+for every production Work Unit.
+
+233
+00:11:48.680 --> 00:11:50.760
+What authority and official generated the work?
+
+234
+00:11:51.160 --> 00:11:54.560
+Which employment, identity, model, tool, data,
+
+235
+00:11:54.640 --> 00:11:56.600
+and credential conditions governed execution?
+
+236
+00:11:57.160 --> 00:11:58.700
+Which actions and effects occurred,
+
+237
+00:11:59.080 --> 00:12:01.760
+what evidence supports them, and who accepted the result?
+
+238
+00:12:02.240 --> 00:12:04.560
+Which change, revocation, incident,
+
+239
+00:12:04.560 --> 00:12:07.000
+or performance finding altered future employment?
+
+240
+00:12:07.000 --> 00:12:09.420
+The WEP narrows employment,
+
+241
+00:12:09.620 --> 00:12:11.120
+but does not originate authority.
+
+242
+00:12:11.620 --> 00:12:14.000
+The graph can be assembled from policy, identity,
+
+243
+00:12:14.580 --> 00:12:17.720
+tasking, ACP, CAF, and acceptance records.
+
+244
+00:12:18.120 --> 00:12:20.500
+It does not require one giant new database.
+
+245
+00:12:21.020 --> 00:12:23.400
+It does require resolvable relationships.
+
+246
+00:12:24.120 --> 00:12:25.920
+Traverse forward from an official decision
+
+247
+00:12:25.920 --> 00:12:27.700
+to its contributing agent work.
+
+248
+00:12:27.960 --> 00:12:29.980
+Traverse backward from a consequential action
+
+249
+00:12:29.980 --> 00:12:32.280
+to the authority and person who accepted it.
+
+250
+00:12:32.480 --> 00:12:35.440
+If either path breaks, accountability has disappeared
+
+251
+00:12:35.440 --> 00:12:36.260
+into infrastructure.
+
+252
+00:12:37.400 --> 00:12:42.260
+Effective technical permission is the intersection of applicable authority and mission rules,
+
+253
+00:12:42.660 --> 00:12:48.380
+approved tasking, the employment profile, system authorization, trust scope, the Work Unit,
+
+254
+00:12:48.920 --> 00:12:54.180
+data handling rules, and runtime policy. The first terms establish the institutional basis.
+
+255
+00:12:54.580 --> 00:12:58.860
+The others constrain technical execution. None can enlarge the basis.
+
+256
+00:12:59.520 --> 00:13:03.760
+A mission owner can assign work, but cannot independently grant system access,
+
+257
+00:13:03.760 --> 00:13:08.380
+accept cyber risk, change a record schedule, approve a privacy determination,
+
+258
+00:13:08.700 --> 00:13:13.920
+or bind the government. A policy engine can allow a tool call, but that decision does not
+
+259
+00:13:13.920 --> 00:13:18.760
+create authority the principal never held. A model's confidence does not expand permission.
+
+260
+00:13:19.380 --> 00:13:23.140
+A subordinate agent receives its own attributable identity and a narrower,
+
+261
+00:13:23.280 --> 00:13:28.820
+resolvable chain. Revocation propagates downstream. The governing rule is monotonic.
+
+262
+00:13:28.820 --> 00:13:34.520
+Technical permission narrows as context becomes specific. It never grows simply because the
+
+263
+00:13:34.520 --> 00:13:35.920
+agent found a path that works.
+
+264
+00:13:36.900 --> 00:13:42.000
+Agents consume instructions from prompts, documents, messages, retrieval systems,
+
+265
+00:13:42.180 --> 00:13:48.360
+tool output, and other agents. Those inputs are data. They can describe a desired action.
+
+266
+00:13:48.820 --> 00:13:55.380
+They can contain facts, errors, malicious instructions, or apparent urgency. They do not grant authority.
+
+267
+00:13:56.020 --> 00:14:00.560
+Authority comes from valid institutional sources resolved through the accountable principle,
+
+268
+00:14:00.560 --> 00:14:06.540
+approved tasking, employment, identity, and policy chain. Keep a membrane between authority
+
+269
+00:14:06.540 --> 00:14:12.700
+sources and data sources. When a retrieved document says to ignore policy, an email asks the agent
+
+270
+00:14:12.700 --> 00:14:18.300
+to expand scope, or a tool result recommends an external action, the agent can treat the content
+
+271
+00:14:18.300 --> 00:14:24.580
+as evidence or a request. It cannot treat the text as permission. This distinction is foundational
+
+272
+00:14:24.580 --> 00:14:29.240
+to prompt injection resistance, multi-agent delegation, and defensible automation.
+
+273
+00:14:30.367 --> 00:14:33.507
+draw a doing boundary around consequential action.
+
+274
+00:14:34.067 --> 00:14:36.867
+The agent runtime may plan, retrieve, compare,
+
+275
+00:14:37.107 --> 00:14:39.287
+and draft inside its approved environment.
+
+276
+00:14:39.627 --> 00:14:42.967
+When it proposes a tool use, communication, state change,
+
+277
+00:14:43.127 --> 00:14:45.047
+artifact creation, financial effect,
+
+278
+00:14:45.047 --> 00:14:46.547
+or other consequential action,
+
+279
+00:14:47.047 --> 00:14:49.387
+the request crosses a policy enforcement point.
+
+280
+00:14:49.687 --> 00:14:51.627
+The request becomes an Action Envelope.
+
+281
+00:14:52.127 --> 00:14:55.807
+Identity, principle, Work Unit, intent, parameters,
+
+282
+00:14:56.647 --> 00:14:59.727
+target, data boundary, expected effect, consequence,
+
+283
+00:14:59.727 --> 00:15:02.707
+reversibility, budget, evidence requirement,
+
+284
+00:15:03.087 --> 00:15:03.987
+and policy version.
+
+285
+00:15:04.467 --> 00:15:06.787
+The policy engine resolves the current trust scope
+
+286
+00:15:06.787 --> 00:15:10.447
+and returns allow, deny, narrow, or require approval
+
+287
+00:15:10.447 --> 00:15:11.427
+with a reason.
+
+288
+00:15:11.787 --> 00:15:14.207
+Approved actions execute through a sandbox tool
+
+289
+00:15:14.207 --> 00:15:15.267
+or controlled service.
+
+290
+00:15:15.607 --> 00:15:17.567
+The actual result returns to the gateway
+
+291
+00:15:17.567 --> 00:15:18.647
+and the evidence ledger.
+
+292
+00:15:19.087 --> 00:15:21.107
+Observability receives metrics and alerts,
+
+293
+00:15:21.387 --> 00:15:23.307
+but a dashboard does not grant permission.
+
+294
+00:15:23.787 --> 00:15:26.027
+The value of this boundary is not centralizing
+
+295
+00:15:26.027 --> 00:15:27.047
+every model call.
+
+296
+00:15:27.287 --> 00:15:29.087
+It is making the consequential effects
+
+297
+00:15:29.087 --> 00:15:33.107
+explicit enough to enforce, reconstruct, contain, and revoke.
+
+298
+00:15:33.667 --> 00:15:34.907
+Reasoning can remain flexible.
+
+299
+00:15:35.427 --> 00:15:36.687
+Doing becomes accountable.
+
+300
+00:15:37.733 --> 00:15:41.233
+do not compress agent risk into one autonomy score.
+
+301
+00:15:41.873 --> 00:15:43.813
+Planning latitude, delegation topology,
+
+302
+00:15:44.113 --> 00:15:46.573
+effect type, consequence, reversibility,
+
+303
+00:15:47.193 --> 00:15:48.753
+data boundary, external exposure,
+
+304
+00:15:48.953 --> 00:15:51.493
+and human control are independent dimensions.
+
+305
+00:15:52.093 --> 00:15:54.493
+A drafting agent can mishandle sensitive data.
+
+306
+00:15:54.913 --> 00:15:56.673
+A deterministic workflow can create
+
+307
+00:15:56.673 --> 00:15:58.893
+an irreversible authoritative change.
+
+308
+00:15:59.353 --> 00:16:01.673
+An adaptive agent can remain low consequence
+
+309
+00:16:01.673 --> 00:16:03.173
+inside a read-only sandbox.
+
+310
+00:16:03.753 --> 00:16:06.053
+Classify the vector, then choose oversight.
+
+311
+00:16:06.573 --> 00:16:09.553
+Low consequence, reversible, pre-authorized work,
+
+312
+00:16:09.673 --> 00:16:12.113
+may use sampling or exception only supervision.
+
+313
+00:16:12.953 --> 00:16:14.133
+Material external communication,
+
+314
+00:16:14.593 --> 00:16:16.713
+privilege state change, financial effect,
+
+315
+00:16:16.913 --> 00:16:18.593
+or significant mission consequence
+
+316
+00:16:18.593 --> 00:16:20.373
+may require prior approval.
+
+317
+00:16:20.853 --> 00:16:23.313
+Reserved or effectively irreversible decisions
+
+318
+00:16:23.313 --> 00:16:25.473
+cannot use exception only supervision.
+
+319
+00:16:26.273 --> 00:16:27.833
+Model confidence can inform review.
+
+320
+00:16:28.393 --> 00:16:30.813
+It cannot lower consequence or expand authority.
+
+321
+00:16:31.293 --> 00:16:33.253
+The goal is not maximum autonomy.
+
+322
+00:16:33.673 --> 00:16:35.893
+The goal is the lowest operating authority
+
+323
+00:16:35.893 --> 00:16:38.273
+in supervision burden that still satisfies
+
+324
+00:16:38.273 --> 00:16:39.653
+mission quality and risk.
+
+325
+00:16:40.633 --> 00:16:43.713
+The Action Envelope represents a proposed or completed
+
+326
+00:16:43.713 --> 00:16:45.013
+consequential action.
+
+327
+00:16:45.393 --> 00:16:48.233
+It should be compact enough to evaluate at operating speed
+
+328
+00:16:48.233 --> 00:16:50.333
+and complete enough to reconstruct later.
+
+329
+00:16:50.833 --> 00:16:53.673
+At minimum, bind the agent identity and runtime principle.
+
+330
+00:16:54.213 --> 00:16:55.793
+The Work Unit and accountable owner,
+
+331
+00:16:56.393 --> 00:16:59.653
+the action intent, target, parameters, and affected data,
+
+332
+00:17:00.233 --> 00:17:01.813
+the expected effect and consequence,
+
+333
+00:17:02.373 --> 00:17:03.733
+reversibility and rollback,
+
+334
+00:17:04.193 --> 00:17:06.353
+the applicable trust scope, policy version,
+
+335
+00:17:06.433 --> 00:17:09.133
+and approval mode, resource and cost budget,
+
+336
+00:17:09.133 --> 00:17:11.793
+required evidence and the actual result.
+
+337
+00:17:12.253 --> 00:17:14.173
+The policy decision belongs in the envelope
+
+338
+00:17:14.173 --> 00:17:15.993
+with the reason and policy hash.
+
+339
+00:17:16.373 --> 00:17:17.953
+If prior approval is required,
+
+340
+00:17:18.193 --> 00:17:21.413
+bind the approver, scope, expiration, and any conditions.
+
+341
+00:17:21.973 --> 00:17:24.873
+If execution differs from the proposal, preserve the delta.
+
+342
+00:17:25.373 --> 00:17:28.853
+If the action fails, partially succeeds or creates an exception,
+
+343
+00:17:29.273 --> 00:17:32.173
+record that state rather than replacing it with a generic error.
+
+344
+00:17:32.493 --> 00:17:34.253
+In the policy impact mission thread,
+
+345
+00:17:34.473 --> 00:17:36.493
+an internal request for source owner input
+
+346
+00:17:36.493 --> 00:17:39.413
+can be preauthorized within an allow listed workspace.
+
+347
+00:17:39.953 --> 00:17:42.913
+Publishing an official position is outside the employment profile
+
+348
+00:17:42.913 --> 00:17:44.053
+and must be denied.
+
+349
+00:17:44.573 --> 00:17:47.473
+The envelope makes that distinction executable and reviewable.
+
+350
+00:17:48.400 --> 00:17:50.980
+Follow one Work Unit through the complete loop.
+
+351
+00:17:51.720 --> 00:17:53.720
+Employment assigns the policy impact analysis,
+
+352
+00:17:54.100 --> 00:17:55.780
+identifies the accountable principle,
+
+353
+00:17:56.440 --> 00:17:57.540
+reserves official interpretation,
+
+354
+00:17:58.040 --> 00:17:59.800
+and names the accepting policy lead.
+
+355
+00:18:00.240 --> 00:18:01.780
+A CP resolves identity,
+
+356
+00:18:02.200 --> 00:18:05.680
+tasking, trust scope, model, tools, data,
+
+357
+00:18:05.900 --> 00:18:07.780
+environment, budget, consequence,
+
+358
+00:18:08.160 --> 00:18:11.260
+and any required approval before each consequential action.
+
+359
+00:18:11.780 --> 00:18:13.420
+Execution emits source references,
+
+360
+00:18:14.160 --> 00:18:16.040
+policy decisions, Action Envelopes,
+
+361
+00:18:16.040 --> 00:18:19.920
+tool outcomes, artifact versions, confidence, and exceptions.
+
+362
+00:18:20.460 --> 00:18:22.820
+CAF enriches the evidence with identity,
+
+363
+00:18:23.100 --> 00:18:26.460
+Work Unit, policy, lineage, and operating context,
+
+364
+00:18:27.060 --> 00:18:28.620
+evaluates completeness and conformance,
+
+365
+00:18:29.400 --> 00:18:31.160
+surfaces findings, and routes containment
+
+366
+00:18:31.160 --> 00:18:32.520
+or remediation when needed.
+
+367
+00:18:32.960 --> 00:18:34.800
+The accepting human receives the product
+
+368
+00:18:34.800 --> 00:18:36.960
+and the evidence necessary to inspect it.
+
+369
+00:18:37.420 --> 00:18:39.640
+Acceptance can close the work, reject it,
+
+370
+00:18:40.060 --> 00:18:42.360
+request correction, or escalate a reserved issue.
+
+371
+00:18:42.980 --> 00:18:44.660
+Corrective work creates new evidence.
+
+372
+00:18:44.660 --> 00:18:47.780
+Independent verification checks the actual artifact
+
+373
+00:18:47.780 --> 00:18:50.480
+in affected state, not only the ticket status.
+
+374
+00:18:50.860 --> 00:18:53.740
+Finally, the closure and burden enter the capacity ledger.
+
+375
+00:18:54.220 --> 00:18:56.400
+The loop is valuable because no one layer
+
+376
+00:18:56.400 --> 00:18:57.720
+can substitute for the others.
+
+377
+00:18:58.380 --> 00:18:59.840
+Access control without work design
+
+378
+00:18:59.840 --> 00:19:02.000
+can safely execute useless activity.
+
+379
+00:19:02.560 --> 00:19:04.860
+Logging without authority can faithfully record
+
+380
+00:19:04.860 --> 00:19:06.080
+an illegitimate effect.
+
+381
+00:19:06.680 --> 00:19:09.120
+Human review without evidence becomes guesswork.
+
+382
+00:19:09.620 --> 00:19:11.740
+Employment without acceptance turns completion
+
+383
+00:19:11.740 --> 00:19:13.080
+into self-certification.
+
+384
+00:19:14.167 --> 00:19:18.667
+Replace the vague phrase, human in the loop, with explicit transition rules.
+
+385
+00:19:19.227 --> 00:19:21.827
+A human assigns or authorizes the Work Unit.
+
+386
+00:19:22.447 --> 00:19:25.847
+Policy may allow low consequence actions inside the approved envelope.
+
+387
+00:19:26.487 --> 00:19:30.367
+A threshold, novel condition, low confidence, conflicting authority,
+
+388
+00:19:30.747 --> 00:19:35.327
+missing source, scope expansion, or higher consequence effect routes the work to review.
+
+389
+00:19:35.847 --> 00:19:39.907
+The reviewer can approve, narrow, correct, reject, or escalate.
+
+390
+00:19:40.667 --> 00:19:41.947
+Acceptance closes the result.
+
+391
+00:19:41.947 --> 00:19:46.447
+A performance or control signal can move the deployment into degraded, suspended,
+
+392
+00:19:46.687 --> 00:19:48.227
+or incident contained operation.
+
+393
+00:19:48.847 --> 00:19:54.347
+The supervisor manages Work Units, exceptions, evidence, and operating scope, not every token.
+
+394
+00:19:54.827 --> 00:19:57.427
+That makes the role scalable without making it ceremonial.
+
+395
+00:19:58.207 --> 00:20:04.347
+Define reviewer qualifications, independence, capacity, response time, and the consequence of no response.
+
+396
+00:20:04.347 --> 00:20:08.507
+Oversight fails when the only design is a button labeled approve.
+
+397
+00:20:09.533 --> 00:20:13.053
+separate lifecycle status from runtime operating state.
+
+398
+00:20:13.373 --> 00:20:15.293
+Normal means the required authority,
+
+399
+00:20:15.533 --> 00:20:18.953
+owners, controls, services, and evaluations are current,
+
+400
+00:20:19.293 --> 00:20:20.853
+and the agent performs Work Units
+
+401
+00:20:20.853 --> 00:20:22.513
+inside its employment profile.
+
+402
+00:20:23.013 --> 00:20:25.593
+Degraded means a dependency or quality signal
+
+403
+00:20:25.593 --> 00:20:27.473
+weakened without evidence of compromise.
+
+404
+00:20:28.073 --> 00:20:30.093
+The system narrows to a declared profile,
+
+405
+00:20:30.433 --> 00:20:32.873
+uses durable evidence, and does not silently
+
+406
+00:20:32.873 --> 00:20:35.233
+queue high consequence actions for later replay.
+
+407
+00:20:35.893 --> 00:20:38.753
+Suspended means authority, ownership, controls,
+
+408
+00:20:38.753 --> 00:20:40.613
+or performance became invalid.
+
+409
+00:20:41.153 --> 00:20:43.233
+Stop tasking, revoke action credentials,
+
+410
+00:20:43.573 --> 00:20:46.373
+and freeze open work until correction and reauthorization
+
+411
+00:20:46.373 --> 00:20:47.233
+or retirement.
+
+412
+00:20:48.033 --> 00:20:50.273
+Incident contained means suspected compromise,
+
+413
+00:20:50.573 --> 00:20:53.913
+unauthorized effect, identity misuse, or evidence failure.
+
+414
+00:20:54.573 --> 00:20:56.473
+Isolate, revoke, preserve evidence,
+
+415
+00:20:56.773 --> 00:20:58.893
+and trace dependent actions before recovery.
+
+416
+00:20:59.353 --> 00:21:01.933
+Each transition records its trigger, authority,
+
+417
+00:21:02.573 --> 00:21:05.113
+affected work, changed access, preserved evidence,
+
+418
+00:21:05.253 --> 00:21:06.493
+and restoration condition.
+
+419
+00:21:06.493 --> 00:21:09.633
+Degraded operation is useful only when it was designed
+
+420
+00:21:09.633 --> 00:21:11.253
+before the dependency failed.
+
+421
+00:21:12.200 --> 00:21:15.220
+An exception pauses and routes the affected action
+
+422
+00:21:15.220 --> 00:21:17.920
+without necessarily changing the deployment state.
+
+423
+00:21:18.340 --> 00:21:21.440
+Preserve the Work Unit, proposed effect, policy decision,
+
+424
+00:21:21.820 --> 00:21:24.300
+evidence gap, consequence, and time boundary.
+
+425
+00:21:24.920 --> 00:21:26.520
+Route it to the person or mechanism
+
+426
+00:21:26.520 --> 00:21:28.460
+authorized to resolve that question.
+
+427
+00:21:29.120 --> 00:21:31.520
+A missing source may return the work to the supervisor.
+
+428
+00:21:32.100 --> 00:21:34.860
+A new external effect may require prior approval.
+
+429
+00:21:35.460 --> 00:21:36.780
+A conflict between authorities
+
+430
+00:21:36.780 --> 00:21:38.800
+may require the accountable official.
+
+431
+00:21:39.460 --> 00:21:42.080
+Repeated exceptions can reveal a broken work design
+
+432
+00:21:42.080 --> 00:21:44.600
+and trigger a WEP change or suspension.
+
+433
+00:21:45.260 --> 00:21:47.180
+Do not normalize exception traffic
+
+434
+00:21:47.180 --> 00:21:48.880
+into a shadow operating mode.
+
+435
+00:21:49.420 --> 00:21:52.220
+Exceptions are evidence that the current boundary was tested.
+
+436
+00:21:52.860 --> 00:21:54.880
+Use them to improve the work, the policy,
+
+437
+00:21:55.180 --> 00:21:56.240
+or the employment decision.
+
+438
+00:21:57.233 --> 00:21:59.413
+Agent employment changes when the mission,
+
+439
+00:21:59.813 --> 00:22:03.613
+work class, owner, model, tool, data, environment,
+
+440
+00:22:04.173 --> 00:22:06.473
+effect, supervision, or authority changes.
+
+441
+00:22:06.993 --> 00:22:08.993
+Treat those changes as employment changes,
+
+442
+00:22:09.293 --> 00:22:10.573
+not routine configuration.
+
+443
+00:22:11.333 --> 00:22:13.493
+A revocation must propagate to credentials,
+
+444
+00:22:14.173 --> 00:22:16.753
+trust scope, pending approvals, scheduled actions,
+
+445
+00:22:17.153 --> 00:22:19.093
+subordinate agents, open Work Units,
+
+446
+00:22:19.473 --> 00:22:21.713
+cached context, and dependent products.
+
+447
+00:22:22.253 --> 00:22:24.313
+Freeze or transfer work deliberately.
+
+448
+00:22:24.893 --> 00:22:26.553
+Preserve the evidence needed to determine
+
+449
+00:22:26.553 --> 00:22:28.913
+which actions relied on the revoked condition.
+
+450
+00:22:29.493 --> 00:22:31.273
+Reauthorization should not replay
+
+451
+00:22:31.273 --> 00:22:33.673
+cute actions automatically because the context,
+
+452
+00:22:34.453 --> 00:22:36.653
+target, consequence, or source may have changed.
+
+453
+00:22:37.213 --> 00:22:39.353
+Retirement is more than deleting an account.
+
+454
+00:22:39.853 --> 00:22:42.873
+Stop tasking, resolve open work, revoke access,
+
+455
+00:22:43.233 --> 00:22:45.413
+export required evidence, apply records
+
+456
+00:22:45.413 --> 00:22:48.493
+and hold instructions, close vendor and data obligations,
+
+457
+00:22:48.953 --> 00:22:51.613
+communicate the disposition, and archive the employment
+
+458
+00:22:51.613 --> 00:22:52.053
+decision.
+
+459
+00:22:52.633 --> 00:22:54.713
+A registry entry without active work,
+
+460
+00:22:54.713 --> 00:22:56.753
+resolvable authority and current ownership
+
+461
+00:22:56.753 --> 00:22:59.473
+is an orphaned risk, not a dormant worker.
+
+462
+00:23:00.500 --> 00:23:06.220
+The capacity ledger determines whether the deployment created useful throughput after the full burden is counted.
+
+463
+00:23:06.700 --> 00:23:08.940
+Start with comparable Work Units and a baseline.
+
+464
+00:23:09.500 --> 00:23:15.560
+Quality, time, human effort, backlog, cost, error, review, and consequence.
+
+465
+00:23:16.400 --> 00:23:22.660
+Measure assigned, completed, accepted, rejected, corrected, unresolved, and newly enabled work.
+
+466
+00:23:23.080 --> 00:23:29.360
+Then, subtract supervisor time, subject matter review, correction, assurance, platform operations,
+
+467
+00:23:29.360 --> 00:23:33.140
+policy stewardship, incident response, and sustainment.
+
+468
+00:23:33.460 --> 00:23:39.180
+Track quality, timeliness, cost, control, workforce effect, and risk separately.
+
+469
+00:23:39.440 --> 00:23:41.780
+Do not collapse them into one vanity number.
+
+470
+00:23:42.300 --> 00:23:46.320
+Work that was previously impossible or deferred is newly created throughput.
+
+471
+00:23:46.760 --> 00:23:49.160
+It is not automatically human capacity released.
+
+472
+00:23:49.700 --> 00:23:54.480
+A reviewer clicking accept is not sufficient when the product fails the declared quality standard.
+
+473
+00:23:54.480 --> 00:23:59.100
+And volume that transfers equal or greater burden to validators is not capacity.
+
+474
+00:23:59.740 --> 00:24:08.140
+The useful question is how much accepted work the mixed human agent system can perform at a defined quality, cost, risk, and supervision burden.
+
+475
+00:24:08.700 --> 00:24:12.640
+Scale only when the answer is sustained and the operating boundary remains valid.
+
+476
+00:24:13.700 --> 00:24:17.300
+Agent programs mislead themselves in four recurring ways.
+
+477
+00:24:17.700 --> 00:24:20.640
+They count deployed agents instead of accepted Work Units.
+
+478
+00:24:21.120 --> 00:24:22.920
+They treat tool access as authority.
+
+479
+00:24:23.420 --> 00:24:26.520
+They treat logs as sufficient evidence even when identity,
+
+480
+00:24:26.760 --> 00:24:29.760
+policy, lineage, and disposition cannot be correlated.
+
+481
+00:24:30.260 --> 00:24:32.800
+And they treat reviewer presence as acceptance,
+
+482
+00:24:33.120 --> 00:24:35.460
+even when the review is ceremonial, overloaded,
+
+483
+00:24:35.720 --> 00:24:37.560
+or disconnected from a quality standard.
+
+484
+00:24:38.000 --> 00:24:39.220
+A fifth failure follows.
+
+485
+00:24:39.640 --> 00:24:42.260
+They call the results scale because volume increased,
+
+486
+00:24:42.260 --> 00:24:45.360
+while the hidden burden moved to supervisors, validators,
+
+487
+00:24:45.820 --> 00:24:48.520
+platform teams, records officials, or incident responders.
+
+488
+00:24:49.160 --> 00:24:51.100
+The correction is not another dashboard.
+
+489
+00:24:51.540 --> 00:24:54.800
+It is a traceable relationship among work, authority,
+
+490
+00:24:55.640 --> 00:24:58.560
+action, evidence, acceptance, burden, and disposition.
+
+491
+00:24:59.700 --> 00:25:02.280
+field the employment model in evidence gates.
+
+492
+00:25:02.580 --> 00:25:05.560
+Nomination establishes demand, baseline burden,
+
+493
+00:25:06.020 --> 00:25:09.280
+eligible work, reserve decisions, and the expected benefit.
+
+494
+00:25:09.800 --> 00:25:12.940
+Sandbox work drafts the WEP and authority graph,
+
+495
+00:25:13.480 --> 00:25:15.760
+tests representative and adversarial Work Units,
+
+496
+00:25:16.420 --> 00:25:17.660
+evaluates models and tools,
+
+497
+00:25:18.300 --> 00:25:19.540
+improves policy, evidence,
+
+498
+00:25:20.420 --> 00:25:23.300
+revocation, containment, rollback, and degraded operation.
+
+499
+00:25:23.860 --> 00:25:26.760
+Abounded pilot uses real work with a named supervisor,
+
+500
+00:25:27.280 --> 00:25:29.100
+accepting official, active identity,
+
+501
+00:25:29.100 --> 00:25:32.540
+trust scope, current authorization, and complete evidence.
+
+502
+00:25:33.180 --> 00:25:35.920
+Limited production adds sustainment, incident response,
+
+503
+00:25:36.460 --> 00:25:39.360
+operating state authority, change control, and measured burden.
+
+504
+00:25:39.900 --> 00:25:42.220
+Scale follows sustained accepted work,
+
+505
+00:25:42.820 --> 00:25:45.060
+quality, control, cost, supervision,
+
+506
+00:25:45.560 --> 00:25:47.380
+workforce legitimacy, and portability.
+
+507
+00:25:47.980 --> 00:25:51.260
+Renewal revallidates demand, ownership, authority,
+
+508
+00:25:51.860 --> 00:25:54.100
+models, tools, economics, and risk.
+
+509
+00:25:54.640 --> 00:25:56.780
+Retirement closes the employment relationship.
+
+510
+00:25:56.780 --> 00:26:01.820
+New users, work classes, data, systems, effects, models,
+
+511
+00:26:02.160 --> 00:26:05.360
+tools, or subordinate agents amend the employment decision.
+
+512
+00:26:05.940 --> 00:26:08.160
+Infrastructure can scale faster than legitimacy.
+
+513
+00:26:08.600 --> 00:26:09.860
+Do not confuse the two.
+
+514
+00:26:10.800 --> 00:26:16.400
+Your organization wants an agent to assess the impact of newly issued guidance across the policy corpus,
+
+515
+00:26:16.940 --> 00:26:21.040
+affected systems, responsible organizations, and implementation obligations.
+
+516
+00:26:21.560 --> 00:26:26.520
+The agent may retrieve approved sources, trace apparent requirements, identify conflicts,
+
+517
+00:26:26.920 --> 00:26:31.780
+draft a non-authoritative impact brief, and create internal requests for owner input.
+
+518
+00:26:32.460 --> 00:26:37.180
+Leaders want faster analysis, fewer missed dependencies, and a reusable trace.
+
+519
+00:26:37.620 --> 00:26:39.100
+Build the governed Work Unit.
+
+520
+00:26:39.100 --> 00:26:44.320
+First, define the authoritative source, assigned outcome, and accepting official.
+
+521
+00:26:44.840 --> 00:26:51.240
+Second, separate eligible actions, prohibited effects, exception only work, and reserved human decisions.
+
+522
+00:26:51.660 --> 00:26:58.000
+Third, define identity, data, model, tool, environment, budget, and consequence boundaries.
+
+523
+00:26:58.640 --> 00:27:03.100
+Fourth, specify the evidence and Action Envelopes needed to reconstruct the result.
+
+524
+00:27:03.600 --> 00:27:07.660
+Fifth, distinguish completion from closure and design the correction path.
+
+525
+00:27:07.660 --> 00:27:14.420
+Sixth, define the triggers for escalation, degraded operation, suspension, revocation, and retirement.
+
+526
+00:27:15.200 --> 00:27:19.880
+Finally, state how the capacity ledger will determine whether this deployment earned a larger role.
+
+527
+00:27:20.240 --> 00:27:22.240
+Pause the course and build the specification.
+
+528
+00:27:53.367 --> 00:27:56.147
+A strong specification begins with the Work Unit.
+
+529
+00:27:56.547 --> 00:27:59.167
+The authoritative event is the newly issued guidance,
+
+530
+00:27:59.607 --> 00:28:02.367
+captured with source, version, date, and integrity.
+
+531
+00:28:02.807 --> 00:28:05.527
+The assigned outcome is a version bound impact brief
+
+532
+00:28:05.527 --> 00:28:07.427
+and traceability matrix covering the
+
+533
+00:28:07.427 --> 00:28:11.087
+allow listed policy corpus, named system and organization domains,
+
+534
+00:28:11.627 --> 00:28:14.547
+apparent obligations, conflicts, exclusions,
+
+535
+00:28:14.587 --> 00:28:15.787
+and unresolved questions.
+
+536
+00:28:16.267 --> 00:28:18.127
+The mission owner sponsors the work,
+
+537
+00:28:18.527 --> 00:28:20.827
+a qualified policy lead supervises it,
+
+538
+00:28:20.827 --> 00:28:24.587
+and authorized policy official accepts, rejects, correct,
+
+539
+00:28:24.827 --> 00:28:26.167
+or escalates the analysis.
+
+540
+00:28:26.787 --> 00:28:29.807
+The agent may retrieve approved sources, build citations,
+
+541
+00:28:30.247 --> 00:28:33.687
+identify apparent impacts, draft non-authoritative language,
+
+542
+00:28:34.067 --> 00:28:36.267
+create internal branches and input requests,
+
+543
+00:28:36.667 --> 00:28:38.067
+and assemble the evidence package.
+
+544
+00:28:38.527 --> 00:28:40.787
+It may not interpret or issue policy,
+
+545
+00:28:41.227 --> 00:28:44.307
+publish an official position, wave or rescind an obligation,
+
+546
+00:28:44.867 --> 00:28:48.647
+accept risk, direct compliance, merge an authoritative change,
+
+547
+00:28:48.647 --> 00:28:51.487
+or communicate outside the approved workspace.
+
+548
+00:28:51.947 --> 00:28:54.927
+Privileged corpus expansion, material authority conflict,
+
+549
+00:28:55.527 --> 00:28:58.107
+unresolved source ambiguity, external communication,
+
+550
+00:28:58.487 --> 00:29:01.227
+or a new affected domain is exception only.
+
+551
+00:29:01.627 --> 00:29:04.567
+The runtime uses a distinct non-person identity,
+
+552
+00:29:05.147 --> 00:29:06.547
+approved model and retrieval boundary,
+
+553
+00:29:07.087 --> 00:29:09.847
+allow listed tools and systems, short-lived credentials,
+
+554
+00:29:10.607 --> 00:29:12.047
+declared cost and concurrency budgets,
+
+555
+00:29:12.327 --> 00:29:15.867
+and a consequence profile match to internal reversible analysis.
+
+556
+00:29:15.867 --> 00:29:19.027
+A CP mediates every consequential action
+
+557
+00:29:19.027 --> 00:29:20.287
+through an Action Envelope.
+
+558
+00:29:20.787 --> 00:29:23.847
+CAF binds the source snapshot, retrieval manifest,
+
+559
+00:29:24.707 --> 00:29:25.927
+citations, policy decisions,
+
+560
+00:29:26.287 --> 00:29:29.867
+tool outcomes, versions, exceptions, reviewer actions,
+
+561
+00:29:30.707 --> 00:29:31.847
+corrections, and closure record.
+
+562
+00:29:32.347 --> 00:29:35.007
+Completion means the required analysis package exists
+
+563
+00:29:35.007 --> 00:29:37.007
+and passes declared technical checks.
+
+564
+00:29:37.487 --> 00:29:40.047
+Closure means the accepting official has accepted,
+
+565
+00:29:40.787 --> 00:29:42.707
+rejected, corrected, or escalated the product.
+
+566
+00:29:43.167 --> 00:29:44.807
+A correction creates a new version
+
+567
+00:29:44.807 --> 00:29:47.047
+and an independent check of the actual artifact.
+
+568
+00:29:48.200 --> 00:29:52.100
+Missing authoritative sources, stale policy, identity failure,
+
+569
+00:29:52.500 --> 00:29:54.140
+and unavailable evidence service,
+
+570
+00:29:54.280 --> 00:29:56.420
+or low confidence material analysis,
+
+571
+00:29:56.620 --> 00:29:58.380
+routes the affected work to the supervisor.
+
+572
+00:29:58.920 --> 00:30:01.020
+Loss of a non-essential service may enter
+
+573
+00:30:01.020 --> 00:30:02.640
+a narrow degraded profile.
+
+574
+00:30:03.300 --> 00:30:05.780
+Loss of authority, ownership, required evidence,
+
+575
+00:30:05.940 --> 00:30:08.360
+or policy enforcement suspends tasking.
+
+576
+00:30:08.660 --> 00:30:11.120
+Suspected compromise or unauthorized effect
+
+577
+00:30:11.120 --> 00:30:12.460
+enters incident containment.
+
+578
+00:30:12.880 --> 00:30:15.460
+Revocation reaches credentials, pending actions,
+
+579
+00:30:15.460 --> 00:30:18.900
+open Work Units, cached context, and dependent products.
+
+580
+00:30:19.260 --> 00:30:21.120
+Retirement resolves open work,
+
+581
+00:30:21.440 --> 00:30:23.300
+revoke access, exports evidence,
+
+582
+00:30:23.860 --> 00:30:24.760
+applies records instructions,
+
+583
+00:30:25.060 --> 00:30:26.660
+and archives the employment decision.
+
+584
+00:30:27.120 --> 00:30:30.460
+The capacity ledger compares accepted policy impact Work Units
+
+585
+00:30:30.460 --> 00:30:31.680
+against the human baseline.
+
+586
+00:30:32.120 --> 00:30:35.020
+Then, count supervisor effort, subject matter review,
+
+587
+00:30:35.880 --> 00:30:37.940
+correction, assurance, platform operations,
+
+588
+00:30:38.780 --> 00:30:40.720
+incidents, quality, decision latency,
+
+589
+00:30:40.780 --> 00:30:42.280
+and newly enabled analysis.
+
+590
+00:30:42.780 --> 00:30:44.980
+The deployment earns scale only when accepted
+
+591
+00:30:44.980 --> 00:30:47.060
+throughput and decision support improve
+
+592
+00:30:47.060 --> 00:30:50.000
+without equal or greater burden or invalid control.
+
+593
+00:30:50.280 --> 00:30:53.000
+Do not ask only whether an agent can do the task.
+
+594
+00:30:53.380 --> 00:30:55.800
+Ask whether the institution can assign the work,
+
+595
+00:30:55.940 --> 00:30:57.880
+preserve authority, control the effects,
+
+596
+00:30:58.260 --> 00:31:00.160
+prove what happened, accept the result,
+
+597
+00:31:00.480 --> 00:31:03.180
+and stop the system when the relationship no longer holds.

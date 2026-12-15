@@ -1,0 +1,57 @@
+{
+  "id": "sam-2544ccd75aab47f7872d6f98e1daf84f",
+  "title": "Tinian Airfield Grounds Maintenance",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=2544ccd75aab47f7872d6f98e1daf84f",
+  "opportunity_url": "https://sam.gov/opp/2544ccd75aab47f7872d6f98e1daf84f/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/2544ccd75aab47f7872d6f98e1daf84f/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "2544ccd75aab47f7872d6f98e1daf84f",
+  "notice_type_code": "r",
+  "notice_type": "Sources Sought",
+  "engagement_kinds": [
+    "Sources Sought"
+  ],
+  "solicitation_number": "FA502526Q1002",
+  "agency_path": "DEPT OF DEFENSE.DEPT OF THE AIR FORCE.PACIFIC AIR FORCES.FA5025  356 ECEG PK",
+  "posted_date": "2026-02-28",
+  "response_deadline": "2026-03-05",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Sources Sought"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=2544ccd75aab47f7872d6f98e1daf84f",
+  "detail_text": "Sources Sought Notice – Tinian Airfield Grounds Maintenance All information provided is STRICTLY VOLUNTARY: The purpose of this Sources Sought Notice is to query the market for potential interested, capable, responsible, and qualified small business offerors that can provide/perform the stated requirement. The government is interested in collecting market data/information in accordance with Federal Acquisition Regulation (FAR) Part 10. Description of Service: The Contractor shall provide non-personal services, to include all labor, supervision, management, tools, materials, equipment, facilities, transportation, incidental engineering, and other items and services necessary to ensure that grounds maintenance is performed at Tinian North Field in a manner that will promote the growth of healthy grass, trees, shrubs, and plants and present a clean, neat, and professional appearance. Areas maps and workloads depicting the service described in this PWS are identified in the Appendices. The Contractor shall comply with applicable federal, regional, state, and local laws and commercial standards. The Contractor shall furnish all labor, supervision, management, tools, materials, equipment, facilities, transportation, incidental engineering, and other items necessary to provide the service described in this PWS.",
+  "detail_text_length": 1325,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/44ab1b57e0a4442e8d2bfea903126b48/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/fd554f7e701c47819a02c18369c75768/download"
+  ],
+  "resource_count": 2,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/44ab1b57e0a4442e8d2bfea903126b48/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/1cdb7eb25e15449434888797e4157d95f957ca82c28b07a7cb9155fc4b202fe8.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/1cdb7eb25e15449434888797e4157d95f957ca82c28b07a7cb9155fc4b202fe8.pdf",
+      "file_id": "44ab1b57e0a4442e8d2bfea903126b48",
+      "file_name": "Grounds+MX+PWS+Tinian+North+Field+-+Jan+16+26+-2-.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 632336,
+      "sha256": "1cdb7eb25e15449434888797e4157d95f957ca82c28b07a7cb9155fc4b202fe8"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/fd554f7e701c47819a02c18369c75768/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/58b730a99bec006a24fb1deb58b9865f006e02e517f768513d6210a3add3834a.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/58b730a99bec006a24fb1deb58b9865f006e02e517f768513d6210a3add3834a.pdf",
+      "file_id": "fd554f7e701c47819a02c18369c75768",
+      "file_name": "Sources+Sought+Notice+Ground+Maintenance.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 298690,
+      "sha256": "58b730a99bec006a24fb1deb58b9865f006e02e517f768513d6210a3add3834a"
+    }
+  ],
+  "_mirror_hash": "8befcd77b5626ba5c196492ca93eb074f596f176e74053a2cb8e1ebb55d1d83d",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.480843+00:00"
+}

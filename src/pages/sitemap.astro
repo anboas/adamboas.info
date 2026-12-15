@@ -1,0 +1,240 @@
+---
+import { getCollection } from 'astro:content';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import SurfacePageHeader from '../components/SurfacePageHeader.astro';
+import { withBase } from '../utils/withBase';
+import { getPdfMeta, type PdfMeta } from '../utils/pdfMeta';
+import { RESUME_CLEARANCE } from '../data/resume';
+import { absoluteUrl } from '../config/site';
+
+type WritingItem = {
+	title: string;
+	type: 'paper' | 'memo' | 'note';
+	date: Date | null;
+	pageHref: string;
+	pdfHref: string | null;
+	pdfMetaText: string | null;
+};
+
+function formatPdfMeta(meta: PdfMeta | null) {
+	if (!meta) return null;
+	const bits: string[] = [];
+	if (meta.pages) bits.push(`${meta.pages}p`);
+	if (meta.size) bits.push(meta.size);
+	return bits.length ? bits.join(' • ') : null;
+}
+
+const writing = await Promise.all(
+	(await getCollection('writing'))
+		.filter((w) => w.data.status === 'published')
+		.map(async (w) => {
+			const meta = w.data.pdfPath ? await getPdfMeta(w.data.pdfPath) : null;
+			return {
+				title: w.data.title,
+				type: w.data.type,
+				date: w.data.date ?? null,
+				pageHref: `/writing/${w.id.split('/').pop()}/`,
+				pdfHref: w.data.pdfPath ?? null,
+				pdfMetaText: formatPdfMeta(meta),
+			} satisfies WritingItem;
+		}),
+);
+
+const papers = await Promise.all(
+	(await getCollection('papers'))
+		.filter((p) => p.data.status === 'published')
+		.map(async (p) => {
+			const meta = p.data.pdfPath ? await getPdfMeta(p.data.pdfPath) : null;
+			return {
+				title: p.data.title,
+				type: 'paper' as const,
+				date: p.data.date ?? null,
+				pageHref: `/writing/${p.id}/`,
+				pdfHref: p.data.pdfPath ?? null,
+				pdfMetaText: formatPdfMeta(meta),
+			} satisfies WritingItem;
+		}),
+);
+
+const publishedWriting = [...papers, ...writing].sort(
+	(a, b) => (b.date?.valueOf?.() ?? 0) - (a.date?.valueOf?.() ?? 0),
+);
+
+const resumePdfPath = '/files/adam-boas-resume.pdf';
+const resumePdfMetaText = [formatPdfMeta(await getPdfMeta(resumePdfPath)), `Clearance: ${RESUME_CLEARANCE}`]
+	.filter(Boolean)
+	.join(' • ');
+---
+
+<SiteLayout
+	title="Sitemap | Adam Boas"
+	description="Human-readable sitemap for Adam Boas, writing, tools, profile, and utility endpoints."
+	canonicalHref={absoluteUrl('/sitemap/')}
+	noindex={true}
+>
+	<section class="mt-2 space-y-4">
+		<SurfacePageHeader
+			eyebrow="Index"
+			title="Sitemap"
+			description="The main public surfaces, tools, profile links, and machine-readable endpoints."
+		>
+			<div class="mt-2 grid gap-4 md:grid-cols-2">
+				<div class="border border-slate-800 bg-slate-950/40 p-4">
+					<h2 class="section-title">Public</h2>
+					<ul class="mt-3 space-y-1.5 text-sm text-slate-300">
+						<li><a class="hover:text-slate-100" href={withBase('/')}>Home</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/writing/')}>Writing</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/courses/')}>Courses</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/profile/')}>Profile</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/contact/')}>Contact</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/changes/')}>Changes</a></li>
+					</ul>
+				</div>
+				<div class="border border-slate-800 bg-slate-950/40 p-4">
+					<h2 class="section-title">Tools</h2>
+					<ul class="mt-3 space-y-1.5 text-sm text-slate-300">
+						<li>
+							<a class="hover:text-slate-100" href={withBase('/tools/defense-budget-intelligence/')}
+								>Defense Budget Intelligence</a
+							>
+						</li>
+						<li>
+							<a class="hover:text-slate-100" href="https://policy-intelligence-full.pages.dev/">Policy Intelligence</a>
+						</li>
+						<li>
+							<a class="hover:text-slate-100" href="https://opportunity-intelligence-full.pages.dev/"
+								>Opportunity Intelligence</a
+							>
+						</li>
+						<li><a class="hover:text-slate-100" href={withBase('/opportunities/')}>Opportunities</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/events/')}>Events</a></li>
+					</ul>
+				</div>
+				<div class="border border-slate-800 bg-slate-950/40 p-4">
+					<h2 class="section-title">Profile</h2>
+					<ul class="mt-3 space-y-1.5 text-sm text-slate-300">
+						<li><a class="hover:text-slate-100" href={withBase('/speaking/')}>Speaking</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/experience/')}>Experience</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/education/')}>Education</a></li>
+						<li>
+							<a class="font-semibold text-stone-100 hover:text-stone-50" href={withBase(resumePdfPath)}
+								>Adam Boas Resume (PDF)</a
+							>
+							{resumePdfMetaText && <span class="ml-2 text-xs text-slate-400">{resumePdfMetaText}</span>}
+						</li>
+					</ul>
+				</div>
+				<div class="border border-slate-800 bg-slate-950/40 p-4">
+					<h2 class="section-title">Machine / Utility</h2>
+					<ul class="mt-3 space-y-1.5 text-sm text-slate-300">
+						<li><a class="hover:text-slate-100" href={withBase('/sitemap-index.xml')}>XML sitemap</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/rss.xml')}>RSS</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/for-agents/')}>For Agents</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/llms.txt')}>llms.txt</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/llms-full.txt')}>llms-full.txt</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/agents.json')}>agents.json</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/changes.json')}>changes.json</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/changes.jsonl')}>changes.jsonl</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/writing/manifest.json')}>writing/manifest.json</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/courses/manifest.json')}>courses/manifest.json</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/courses/agent.json')}>courses/agent.json</a></li>
+						<li>
+							<a class="hover:text-slate-100" href={withBase('/schemas/course-manifest.schema.json')}
+								>course manifest schema</a
+							>
+						</li>
+						<li>
+							<a class="hover:text-slate-100" href={withBase('/schemas/course-transcript.schema.json')}
+								>course transcript schema</a
+							>
+						</li>
+						<li><a class="hover:text-slate-100" href={withBase('/integrity.json')}>integrity.json</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/agent-priority.json')}>agent-priority.json</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/status/')}>Status</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/events/sources/')}>Event Sources</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/license/')}>License</a></li>
+						<li><a class="hover:text-slate-100" href={withBase('/content-license/')}>Content License</a></li>
+					</ul>
+				</div>
+			</div>
+		</SurfacePageHeader>
+
+		<div class="card control-shell p-4 sm:p-5 md:p-6">
+			<div class="flex flex-wrap items-end justify-between gap-3">
+				<h2 class="section-title">Published Writing</h2>
+				<p class="text-xs text-slate-400">{publishedWriting.length} items</p>
+			</div>
+
+			<ul class="mt-4 space-y-2">
+				{
+					publishedWriting.map((item) => (
+						<li class="border border-slate-800 bg-slate-950/40 p-3 sm:p-4">
+							<div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+								<div class="min-w-0">
+									<p class="sitemap-item-title text-sm font-bold text-slate-100">{item.title}</p>
+									<div class="mt-1 flex flex-wrap items-center gap-2 text-xs tracking-wide">
+										<span
+											class:list={[
+												'writing-type-pill',
+												`writing-type-${item.type}`,
+												'rounded-full',
+												'border',
+												'px-2',
+												'py-0.5',
+												'text-[10px]',
+												'uppercase',
+												'tracking-wide',
+											]}
+										>
+											{item.type}
+										</span>
+										{item.date && <span class="type-date">{item.date.toISOString().slice(0, 10)}</span>}
+									</div>
+								</div>
+								<div class="flex shrink-0 flex-wrap items-center gap-3 text-sm">
+									<a class="font-semibold text-stone-100 hover:text-stone-50" href={withBase(item.pageHref)}>
+										Page →
+									</a>
+									{item.pdfHref && (
+										<a class="font-semibold text-stone-100 hover:text-stone-50" href={withBase(item.pdfHref)}>
+											PDF ↗
+										</a>
+									)}
+									{item.pdfHref && item.pdfMetaText && (
+										<span class="pdf-meta text-xs text-slate-400">{item.pdfMetaText}</span>
+									)}
+								</div>
+							</div>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+</SiteLayout>
+
+<style>
+	.section-title {
+		font-size: 1rem;
+		font-weight: 700;
+		line-height: 1.2;
+		color: rgb(248, 250, 252);
+		border-left: 3px solid rgba(0, 196, 196, 0.55);
+		padding-left: 0.65rem;
+	}
+
+	.sitemap-item-title {
+		overflow-wrap: anywhere;
+		word-break: break-word;
+	}
+
+	.pdf-meta {
+		white-space: nowrap;
+	}
+
+	.type-date {
+		color: rgb(148 163 184);
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+	}
+</style>

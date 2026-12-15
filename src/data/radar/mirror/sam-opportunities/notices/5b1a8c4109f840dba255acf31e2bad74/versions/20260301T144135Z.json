@@ -1,0 +1,57 @@
+{
+  "id": "sam-5b1a8c4109f840dba255acf31e2bad74",
+  "title": "Financial Management Oversight (FMO) program",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=5b1a8c4109f840dba255acf31e2bad74",
+  "opportunity_url": "https://sam.gov/opp/5b1a8c4109f840dba255acf31e2bad74/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/5b1a8c4109f840dba255acf31e2bad74/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "5b1a8c4109f840dba255acf31e2bad74",
+  "notice_type_code": "r",
+  "notice_type": "Sources Sought",
+  "engagement_kinds": [
+    "Sources Sought"
+  ],
+  "solicitation_number": "FMO2026",
+  "agency_path": "TRANSPORTATION, DEPARTMENT OF.FEDERAL TRANSIT ADMINISTRATION.693195 OFFICE OF ACQUISITION MGT",
+  "posted_date": "2026-02-27",
+  "response_deadline": "2026-03-13",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Sources Sought"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=5b1a8c4109f840dba255acf31e2bad74",
+  "detail_text": "The United States (U.S.) Department of Transportation, Federal Transit Administration (FTA) is seeking vendors to assist with financial management oversight reviews (FMOs) concerning recipients of various sizes as further described in the attached Statement of Work (SOW). FMO services ensure that FTA can continue to discharge its financial management oversight responsibilities. This effort facilitates FTA compliance with Congressional direction to conduct independent financial assessments. FTA is charged with assisting the recipient community in meeting a high level of financial capacity needed to implement new start projects. Further, FTA requires assurances that grantees have sound financial management systems and adequate internal controls to manage the Federal funds.",
+  "detail_text_length": 781,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/1616ee78df8a4905be64f67b73c89b93/download",
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/69af18ae35c24216a18d9107bdf5a1be/download"
+  ],
+  "resource_count": 2,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/1616ee78df8a4905be64f67b73c89b93/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/c29af0e43aa1f88b3bd193d8a3313e90cb7139f07a0bd2ea485b62c5e0980bbf.docx",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/c29af0e43aa1f88b3bd193d8a3313e90cb7139f07a0bd2ea485b62c5e0980bbf.docx",
+      "file_id": "1616ee78df8a4905be64f67b73c89b93",
+      "file_name": "FMO+SOW+Recompete+-+FINAL+Draft.docx",
+      "content_type": "application/octet-stream",
+      "size_bytes": 92251,
+      "sha256": "c29af0e43aa1f88b3bd193d8a3313e90cb7139f07a0bd2ea485b62c5e0980bbf"
+    },
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/69af18ae35c24216a18d9107bdf5a1be/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/91bca6f378c9938ca5244034636510ba2649b74160e74021e8daac822e9cb306.docx",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/91bca6f378c9938ca5244034636510ba2649b74160e74021e8daac822e9cb306.docx",
+      "file_id": "69af18ae35c24216a18d9107bdf5a1be",
+      "file_name": "Contract+Opportunities+-+RFI.+Sources+Sought+-+FMO.docx",
+      "content_type": "application/octet-stream",
+      "size_bytes": 16170,
+      "sha256": "91bca6f378c9938ca5244034636510ba2649b74160e74021e8daac822e9cb306"
+    }
+  ],
+  "_mirror_hash": "3bed12c9c8c8cc58e70dd10dcc928c490c76f77088b33a574d45334d49709e16",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.571740+00:00"
+}

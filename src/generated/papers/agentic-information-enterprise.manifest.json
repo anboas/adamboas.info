@@ -1,0 +1,18 @@
+{
+  "artifacts": {
+    "html": {
+      "path": "build/agentic-information-enterprise/paper.html",
+      "sha256": "a68602ef11b2396fe799cc78f686ef76d9a660591f95b9dfddc49d65c95a640d"
+    },
+    "pdf": {
+      "path": "build/agentic-information-enterprise/paper.pdf",
+      "sha256": "57452c3ecf08a6e7e632dd29cba1a798a4a06a41087a0ca17a7992ecdd42dd25"
+    }
+  },
+  "kind": "paper",
+  "slug": "agentic-information-enterprise",
+  "source": {
+    "repo": "anboas/Whitepaper",
+    "sha": "ba7af89733162c9235f0fa07bc52641e679ea3af"
+  }
+}

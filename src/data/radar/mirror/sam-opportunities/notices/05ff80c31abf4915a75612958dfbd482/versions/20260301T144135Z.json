@@ -1,0 +1,46 @@
+{
+  "id": "sam-05ff80c31abf4915a75612958dfbd482",
+  "title": "VA OIG Callyo Software and Peripherals",
+  "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=05ff80c31abf4915a75612958dfbd482",
+  "opportunity_url": "https://sam.gov/opp/05ff80c31abf4915a75612958dfbd482/view",
+  "ui_link": "https://sam.gov/workspace/contract/opp/05ff80c31abf4915a75612958dfbd482/view",
+  "source": "SAM.gov Get Opportunities Public API",
+  "notice_id": "05ff80c31abf4915a75612958dfbd482",
+  "notice_type_code": "s",
+  "notice_type": "Special Notice",
+  "engagement_kinds": [
+    "Special Notice"
+  ],
+  "solicitation_number": null,
+  "agency_path": "VETERANS AFFAIRS, DEPARTMENT OF.VETERANS AFFAIRS, DEPARTMENT OF.OFFICE OF INSPECTOR GENERAL OIG (36C10M)",
+  "posted_date": "2026-02-27",
+  "response_deadline": "2026-02-28",
+  "place_of_performance": null,
+  "relevance_score": 2,
+  "relevance_reasons": [
+    "Signal notice type: Special Notice"
+  ],
+  "navy_related": false,
+  "detail_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=05ff80c31abf4915a75612958dfbd482",
+  "detail_text": "The Department of Veterans Affairs, Office of Inspector General (VA OIG) intends to award a sole source contract, in accordance with 10 U.S.C. 3204, 41 U.S.C. 3304 and FAR 6.103-1(b), One Responsible Source. This contract is negotiated with and awarded to: Callyo 2009 Corp 402 N Division St Carson City, NV 89703 The scope of work is for renewal of Callyo software and peripherals. The contract is Firm Fixed Price with a Base Period of Performance of twelve (12) months, followed by four (4) Option Periods of twelve (12) months each. The NAICS code is 541519. The size standard is $34 million to 150 employees. The PSC is DA10. In accordance with FAR 6.301, the Sole Source Justification is attached to this notice.",
+  "detail_text_length": 718,
+  "resource_links": [
+    "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/15f8aa3b47db4198a5c7d7f1f929c68b/download"
+  ],
+  "resource_count": 1,
+  "resource_items": [
+    {
+      "source_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/15f8aa3b47db4198a5c7d7f1f929c68b/download",
+      "mirror_download_url": "https://raw.githubusercontent.com/anboas/adamboas.info/main/src/data/radar/mirror/sam-opportunities/resources/blobs/48ff66b888aeacd4ae0219fe2a58c9ba14777dc60bd7e7d8eb7b388b2dee6eab.pdf",
+      "mirror_blob_path": "src/data/radar/mirror/sam-opportunities/resources/blobs/48ff66b888aeacd4ae0219fe2a58c9ba14777dc60bd7e7d8eb7b388b2dee6eab.pdf",
+      "file_id": "15f8aa3b47db4198a5c7d7f1f929c68b",
+      "file_name": "Callyo-Justification+Redacted.pdf",
+      "content_type": "application/octet-stream",
+      "size_bytes": 232372,
+      "sha256": "48ff66b888aeacd4ae0219fe2a58c9ba14777dc60bd7e7d8eb7b388b2dee6eab"
+    }
+  ],
+  "_mirror_hash": "a2d93f8d9ac413367d16831c547dc32ebfcab2695e341db1dea65460f9da11f6",
+  "_mirror_run_id": "20260301T144135Z",
+  "_mirror_recorded_at": "2026-03-01T14:49:01.423637+00:00"
+}
