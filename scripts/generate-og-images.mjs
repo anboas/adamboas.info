@@ -288,6 +288,7 @@ function svgTemplate({
 	subtitleLineGap = Math.round(32 * 1.2),
 	subtitleMaxWidthPx = 980,
 	subtitleMaxLines = 1,
+	motif,
 }) {
 	const titleLines = wrapTextByWidth(title, {
 		fontSize: titleSize,
@@ -311,6 +312,34 @@ function svgTemplate({
 	const subtitleY = Math.min(subtitleStartY, 528);
 	const subtitleBlockHeight = (subtitleLines.length - 1) * subtitleLineGap;
 	const ruleY = Math.min(subtitleY + subtitleBlockHeight + Math.round(subtitleSize * 1.9), 586);
+	const backgroundFill = motif === 'ame' ? '#07111f' : 'url(#bg)';
+	const motifSvg =
+		motif === 'ame'
+			? `
+  <g transform="translate(710 112)">
+    <rect x="0" y="0" width="390" height="58" rx="13" fill="#2f214c" stroke="#8d70c7" stroke-width="2"/>
+    <text x="22" y="25" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="1.4" fill="#c9b8e7">AGENTIC INFORMATION ENTERPRISE</text>
+    <text x="22" y="47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#f7f4fb">Ownership · assignment · acceptance</text>
+    <rect x="0" y="92" width="390" height="330" rx="20" fill="#0b1626" stroke="#f2bd5f" stroke-width="2.5" stroke-dasharray="10 8"/>
+    <rect x="18" y="76" width="176" height="32" rx="16" fill="#30250f" stroke="#f2bd5f"/>
+    <text x="34" y="97" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1.2" fill="#f4c86f">AUTHORITY TO ITERATE</text>
+    <path d="M112 180H278V260H112V180Z" fill="none" stroke="#62b8ee" stroke-width="3"/>
+    <path d="M112 260V332H278V260" fill="none" stroke="#55d5ad" stroke-width="3"/>
+    <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" text-anchor="middle">
+      <circle cx="112" cy="180" r="28" fill="#113353" stroke="#62b8ee" stroke-width="2"/><text x="112" y="186" fill="#f7f9fc">1</text>
+      <circle cx="278" cy="180" r="28" fill="#113353" stroke="#62b8ee" stroke-width="2"/><text x="278" y="186" fill="#f7f9fc">2</text>
+      <circle cx="278" cy="260" r="28" fill="#113353" stroke="#62b8ee" stroke-width="2"/><text x="278" y="266" fill="#f7f9fc">3</text>
+      <circle cx="278" cy="332" r="28" fill="#11443f" stroke="#55d5ad" stroke-width="2"/><text x="278" y="338" fill="#f7f9fc">4</text>
+      <circle cx="112" cy="332" r="28" fill="#11443f" stroke="#55d5ad" stroke-width="2"/><text x="112" y="338" fill="#f7f9fc">5</text>
+    </g>
+    <text x="195" y="228" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#f7f9fc">MISSION</text>
+    <text x="195" y="250" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#f7f9fc">CAPABILITY</text>
+    <rect x="18" y="374" width="168" height="28" rx="8" fill="#17263a" stroke="#6686a8"/>
+    <text x="102" y="393" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1" fill="#d5e1ed">ACP · EXECUTION</text>
+    <rect x="204" y="374" width="168" height="28" rx="8" fill="#123b38" stroke="#55d5ad"/>
+    <text x="288" y="393" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1" fill="#d9f4ec">CAF · EVIDENCE</text>
+  </g>`
+			: '';
 
 	return `<?xml version="1.0" encoding="UTF-8"?>
 <svg width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${escapeXml(title)}">
@@ -320,9 +349,10 @@ function svgTemplate({
       <stop offset="100%" stop-color="#0b1220"/>
     </linearGradient>
   </defs>
-  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect width="100%" height="100%" fill="${backgroundFill}"/>
   <rect x="0" y="0" width="14" height="630" fill="${accent}"/>
   <rect x="48" y="48" width="1104" height="534" fill="none" stroke="rgba(148,163,184,0.18)" stroke-width="2"/>
+  ${motifSvg}
   <text x="90" y="130" font-family="Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#e2e8f0">${escapeXml(kicker)}</text>
   <text x="90" y="${titleY}" font-family="Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="${titleSize}" font-weight="800" fill="#f8fafc">${titleSpans}</text>
   <text x="90" y="${subtitleY}" font-family="Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="${subtitleSize}" font-weight="500" fill="#cbd5e1">${subtitleSpans}</text>
@@ -413,22 +443,26 @@ async function collectWritingCards() {
 		const title = fm.title || slug;
 		const date = toIsoDate(fm.date);
 		const subtitle = fm.description || `PAPER${date ? ` · ${date}` : ''}`;
+		const isAutonomousMissionEngineering = slug === 'autonomous-mission-engineering';
 
 		collected.push({
 			file: `writing/${slug}.png`,
+			motif: isAutonomousMissionEngineering ? 'ame' : undefined,
 			accent: accentByType.paper,
-			title,
-			subtitle,
+			title: isAutonomousMissionEngineering ? 'Autonomous Mission Engineering' : title,
+			subtitle: isAutonomousMissionEngineering
+				? 'Intent + feedback → supported capability'
+				: subtitle,
 			kicker: `${BRAND_KICKER} · PAPER${date ? ` · ${date}` : ''}`,
-			titleSize: 52,
-			titleY: 252,
-			titleLineGap: 58,
-			maxTitleWidthPx: 960,
-			maxTitleLines: 4,
+			titleSize: isAutonomousMissionEngineering ? 58 : 52,
+			titleY: isAutonomousMissionEngineering ? 246 : 252,
+			titleLineGap: isAutonomousMissionEngineering ? 64 : 58,
+			maxTitleWidthPx: isAutonomousMissionEngineering ? 560 : 960,
+			maxTitleLines: isAutonomousMissionEngineering ? 3 : 4,
 			subtitleSize: 24,
 			subtitleLineGap: 29,
-			subtitleMaxWidthPx: 1020,
-			subtitleMaxLines: 3,
+			subtitleMaxWidthPx: isAutonomousMissionEngineering ? 560 : 1020,
+			subtitleMaxLines: isAutonomousMissionEngineering ? 2 : 3,
 		});
 	}
 
