@@ -1,18 +1,18 @@
 {
-  "artifacts": {
-    "html": {
-      "path": "build/autonomous-mission-engineering/paper.html",
-      "sha256": "c9974db57c441041531e1e609368c26da3855d2fd25af2e528d4ad11582b900d"
-    },
-    "pdf": {
-      "path": "build/autonomous-mission-engineering/paper.pdf",
-      "sha256": "d02f827239c807b06abf792244a6d4963d52b287db21135bd6879ebc24f6d4f1"
-    }
-  },
-  "kind": "paper",
-  "slug": "autonomous-mission-engineering",
-  "source": {
-    "repo": "anboas/Whitepaper",
-    "sha": "fb81885187846678f09042aff1faf9fe35aa7323"
-  }
+	"artifacts": {
+		"html": {
+			"path": "build/autonomous-mission-engineering/paper.html",
+			"sha256": "c9974db57c441041531e1e609368c26da3855d2fd25af2e528d4ad11582b900d"
+		},
+		"pdf": {
+			"path": "build/autonomous-mission-engineering/paper.pdf",
+			"sha256": "a545589bb86b46dca376cdb3a948703d5648589c325baf0585acd9a6f73bad56"
+		}
+	},
+	"kind": "paper",
+	"slug": "autonomous-mission-engineering",
+	"source": {
+		"repo": "anboas/Whitepaper",
+		"sha": "d9cfe53e3df1be6b475809286b46423b26756639"
+	}
 }
