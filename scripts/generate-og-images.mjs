@@ -323,14 +323,17 @@ function svgTemplate({
     <rect x="0" y="92" width="390" height="330" rx="20" fill="#0b1626" stroke="#f2bd5f" stroke-width="2.5" stroke-dasharray="10 8"/>
     <rect x="18" y="76" width="176" height="32" rx="16" fill="#30250f" stroke="#f2bd5f"/>
     <text x="34" y="97" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1.2" fill="#f4c86f">AUTHORITY TO ITERATE</text>
-    <path d="M112 180H278V260H112V180Z" fill="none" stroke="#62b8ee" stroke-width="3"/>
-    <path d="M112 260V332H278V260" fill="none" stroke="#55d5ad" stroke-width="3"/>
+    <path d="M138 180H245" fill="none" stroke="#62b8ee" stroke-width="3" stroke-linecap="round" marker-end="url(#ame-blue-arrow)"/>
+    <path d="M278 206V227" fill="none" stroke="#62b8ee" stroke-width="3" stroke-linecap="round" marker-end="url(#ame-blue-arrow)"/>
+    <path d="M278 286V299" fill="none" stroke="#55d5ad" stroke-width="3" stroke-linecap="round" marker-end="url(#ame-green-arrow)"/>
+    <path d="M252 332H145" fill="none" stroke="#55d5ad" stroke-width="3" stroke-linecap="round" marker-end="url(#ame-green-arrow)"/>
+    <path d="M112 306V213" fill="none" stroke="#55d5ad" stroke-width="3" stroke-linecap="round" marker-end="url(#ame-green-arrow)"/>
     <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" text-anchor="middle">
-      <circle cx="112" cy="180" r="28" fill="#113353" stroke="#62b8ee" stroke-width="2"/><text x="112" y="186" fill="#f7f9fc">1</text>
-      <circle cx="278" cy="180" r="28" fill="#113353" stroke="#62b8ee" stroke-width="2"/><text x="278" y="186" fill="#f7f9fc">2</text>
-      <circle cx="278" cy="260" r="28" fill="#113353" stroke="#62b8ee" stroke-width="2"/><text x="278" y="266" fill="#f7f9fc">3</text>
-      <circle cx="278" cy="332" r="28" fill="#11443f" stroke="#55d5ad" stroke-width="2"/><text x="278" y="338" fill="#f7f9fc">4</text>
-      <circle cx="112" cy="332" r="28" fill="#11443f" stroke="#55d5ad" stroke-width="2"/><text x="112" y="338" fill="#f7f9fc">5</text>
+      <circle cx="112" cy="180" r="26" fill="#113353" stroke="#62b8ee" stroke-width="2"/><text x="112" y="186" fill="#f7f9fc">1</text>
+      <circle cx="278" cy="180" r="26" fill="#113353" stroke="#62b8ee" stroke-width="2"/><text x="278" y="186" fill="#f7f9fc">2</text>
+      <circle cx="278" cy="260" r="26" fill="#113353" stroke="#62b8ee" stroke-width="2"/><text x="278" y="266" fill="#f7f9fc">3</text>
+      <circle cx="278" cy="332" r="26" fill="#11443f" stroke="#55d5ad" stroke-width="2"/><text x="278" y="338" fill="#f7f9fc">4</text>
+      <circle cx="112" cy="332" r="26" fill="#11443f" stroke="#55d5ad" stroke-width="2"/><text x="112" y="338" fill="#f7f9fc">5</text>
     </g>
     <text x="195" y="228" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#f7f9fc">MISSION</text>
     <text x="195" y="250" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#f7f9fc">CAPABILITY</text>
@@ -348,6 +351,12 @@ function svgTemplate({
       <stop offset="0%" stop-color="#020617"/>
       <stop offset="100%" stop-color="#0b1220"/>
     </linearGradient>
+    <marker id="ame-blue-arrow" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M1 1L11 6L1 11L4 6Z" fill="#62b8ee"/>
+    </marker>
+    <marker id="ame-green-arrow" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M1 1L11 6L1 11L4 6Z" fill="#55d5ad"/>
+    </marker>
   </defs>
   <rect width="100%" height="100%" fill="${backgroundFill}"/>
   <rect x="0" y="0" width="14" height="630" fill="${accent}"/>
@@ -450,9 +459,7 @@ async function collectWritingCards() {
 			motif: isAutonomousMissionEngineering ? 'ame' : undefined,
 			accent: accentByType.paper,
 			title: isAutonomousMissionEngineering ? 'Autonomous Mission Engineering' : title,
-			subtitle: isAutonomousMissionEngineering
-				? 'Intent + feedback → supported capability'
-				: subtitle,
+			subtitle: isAutonomousMissionEngineering ? 'Intent + feedback → supported capability' : subtitle,
 			kicker: `${BRAND_KICKER} · PAPER${date ? ` · ${date}` : ''}`,
 			titleSize: isAutonomousMissionEngineering ? 58 : 52,
 			titleY: isAutonomousMissionEngineering ? 246 : 252,
