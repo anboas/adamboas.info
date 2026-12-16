@@ -441,28 +441,78 @@ article[data-paper-style="dossier"] .paper-content tr:nth-child(even) td {
   @apply bg-slate-950/20;
 }
 
-/* Code blocks: make them feel like a terminal pane */
+/* Code blocks: a readable browser-only shell around the canonical paper markup. */
+article[data-paper-style="dossier"] .paper-content .code-block-shell {
+	@apply my-6 overflow-hidden border border-slate-700;
+	max-width: 100%;
+	background-color: rgb(2, 6, 23);
+	box-shadow: 0 16px 34px rgba(2, 6, 23, 0.28);
+}
+
+.paper-content .code-block-header {
+	display: flex;
+	min-height: 2.75rem;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.75rem;
+	padding: 0.45rem 0.55rem 0.45rem 0.9rem;
+	border-bottom: 1px solid rgba(51, 65, 85, 0.9);
+	background-color: rgb(15, 23, 42);
+}
+
+.paper-content .code-language {
+	min-width: 0;
+	overflow: hidden;
+	color: rgba(203, 213, 225, 0.92);
+	font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+	font-size: 0.7rem;
+	font-weight: 700;
+	letter-spacing: 0.11em;
+	text-overflow: ellipsis;
+	text-transform: uppercase;
+	white-space: nowrap;
+}
+
 article[data-paper-style="dossier"] .paper-content pre {
-  /* tighter vertical rhythm for long technical blocks (opaque; no grid) */
-  @apply my-4 overflow-x-auto rounded-none border border-slate-800 p-3;
-  background-color: rgba(2, 6, 23, 0.92);
+	@apply my-4 overflow-auto rounded-none border border-slate-800 p-4;
+	max-width: 100%;
+	background-color: rgb(2, 6, 23);
+}
+
+article[data-paper-style="dossier"] .paper-content .code-block-shell pre {
+	margin: 0;
+	border: 0;
+	padding: 1rem 1rem 1.1rem;
+	box-shadow: none;
 }
 
 /* Code tools (copy / wrap) */
-.paper-content pre .code-tools {
-  position: absolute;
-  top: 0.5rem;
-  right: 0.5rem;
+.paper-content .code-tools {
   display: flex;
-  gap: 0.5rem;
-  z-index: 2;
+	flex: 0 0 auto;
+	gap: 0.35rem;
 }
-.paper-content pre .code-tool {
+.paper-content .code-tool {
+	min-height: 2rem;
   border: 1px solid rgba(51, 65, 85, 0.9);
-  background: rgba(2, 6, 23, 0.55);
+	background: rgb(2, 6, 23);
   color: rgba(226, 232, 240, 0.9);
-  font-size: 12px;
-  padding: 0.25rem 0.5rem;
+	font-size: 0.75rem;
+	font-weight: 650;
+	line-height: 1;
+	padding: 0.4rem 0.65rem;
+	transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease;
+}
+.paper-content .code-tool:hover,
+.paper-content .code-tool[aria-pressed="true"] {
+	border-color: rgba(var(--writing-accent-rgb), 0.75);
+	background-color: rgba(var(--writing-accent-rgb), 0.14);
+	color: rgb(240, 253, 250);
+}
+.paper-content .code-tool:focus-visible,
+.paper-content .code-block-shell pre:focus-visible {
+	outline: 2px solid rgba(var(--writing-accent-2-rgb), 0.9);
+	outline-offset: -2px;
 }
 .paper-content pre.code-wrap code .code-line,
 .paper-content pre.code-wrap code {
@@ -472,9 +522,13 @@ article[data-paper-style="dossier"] .paper-content pre {
 }
 
 article[data-paper-style="dossier"] .paper-content pre code {
-  @apply text-sm text-slate-100;
+	@apply text-slate-100;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+	font-size: clamp(0.78rem, 0.75rem + 0.12vw, 0.9rem);
+	line-height: 1.55;
   letter-spacing: 0.01em;
+	font-variant-ligatures: none;
+	tab-size: 2;
 }
 
 /* Pandoc-highlighted code blocks (code spans with classes like kw, fu, st, co) */
@@ -509,14 +563,14 @@ article[data-paper-style="dossier"] .paper-content pre code {
      Each line is wrapped in .code-line (white-space: pre), so we can safely
      collapse whitespace at the code container level to avoid double-spaced lines. */
   white-space: normal;
-  line-height: 1.1;
+	line-height: 1.55;
 }
 .paper-content pre.codeblock code .code-line {
   display: block;
   padding-left: 3.25rem;
   position: relative;
   white-space: pre;
-  line-height: 1.1;
+	line-height: 1.55;
   margin: 0;
 }
 
@@ -538,8 +592,72 @@ article[data-paper-style="dossier"] .paper-content pre code {
   width: 2.75rem;
   text-align: right;
   padding-right: 0.75rem;
-  color: rgba(148, 163, 184, 0.65);
+	border-right: 1px solid rgba(51, 65, 85, 0.75);
+	color: rgba(148, 163, 184, 0.72);
   user-select: none;
+}
+
+/* Pandoc-highlighted blocks expose one direct child span per source line. */
+.paper-content pre.sourceCode > code.sourceCode {
+	display: block;
+	counter-reset: codeline;
+	white-space: normal;
+}
+.paper-content pre.sourceCode > code.sourceCode > span[id] {
+	display: block;
+	min-height: 1.55em;
+	padding-left: 3.25rem;
+	position: relative;
+	line-height: 1.55;
+	white-space: pre;
+}
+.paper-content pre.sourceCode.code-wrap > code.sourceCode > span[id] {
+	overflow-wrap: anywhere;
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+.paper-content pre.sourceCode > code.sourceCode > span[id]::before {
+	counter-increment: codeline;
+	content: counter(codeline);
+	position: absolute;
+	left: 0;
+	width: 2.75rem;
+	padding-right: 0.75rem;
+	border-right: 1px solid rgba(51, 65, 85, 0.75);
+	color: rgba(148, 163, 184, 0.72);
+	text-align: right;
+	user-select: none;
+}
+
+@media (max-width: 639.98px) {
+	.paper-content .code-block-header {
+		align-items: stretch;
+		padding-left: 0.75rem;
+	}
+	.paper-content .code-language {
+		align-self: center;
+		font-size: 0.65rem;
+	}
+	.paper-content .code-tool {
+		min-height: 2.25rem;
+		padding-inline: 0.6rem;
+	}
+	article[data-paper-style="dossier"] .paper-content .code-block-shell pre {
+		padding: 0.85rem 0.75rem 1rem;
+	}
+}
+
+@media print {
+	.paper-content .code-block-shell {
+		border: 0;
+		box-shadow: none;
+	}
+	.paper-content .code-block-header {
+		display: none;
+	}
+	article[data-paper-style="dossier"] .paper-content .code-block-shell pre {
+		border: 1px solid #94a3b8;
+	}
 }
 
 /* Inline code */

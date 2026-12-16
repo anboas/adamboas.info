@@ -10,6 +10,7 @@ const paths = [
 	'/writing/acp-ra/',
 	'/writing/caf-ra/',
 	'/writing/agentic-information-enterprise/',
+	'/writing/code-as-policy/',
 	'/courses/',
 	'/courses/proposals-101/',
 	'/courses/governed-agentic-systems-101/',

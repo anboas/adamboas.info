@@ -4,6 +4,59 @@ import { getWritingAudioTracks } from '../src/utils/writingAudio';
 const BASE = process.env.SITE_BASE ?? 'https://www.adamboas.com';
 
 test.describe('writing controls regression', () => {
+	test('paper code blocks use a readable web shell without page overflow', async ({ page }) => {
+		await page.setViewportSize({ width: 390, height: 844 });
+		await page.goto(`${BASE}/writing/code-as-policy/`, { waitUntil: 'networkidle' });
+
+		const blocks = page.locator('.paper-content .code-block-shell');
+		await expect(blocks.first()).toBeVisible();
+		expect(await blocks.count()).toBeGreaterThan(5);
+
+		const yamlBlock = blocks.filter({ has: page.locator('.code-language', { hasText: 'YAML' }) }).first();
+		await expect(yamlBlock).toBeVisible();
+		await expect(yamlBlock.locator('.code-block-header')).toBeVisible();
+		await expect(yamlBlock.locator('[data-code-action="wrap"]')).toHaveAttribute('aria-pressed', 'true');
+		await expect(yamlBlock.locator('[data-code-action="wrap"]')).toHaveText('Unwrap');
+		await expect(yamlBlock.locator('[data-code-action="copy"]')).toHaveAttribute('aria-label', /Copy YAML code/);
+
+		const geometry = await yamlBlock.evaluate((shell) => {
+			const header = shell.querySelector('.code-block-header')?.getBoundingClientRect();
+			const pre = shell.querySelector('pre')?.getBoundingClientRect();
+			const code = shell.querySelector('code');
+			const firstLine = shell.querySelector('code > span[id]');
+			const secondLine = firstLine?.nextElementSibling;
+			const firstLineBox = firstLine?.getBoundingClientRect();
+			const secondLineBox = secondLine?.getBoundingClientRect();
+			return {
+				headerBottom: header?.bottom ?? 0,
+				preTop: pre?.top ?? 0,
+				lineHeight: Number.parseFloat(code ? getComputedStyle(code).lineHeight : '0'),
+				lineNumber: firstLine ? getComputedStyle(firstLine, '::before').content : '',
+				interLineStep: firstLineBox && secondLineBox ? secondLineBox.top - firstLineBox.top : 0,
+			};
+		});
+		expect(geometry.headerBottom).toBeLessThanOrEqual(geometry.preTop + 1);
+		expect(geometry.lineHeight).toBeGreaterThanOrEqual(19);
+		expect(geometry.lineNumber).toBe('counter(codeline)');
+		expect(geometry.interLineStep).toBeLessThanOrEqual(geometry.lineHeight * 1.2);
+
+		await page.context().grantPermissions(['clipboard-read', 'clipboard-write']);
+		const expectedCode = await yamlBlock.locator('code').innerText();
+		await yamlBlock.locator('[data-code-action="copy"]').click();
+		await expect(yamlBlock.locator('[data-code-action="copy"]')).toHaveText('Copied');
+		expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(expectedCode);
+
+		await yamlBlock.locator('[data-code-action="wrap"]').click();
+		await expect(yamlBlock.locator('pre')).not.toHaveClass(/code-wrap/);
+		await expect(yamlBlock.locator('[data-code-action="wrap"]')).toHaveText('Wrap');
+		await expect(yamlBlock.locator('[data-code-action="wrap"]')).toHaveAttribute('aria-pressed', 'false');
+
+		const overflow = await page.evaluate(
+			() => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+		);
+		expect(overflow).toBeLessThanOrEqual(1);
+	});
+
 	test('podcast and narration contracts remain explicit and distinct', () => {
 		const tracks = getWritingAudioTracks({
 			podcastPath: '/audio/writing/example-podcast.m4a',

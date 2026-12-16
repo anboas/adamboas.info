@@ -12,6 +12,7 @@ const pages = [
 	'/writing/autonomous-mission-engineering/',
 	'/writing/capacity-to-absorb-change/',
 	'/writing/agentic-information-enterprise/',
+	'/writing/code-as-policy/',
 	'/courses/',
 	'/courses/proposals-101/',
 	'/courses/governed-agentic-systems-101/',
