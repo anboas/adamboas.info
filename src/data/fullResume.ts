@@ -29,7 +29,7 @@ export const fullResumeProfile = {
 
 export const fullResumeSummary = [
 	'Director of Technical Strategy who connects enterprise direction, business-unit plans, customer access, technical differentiation, investment choices, and delivery capacity into executable defense growth priorities.',
-	'Operates across the full growth lifecycle: market and account development, opportunity qualification, technical capture, solution architecture, acquisition pathways, mission transition, and business-development integration.',
+	'Brings Department-level policy authorship and cross-Service coordination across AI, software platforms and factories, cloud, DevSecOps, mission systems, acquisition, and technical governance; drafted the original policy statements that became DoWI 8430.01, Accelerated Mission Software.',
 ];
 
 export const fullResumeExperience: FullResumeRole[] = [
@@ -96,12 +96,12 @@ export const fullResumeExperience: FullResumeRole[] = [
 		title: 'Solutions Architect',
 		period: '2024 - 2025',
 		summary:
-			'Supported DoD CIO Information Enterprise across software modernization policy, AI4SDLC governance, cloud, DevSecOps, acquisition coordination, and market growth support.',
+			'Supported DoD CIO Information Enterprise across Department-level software modernization policy, AI4SDLC governance, software platforms and factories, cloud, DevSecOps, acquisition coordination, and market growth support.',
 		groups: [
 			{
 				title: 'DoD CIO Information Enterprise - Software Modernization and Cloud Directorate',
 				bullets: [
-					'Primary author for DoD Modern Software Directive and Instruction work; led a 10-week Department-wide collaboration to identify policy gaps and drive modernization.',
+					'In 2024, drafted the original policy statements that became DoWI 8430.01, Accelerated Mission Software, effective September 8, 2026. The published instruction directs accelerated delivery, software platform and factory evidence, cybersecurity, testing, and responsible AI-enabled development across the Department.',
 					'Led SHARE IT Act implementation guidance to streamline software reuse, acquisition, and licensing compliance.',
 					'Aligned initiatives with Deputy Secretary goals in the Fulcrum IT Advancement Strategy to modernize digital infrastructure and improve interoperability.',
 					'Directed strategic and technical modernization of CODE.mil and CLOUD.mil, including ownership transition support from Defense Digital Service and strengthened software sharing posture.',

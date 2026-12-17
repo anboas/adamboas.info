@@ -35,6 +35,11 @@ test.describe('career state', () => {
 				hasText: 'Sabre Systems Director of Technical Strategy, shaping enterprise and business-unit growth priorities',
 			}),
 		).toBeVisible();
+		await expect(
+			page.locator('.profile-proof-cell').filter({
+				hasText: /original policy statements that became\s+DoWI 8430\.01/,
+			}),
+		).toBeVisible();
 		await expect(page.getByRole('cell', { name: 'Sabre Systems' })).toBeVisible();
 		await expect(page.getByRole('cell', { name: '2026 - present' })).toBeVisible();
 		await expect(page.getByRole('cell', { name: '2025 - 2026' }).first()).toBeVisible();
@@ -56,6 +61,11 @@ test.describe('career state', () => {
 		await expect(currentFullRole).toContainText('Sabre Systems');
 		await expect(currentFullRole).toContainText('Director of Technical Strategy');
 		await expect(page.getByText(/Director of Technical Strategy who connects enterprise direction/)).toBeVisible();
+		await expect(
+			page.getByText(/drafted the original policy statements that became DoWI 8430\.01/).first(),
+		).toBeVisible();
+		await expect(page.getByText(/effective September 8, 2026/)).toBeVisible();
+		await expect(page.getByText(/forthcoming DoD Instruction on Modern Software Development/)).toHaveCount(0);
 		await expect(page.getByText('Senior Solutions Architect and Acting Emerging Markets Lead')).toHaveCount(0);
 	});
 });

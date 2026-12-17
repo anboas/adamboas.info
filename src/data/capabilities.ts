@@ -194,7 +194,7 @@ export const capabilityTopics: CapabilityTopic[] = [
 		],
 		evidence: [
 			'Previous support to DoD CIO for the Information Enterprise',
-			'Primary authorship of forthcoming DoD modern software development instruction',
+			'Drafted the original 2024 policy statements that became DoWI 8430.01, Accelerated Mission Software',
 			'AI4SDLC working-group co-leadership and DevSecOps guidance contributions',
 		],
 		links: [

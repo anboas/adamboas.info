@@ -40,7 +40,7 @@ export const experience: ExperienceItem[] = [
 		title: 'Solutions Architect',
 		period: '2024 - 2025',
 		summary:
-			'Supported DoD CIO for the Information Enterprise as a solutions architect and senior technical strategist. Primary author of the forthcoming DoD Instruction on Modern Software Development, co-led the AI for Software Development Lifecycle working group, and helped coordinate software modernization, cloud, DevSecOps, policy, acquisition, and enterprise-governance stakeholders.',
+			'Supporting DoD CIO for the Information Enterprise in 2024, drafted the original policy statements that became DoWI 8430.01, Accelerated Mission Software, effective September 8, 2026. Co-led the AI for Software Development Lifecycle working group and coordinated software modernization, software platforms, cloud, DevSecOps, acquisition, and enterprise-governance stakeholders.',
 	},
 	{
 		slug: 'kbr-solutions-architect-2022',
