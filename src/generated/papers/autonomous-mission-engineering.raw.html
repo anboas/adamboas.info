@@ -29,6 +29,20 @@ engineering baseline, interprets operational observations, develops and
 compares candidate responses, assigns work to people and agents,
 produces release evidence, supports deployment and acceptance decisions,
 observes results, and adapts again.</p>
+<p>That proposal now has a direct policy context. On November 7, 2025,
+the Deputy Secretary of War directed the disestablishment of JCIDS,
+reoriented the JROC around ranked Joint Force Key Operational Problems,
+and directed creation of a Requirements and Resourcing Alignment Board,
+a Mission Engineering and Integration Activity, and a Joint Acceleration
+Reserve. The MEIA is specifically charged to engage industry early,
+conduct mission engineering, integrate capabilities, and run structured
+and iterative experimentation campaigns. The memorandum does not
+establish Autonomous Mission Engineering or endorse this architecture.
+It creates an institutional path that this proposed technical operating
+model is designed to support. <a
+href="https://media.defense.gov/2025/nov/10/2003819442/-1/-1/1/reforming-the-joint-requirements-process-to-accelerate-fielding-of-warfighting-capabilities.pdf">Department
+of War, <em>Reforming the Joint Requirements Process to Accelerate
+Fielding of Warfighting Capabilities</em></a>.</p>
 <p>The central claim is straightforward:</p>
 <blockquote>
 <p>An SI-native defense enterprise should be able to improve mission
@@ -111,6 +125,83 @@ standard, declare its evidence sufficient, approve its own release, or
 silently enlarge the change envelope. Autonomy belongs inside the
 engineering cycle. Authority remains externally established and
 revocable.</p>
+<h1 id="use-requirements-reform-as-the-institutional-entry-point">Use
+Requirements Reform as the Institutional Entry Point</h1>
+<p>The November 2025 requirements-reform memorandum changes the
+institutional terrain around this proposal. It directs the Department
+away from JCIDS document validation as the default joint mechanism and
+toward ranked operational problems, mission engineering, industry
+engagement, iterative experimentation, integration, and explicit
+resource decisions. The center of gravity moves from approving a
+requirement document to maintaining a defensible thread from an
+operational problem through candidate solutions, experiments,
+integration decisions, funding, and fielded capability.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Reform element</th>
+<th style="text-align: left;">Operating implication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>JROC and Key Operational
+Problems</strong></td>
+<td style="text-align: left;">Identify and rank the Joint Force problems
+that should drive analysis and investment, rather than centrally
+validating most Component requirement documents.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Mission Engineering and
+Integration Activity</strong></td>
+<td style="text-align: left;">Refine problem understanding and solution
+suitability, engage industry continuously, integrate Service and
+industry capabilities, and organize structured, iterative
+experimentation campaigns.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Requirements and Resourcing
+Alignment Board</strong></td>
+<td style="text-align: left;">Convert analysis into decisions on program
+starts, realignments, terminations, other program changes, and proposed
+allocations that move directly into the budget build unless otherwise
+directed.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Joint Acceleration
+Reserve</strong></td>
+<td style="text-align: left;">Beginning with the Fiscal Year 2027 budget
+cycle, provide a funding mechanism for prioritized Key Operational
+Problems and validated MEIA outputs selected through the RRAB.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Military Department
+processes</strong></td>
+<td style="text-align: left;">Retain responsibility for Service
+requirements while increasing force-design alignment, earlier industry
+engagement, experimentation-led approaches, performance trades, and
+engineering-led interoperability.</td>
+</tr>
+</tbody>
+</table>
+<p>This reform supplies an institutional demand signal, campaign
+structure, and resourcing path. The detailed technical operating model
+is outside the memorandum’s scope. It does not specify how candidate
+solutions maintain mission-to-release traceability, how people and
+agents receive bounded authority, how evidence is assembled and
+invalidated, how evaluation remains independent from production, or how
+operational feedback becomes the next engineering decision. Those are
+the gaps this paper addresses.</p>
+<p>In a MEIA campaign, a ranked Key Operational Problem can become the
+assigned mission outcome. The campaign charter can establish the
+Authority to Iterate. Service and industry contributions can enter as
+bounded candidate solutions. Autonomous Mission Engineering can maintain
+the technical thread and execute the iteration cycle; ACP can constrain
+actors and actions; CAF can preserve and evaluate the evidence; and
+accountable officials can decide what is accepted, fielded, proposed for
+RRAB action, or recommended for JAR funding. Every element after the
+first sentence remains a proposed implementation pattern, not a claim
+about how the Department has implemented the reform.</p>
 <h1 id="autonomy-is-the-engineering-cycle">Autonomy Is the Engineering
 Cycle</h1>
 <p>Autonomous engineering is sometimes reduced to code generation. That
@@ -767,10 +858,14 @@ implementation concerns motivate the work.</td>
 </tbody>
 </table>
 <p>ACP-RA and CAF-RA are also proposed reference architectures. The
-Agentic Information Enterprise is a proposed operating concept. DoWI
-8430.01 and Executive Order 14434 are governing sources within their
-scope. Where this paper interprets how those sources could be
-implemented, that interpretation is mine.</p>
+Agentic Information Enterprise is a proposed operating concept. The
+November 2025 requirements-reform memorandum is authoritative direction
+for the JCIDS transition, JROC, RRAB, MEIA, JAR, and Service reviews
+described within it. It does not establish Autonomous Mission
+Engineering, ACP, CAF, an Authority to Iterate, or the Software Release
+Evidence Profile. DoWI 8430.01 and Executive Order 14434 are governing
+sources within their scope. Where this paper interprets how those
+sources could be implemented, that interpretation is mine.</p>
 <h1 id="from-architecture-to-an-implementation-profile">From
 Architecture to an Implementation Profile</h1>
 <p>This paper is sufficient to commission a bounded demonstration. It is
@@ -820,6 +915,13 @@ one iteration. Establish the baseline before introducing the autonomous
 loop. Measure engineering time, evidence quality, review burden,
 deployment lead time, operational effect, exceptions, rollback
 readiness, and sustainment cost.</p>
+<p>Where the requirements reform is being implemented, align the
+demonstration to a ranked Key Operational Problem and structure it as a
+MEIA-style experimentation campaign. End with an RRAB- and JAR-ready
+decision package: the operational problem, alternatives considered,
+integration dependencies, experiment design, measured results, evidence
+limits, transition owner, funding requirement, and the specific solution
+elements recommended for continuation, modification, or termination.</p>
 <p>Require the demonstration to complete at least two evidence-supported
 iterations. Exercise an adverse condition. Force the system to
 distinguish an approved operational response from an investigation and a
@@ -859,8 +961,13 @@ href="https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/843001p.pdf
 href="https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/">Executive
 Order 14434, <em>Inaugurating the Era of Super Intelligence</em></a>,
 September 29, 2026.</p></li>
+<li><p>Department of War, <a
+href="https://media.defense.gov/2025/nov/10/2003819442/-1/-1/1/reforming-the-joint-requirements-process-to-accelerate-fielding-of-warfighting-capabilities.pdf"><em>Reforming
+the Joint Requirements Process to Accelerate Fielding of Warfighting
+Capabilities</em></a>, memorandum, November 7, 2025.</p></li>
 </ol>
-<p><em>Author’s proposed architecture and implementation agenda. DoWI
-8430.01 and Executive Order 14434 are authoritative within their scope;
-the architectures and implementation components proposed here are
+<p><em>Author’s proposed architecture and implementation agenda. The
+November 2025 requirements-reform memorandum, DoWI 8430.01, and
+Executive Order 14434 are authoritative within their scope; the
+architectures and implementation components proposed here are
 independent work.</em></p>

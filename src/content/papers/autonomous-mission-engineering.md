@@ -1,11 +1,11 @@
 ---
 title: "Autonomous Mission Engineering: Turning Intent and Feedback Into Capability"
 description: "A proposed architecture for continuously translating mission intent and operational feedback into evidence-supported software capability within established authority."
-date: 2026-12-08T17:00:00-05:00
+date: 2026-12-17T09:00:00-05:00
 status: published
 pdfPath: /papers/autonomous-mission-engineering.pdf
 narrationPath: /audio/writing/autonomous-mission-engineering-narration.m4a
-narrationDurationSeconds: 2092.85
+narrationDurationSeconds: 2376.48
 narrationCuesPath: /narration/writing/autonomous-mission-engineering.json
 tags:
   - autonomous-mission-engineering
@@ -29,6 +29,8 @@ Super Intelligence can materially expand that capacity. It can interpret objecti
 I call that proposed system **Autonomous Mission Engineering**.
 
 Autonomous Mission Engineering is the technical pillar that **turns intent and operational feedback into capability, autonomously**. It begins with an assigned mission outcome and an established authority to iterate. It maintains traceability through the engineering baseline, interprets operational observations, develops and compares candidate responses, assigns work to people and agents, produces release evidence, supports deployment and acceptance decisions, observes results, and adapts again.
+
+That proposal now has a direct policy context. On November 7, 2025, the Deputy Secretary of War directed the disestablishment of JCIDS, reoriented the JROC around ranked Joint Force Key Operational Problems, and directed creation of a Requirements and Resourcing Alignment Board, a Mission Engineering and Integration Activity, and a Joint Acceleration Reserve. The MEIA is specifically charged to engage industry early, conduct mission engineering, integrate capabilities, and run structured and iterative experimentation campaigns. The memorandum does not establish Autonomous Mission Engineering or endorse this architecture. It creates an institutional path that this proposed technical operating model is designed to support. [Department of War, *Reforming the Joint Requirements Process to Accelerate Fielding of Warfighting Capabilities*](https://media.defense.gov/2025/nov/10/2003819442/-1/-1/1/reforming-the-joint-requirements-process-to-accelerate-fielding-of-warfighting-capabilities.pdf).
 
 The central claim is straightforward:
 
@@ -55,6 +57,22 @@ These are not five competing platforms. They are five functions in one operating
 Autonomous Mission Engineering is responsible for the engineering work. ACP constrains how the work may be performed. CAF evaluates and preserves the evidence used to make consequential decisions. The agentic information enterprise determines who owns the work, who accepts it, and whether the added machinery creates net capacity. Authority to Iterate establishes which changes may proceed repeatedly and which changes require a new accountable decision.
 
 This separation is essential. A producing agent should not be able to expand its own permissions, redefine the objective, lower the acceptance standard, declare its evidence sufficient, approve its own release, or silently enlarge the change envelope. Autonomy belongs inside the engineering cycle. Authority remains externally established and revocable.
+
+## Use Requirements Reform as the Institutional Entry Point
+
+The November 2025 requirements-reform memorandum changes the institutional terrain around this proposal. It directs the Department away from JCIDS document validation as the default joint mechanism and toward ranked operational problems, mission engineering, industry engagement, iterative experimentation, integration, and explicit resource decisions. The center of gravity moves from approving a requirement document to maintaining a defensible thread from an operational problem through candidate solutions, experiments, integration decisions, funding, and fielded capability.
+
+| Reform element | Operating implication |
+|---|---|
+| **JROC and Key Operational Problems** | Identify and rank the Joint Force problems that should drive analysis and investment, rather than centrally validating most Component requirement documents. |
+| **Mission Engineering and Integration Activity** | Refine problem understanding and solution suitability, engage industry continuously, integrate Service and industry capabilities, and organize structured, iterative experimentation campaigns. |
+| **Requirements and Resourcing Alignment Board** | Convert analysis into decisions on program starts, realignments, terminations, other program changes, and proposed allocations that move directly into the budget build unless otherwise directed. |
+| **Joint Acceleration Reserve** | Beginning with the Fiscal Year 2027 budget cycle, provide a funding mechanism for prioritized Key Operational Problems and validated MEIA outputs selected through the RRAB. |
+| **Military Department processes** | Retain responsibility for Service requirements while increasing force-design alignment, earlier industry engagement, experimentation-led approaches, performance trades, and engineering-led interoperability. |
+
+This reform supplies an institutional demand signal, campaign structure, and resourcing path. The detailed technical operating model is outside the memorandum's scope. It does not specify how candidate solutions maintain mission-to-release traceability, how people and agents receive bounded authority, how evidence is assembled and invalidated, how evaluation remains independent from production, or how operational feedback becomes the next engineering decision. Those are the gaps this paper addresses.
+
+In a MEIA campaign, a ranked Key Operational Problem can become the assigned mission outcome. The campaign charter can establish the Authority to Iterate. Service and industry contributions can enter as bounded candidate solutions. Autonomous Mission Engineering can maintain the technical thread and execute the iteration cycle; ACP can constrain actors and actions; CAF can preserve and evaluate the evidence; and accountable officials can decide what is accepted, fielded, proposed for RRAB action, or recommended for JAR funding. Every element after the first sentence remains a proposed implementation pattern, not a claim about how the Department has implemented the reform.
 
 ## Autonomy Is the Engineering Cycle
 
@@ -405,7 +423,7 @@ This paper makes three kinds of claims, and they should not be confused.
 | **Illustrative behavior** | The distributed maintenance-support scenario shows how the proposed functions could interact. It is not an operational report. |
 | **Demonstrated results** | None are claimed. This paper does not report a demonstrated government implementation, an adopted government standard, or an endorsement by the people and organizations whose implementation concerns motivate the work. |
 
-ACP-RA and CAF-RA are also proposed reference architectures. The Agentic Information Enterprise is a proposed operating concept. DoWI 8430.01 and Executive Order 14434 are governing sources within their scope. Where this paper interprets how those sources could be implemented, that interpretation is mine.
+ACP-RA and CAF-RA are also proposed reference architectures. The Agentic Information Enterprise is a proposed operating concept. The November 2025 requirements-reform memorandum is authoritative for its directed changes to JCIDS, the JROC, RRAB, MEIA, JAR, and Military Department requirements reviews. It does not establish Autonomous Mission Engineering, ACP, CAF, Authority to Iterate, or the Software Release Evidence Profile. DoWI 8430.01 and Executive Order 14434 are also governing sources within their scope. Where this paper interprets how those sources could be implemented, that interpretation is mine.
 
 ## From Architecture to an Implementation Profile
 
@@ -431,6 +449,8 @@ Implementation should progress in stages. Start with assisted impact analysis an
 The first demonstration should not ask whether an SI agent can write software. That question is already too small.
 
 Choose a bounded mission-support capability with a measurable operational outcome, an existing delivery environment, a defined accepting authority, and enough operating feedback to support more than one iteration. Establish the baseline before introducing the autonomous loop. Measure engineering time, evidence quality, review burden, deployment lead time, operational effect, exceptions, rollback readiness, and sustainment cost.
+
+Where the requirements reform is being implemented, align the demonstration to a ranked Key Operational Problem and structure it as a MEIA-style experimentation campaign. End with an RRAB- and JAR-ready decision package: the operational problem, alternatives considered, integration dependencies, experiment design, measured results, evidence limits, transition owner, funding requirement, and the specific solution elements recommended for continuation, modification, or termination.
 
 Require the demonstration to complete at least two evidence-supported iterations. Exercise an adverse condition. Force the system to distinguish an approved operational response from an investigation and a capability change. Attempt a change outside the Authority to Iterate and verify that ACP prevents it. Require CAF to invalidate evidence when its artifact, environment, or assumptions no longer match. Keep release evaluation and acceptance independent from the producing agent.
 

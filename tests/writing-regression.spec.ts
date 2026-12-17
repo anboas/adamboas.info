@@ -97,6 +97,10 @@ test.describe('writing controls regression', () => {
 			'Autonomous Mission Engineering: Turning Intent and Feedback Into Capability',
 		);
 		await expect(page.locator('#route-the-stimulus-before-changing-the-capability')).toBeVisible();
+		await expect(page.locator('#use-requirements-reform-as-the-institutional-entry-point')).toBeVisible();
+		await expect(page.locator('#use-requirements-reform-as-the-institutional-entry-point')).toContainText(
+			'Use Requirements Reform as the Institutional Entry Point',
+		);
 		await expect(page.locator('#illustrative-machine-readable-profile')).toBeVisible();
 		await expect(page.locator('#from-architecture-to-an-implementation-profile')).toBeVisible();
 		await expect(page.locator('#a-concrete-demonstration-requirement')).toBeVisible();
@@ -105,7 +109,7 @@ test.describe('writing controls regression', () => {
 		await expect(narration).toHaveCount(1);
 		await expect(narration).toContainText('Narration');
 		await expect(narration).toContainText('Read by Adam Boas');
-		await expect(narration).toContainText('34:53');
+		await expect(narration).toContainText('39:36');
 		await expect(narration).not.toContainText(/AI-generated|synthetic/i);
 		const narrationSource = await narration.locator('source').getAttribute('src');
 		expect(narrationSource).toMatch(/\/audio\/writing\/autonomous-mission-engineering-narration\.m4a$/);
@@ -215,7 +219,7 @@ test.describe('writing controls regression', () => {
 			kind: 'author-narration',
 			label: 'Narration',
 			description: 'Read by Adam Boas',
-			duration_seconds: 2092.85,
+			duration_seconds: 2376.48,
 			voice: 'Adam Boas',
 		});
 		expect(narrationEntry.audio_tracks[0]).not.toHaveProperty('synthetic_voice');
@@ -436,7 +440,7 @@ test.describe('writing controls regression', () => {
 
 	test('all narrated papers resolve every published sentence range', async ({ page }) => {
 		for (const paper of [
-			{ slug: 'autonomous-mission-engineering', sentences: 364 },
+			{ slug: 'autonomous-mission-engineering', sentences: 396 },
 			{ slug: 'acp-ra', sentences: 723 },
 			{ slug: 'caf-ra', sentences: 382 },
 			{ slug: 'capacity-to-absorb-change', sentences: 110 },
