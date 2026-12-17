@@ -953,7 +953,20 @@ article[data-writing-type="note"] .paper-content p {
   color-scheme: dark;
 }
 
+.narration-sync > summary::-webkit-details-marker {
+  display: none;
+}
+
+.narration-sync-chevron {
+  transition: transform 140ms ease;
+}
+
+.narration-sync[open] .narration-sync-chevron {
+  transform: rotate(180deg);
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .narration-sync-chevron,
   .paper-content :is(h2, h3)[data-narration-active="true"],
   .paper-content [data-narration-active-block="true"],
   .paper-content [data-narration-active-sentence="true"] {

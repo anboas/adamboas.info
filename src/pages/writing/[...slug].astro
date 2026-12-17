@@ -376,7 +376,7 @@ const audioObjects = currentAudioTracks.map((track) => ({
 									</div>
 								)}
 								{currentAudioTracks.length ? (
-									<div class={`mt-5 grid gap-3 ${currentAudioTracks.length > 1 ? 'lg:grid-cols-2' : ''}`}>
+									<div class={`mt-4 grid items-start gap-3 ${currentAudioTracks.length > 1 ? 'lg:grid-cols-2' : ''}`}>
 										{currentAudioTracks.map((track) => (
 											<WritingAudioPlayer
 												audioPath={track.path}
@@ -540,7 +540,7 @@ const audioObjects = currentAudioTracks.map((track) => ({
 									</div>
 								)}
 								{currentAudioTracks.length ? (
-									<div class={`mt-5 grid gap-3 ${currentAudioTracks.length > 1 ? 'lg:grid-cols-2' : ''}`}>
+									<div class={`mt-4 grid items-start gap-3 ${currentAudioTracks.length > 1 ? 'lg:grid-cols-2' : ''}`}>
 										{currentAudioTracks.map((track) => (
 											<WritingAudioPlayer
 												audioPath={track.path}
@@ -901,6 +901,7 @@ const audioObjects = currentAudioTracks.map((track) => ({
 			const narrationAudio = narrationCard?.querySelector('audio');
 			const narrationSync = narrationCard?.querySelector('[data-narration-sync]');
 			const currentSectionLink = narrationCard?.querySelector('[data-narration-current-link]');
+			const currentSectionSummary = narrationCard?.querySelector('[data-narration-current-summary]');
 			const sectionSelect = narrationCard?.querySelector('[data-narration-section-select]');
 			const followToggle = narrationCard?.querySelector('[data-narration-follow]');
 			const announcer = narrationCard?.querySelector('[data-narration-announcer]');
@@ -911,6 +912,7 @@ const audioObjects = currentAudioTracks.map((track) => ({
 				narrationAudio instanceof HTMLAudioElement &&
 				narrationSync instanceof HTMLElement &&
 				currentSectionLink instanceof HTMLAnchorElement &&
+				currentSectionSummary instanceof HTMLElement &&
 				sectionSelect instanceof HTMLSelectElement &&
 				followToggle instanceof HTMLInputElement &&
 				cuesUrl
@@ -1079,6 +1081,7 @@ const audioObjects = currentAudioTracks.map((track) => ({
 					}
 
 					currentSectionLink.textContent = cue.label;
+					currentSectionSummary.textContent = cue.label;
 					currentSectionLink.href = `#${cue.section_id}`;
 					sectionSelect.value = String(nextIndex);
 					if (announcer && options.announce !== false) announcer.textContent = `Now reading: ${cue.label}`;

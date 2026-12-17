@@ -238,12 +238,40 @@ test.describe('writing controls regression', () => {
 		expect(articleSchema.associatedMedia[1]).not.toHaveProperty('syntheticVoice');
 	});
 
+	test('paper audio stays compact while narration tools remain available on demand', async ({ page }) => {
+		await page.setViewportSize({ width: 1440, height: 1000 });
+		await page.goto(`${BASE}/writing/caf-ra/`, { waitUntil: 'networkidle' });
+
+		const podcast = page.locator('[data-writing-audio-kind="podcast"]');
+		const narration = page.locator('[data-writing-audio-kind="author-narration"]');
+		const sync = narration.locator('[data-narration-sync]');
+		await expect(podcast).toBeVisible();
+		await expect(narration).toBeVisible();
+		await expect(sync).toBeVisible();
+		await expect(sync).not.toHaveAttribute('open', '');
+
+		const podcastBox = await podcast.boundingBox();
+		const narrationBox = await narration.boundingBox();
+		expect(podcastBox).not.toBeNull();
+		expect(narrationBox).not.toBeNull();
+		expect(podcastBox!.height).toBeLessThan(140);
+		expect(narrationBox!.height).toBeLessThan(180);
+		expect(podcastBox!.height).toBeLessThan(narrationBox!.height);
+
+		await sync.locator('summary').click();
+		await expect(sync).toHaveAttribute('open', '');
+		await expect(sync.locator('[data-narration-current-link]')).toBeVisible();
+		await expect(sync.locator('[data-narration-section-select]')).toBeVisible();
+		await expect(sync.locator('[data-narration-follow]')).toBeVisible();
+	});
+
 	test('CAF-RA publishes distinct Podcast and Narration tracks', async ({ page }) => {
 		await page.setViewportSize({ width: 390, height: 844 });
 		await page.goto(`${BASE}/writing/caf-ra/`, { waitUntil: 'networkidle' });
 
 		const podcast = page.locator('[data-writing-audio-kind="podcast"]');
 		const narration = page.locator('[data-writing-audio-kind="author-narration"]');
+		const sync = narration.locator('[data-narration-sync]');
 		await expect(podcast).toHaveCount(1);
 		await expect(podcast).toContainText('NotebookLM Podcast');
 		await expect(podcast).toContainText('AI-generated conversation');
@@ -259,6 +287,8 @@ test.describe('writing controls regression', () => {
 		expect(narrationSource).toMatch(/\/audio\/writing\/caf-ra-narration\.m4a$/);
 
 		const viewportWidth = page.viewportSize()?.width ?? 0;
+		await sync.locator('summary').click();
+		await expect(sync).toHaveAttribute('open', '');
 		for (const selector of [
 			'[data-writing-audio-kind="author-narration"]',
 			'[data-writing-audio-kind="author-narration"] [data-writing-audio-header]',
@@ -363,6 +393,8 @@ test.describe('writing controls regression', () => {
 		expect(activeBlockStyle.boxShadow).toContain('rgba(34, 211, 238, 0.16)');
 
 		const viewportWidth = page.viewportSize()?.width ?? 0;
+		await sync.locator('summary').click();
+		await expect(sync).toHaveAttribute('open', '');
 		for (const selector of [
 			'[data-narration-sync]',
 			'[data-narration-current-link]',
