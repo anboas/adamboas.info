@@ -134,6 +134,33 @@ test.describe('writing controls regression', () => {
 		expect(overflow).toBeLessThanOrEqual(1);
 	});
 
+	test('Autonomous Mission Engineering router heading stays inside its card', async ({ page }) => {
+		const response = await page.goto(
+			`${BASE}/papers/autonomous-mission-engineering/diagrams/autonomous_mission_engineering_architecture.svg`,
+			{ waitUntil: 'load' },
+		);
+		expect(response?.ok()).toBeTruthy();
+
+		const geometry = await page.evaluate(() => {
+			const title = document.querySelector<SVGGraphicsElement>('#stimulus-router-title');
+			const card = document.querySelector<SVGGraphicsElement>('#stimulus-router-card');
+			if (!title || !card) throw new Error('Router geometry hooks are missing');
+			const titleBox = title.getBBox();
+			const cardBox = card.getBBox();
+			return {
+				left: titleBox.x - cardBox.x,
+				right: cardBox.x + cardBox.width - (titleBox.x + titleBox.width),
+				top: titleBox.y - cardBox.y,
+				bottom: cardBox.y + cardBox.height - (titleBox.y + titleBox.height),
+			};
+		});
+
+		expect(geometry.left).toBeGreaterThanOrEqual(20);
+		expect(geometry.right).toBeGreaterThanOrEqual(20);
+		expect(geometry.top).toBeGreaterThanOrEqual(20);
+		expect(geometry.bottom).toBeGreaterThanOrEqual(20);
+	});
+
 	test('podcast and narration UI and typed manifest metadata remain explicit', async ({ page }) => {
 		await page.setViewportSize({ width: 390, height: 844 });
 		await page.goto(`${BASE}/writing/acp-ra/`, { waitUntil: 'networkidle' });
