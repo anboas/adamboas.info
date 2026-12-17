@@ -2,8 +2,8 @@
   "schema_version": "2.0",
   "slug": "autonomous-mission-engineering",
   "audio_path": "/audio/writing/autonomous-mission-engineering-narration.m4a",
-  "duration_seconds": 2376.48,
-  "alignment": "preserved-render-segments+whisper-word-timestamps+canonical-sentence-mapping",
+  "duration_seconds": 2350.84,
+  "alignment": "preserved-render-segments+verified-surgical-removal+canonical-sentence-mapping",
   "cues": [
     {
       "start": 0.0,
@@ -109,109 +109,109 @@
     },
     {
       "start": 1415.32,
-      "end": 1583.26,
+      "end": 1556.78,
       "section_id": "connect-the-profile-to-dowi-843001",
       "label": "Connect the Profile to DoWI 8430.01"
     },
     {
-      "start": 1583.26,
-      "end": 1592.48,
+      "start": 1556.78,
+      "end": 1566.83,
       "section_id": "illustrative-scenario-distributed-maintenance-support",
       "label": "Illustrative Scenario: Distributed Maintenance Support"
     },
     {
-      "start": 1592.48,
-      "end": 1635.76,
+      "start": 1566.83,
+      "end": 1610.11,
       "section_id": "assigned-objective",
       "label": "Assigned Objective"
     },
     {
-      "start": 1635.76,
-      "end": 1691.44,
+      "start": 1610.11,
+      "end": 1665.79,
       "section_id": "first-evaluated-capability",
       "label": "First Evaluated Capability"
     },
     {
-      "start": 1691.44,
-      "end": 1742.74,
+      "start": 1665.79,
+      "end": 1717.09,
       "section_id": "changed-conditions",
       "label": "Changed Conditions"
     },
     {
-      "start": 1742.74,
-      "end": 1846.33,
+      "start": 1717.09,
+      "end": 1820.68,
       "section_id": "develop-and-evaluate-an-improvement",
       "label": "Develop and Evaluate an Improvement"
     },
     {
-      "start": 1846.33,
-      "end": 1855.69,
+      "start": 1820.68,
+      "end": 1830.04,
       "section_id": "what-this-architecture-does-not-solve-automatically",
       "label": "What This Architecture Does Not Solve Automatically"
     },
     {
-      "start": 1855.69,
-      "end": 1935.02,
+      "start": 1830.04,
+      "end": 1909.37,
       "section_id": "threats-to-the-learning-loop",
       "label": "Threats to the Learning Loop"
     },
     {
-      "start": 1935.02,
-      "end": 1948.12,
+      "start": 1909.37,
+      "end": 1922.47,
       "section_id": "incomplete-mission-models",
       "label": "Incomplete Mission Models"
     },
     {
-      "start": 1948.12,
-      "end": 1962.5,
+      "start": 1922.47,
+      "end": 1936.85,
       "section_id": "inadequate-tests",
       "label": "Inadequate Tests"
     },
     {
-      "start": 1962.5,
-      "end": 1978.41,
+      "start": 1936.85,
+      "end": 1952.76,
       "section_id": "integration-dependencies",
       "label": "Integration Dependencies"
     },
     {
-      "start": 1978.41,
-      "end": 1992.28,
+      "start": 1952.76,
+      "end": 1966.63,
       "section_id": "physical-constraints",
       "label": "Physical Constraints"
     },
     {
-      "start": 1992.28,
-      "end": 2014.18,
+      "start": 1966.63,
+      "end": 1988.53,
       "section_id": "institutional-capacity",
       "label": "Institutional Capacity"
     },
     {
-      "start": 2014.18,
-      "end": 2030.34,
+      "start": 1988.53,
+      "end": 2004.69,
       "section_id": "feedback-quality",
       "label": "Feedback Quality"
     },
     {
-      "start": 2030.34,
-      "end": 2048.32,
+      "start": 2004.69,
+      "end": 2022.67,
       "section_id": "authority-drift",
       "label": "Authority Drift"
     },
     {
-      "start": 2048.32,
-      "end": 2147.6,
+      "start": 2022.67,
+      "end": 2121.95,
       "section_id": "status-of-this-proposal",
       "label": "Status of This Proposal"
     },
     {
-      "start": 2147.6,
-      "end": 2256.63,
+      "start": 2121.95,
+      "end": 2230.98,
       "section_id": "from-architecture-to-an-implementation-profile",
       "label": "From Architecture to an Implementation Profile"
     },
     {
-      "start": 2256.63,
-      "end": 2376.48,
+      "start": 2230.98,
+      "end": 2350.84,
       "section_id": "a-concrete-demonstration-requirement",
       "label": "A Concrete Demonstration Requirement"
     }
@@ -2523,7 +2523,7 @@
     },
     {
       "start": 1546.08,
-      "end": 1557.38,
+      "end": 1556.32,
       "section_id": "connect-the-profile-to-dowi-843001",
       "block_index": 4,
       "text_start": 472,
@@ -2531,44 +2531,8 @@
       "text": "Executive Order 14434 directs the executive branch to use Super Intelligence and SI in current non-statutory documents while preserving historical documents."
     },
     {
-      "start": 1557.38,
-      "end": 1559.14,
-      "section_id": "connect-the-profile-to-dowi-843001",
-      "block_index": 5,
-      "text_start": 0,
-      "text_end": 29,
-      "text": "There is a source limitation."
-    },
-    {
-      "start": 1559.14,
-      "end": 1567.26,
-      "section_id": "connect-the-profile-to-dowi-843001",
-      "block_index": 5,
-      "text_start": 30,
-      "text_end": 161,
-      "text": "The PDF text extraction available during this review exposed the Section 3.6 titles but not the complete operative subsection text."
-    },
-    {
-      "start": 1567.26,
-      "end": 1575.96,
-      "section_id": "connect-the-profile-to-dowi-843001",
-      "block_index": 5,
-      "text_start": 162,
-      "text_end": 306,
-      "text": "I therefore use those titles to identify the relevant policy areas and do not claim specific Section 3.6 obligations beyond text I could verify."
-    },
-    {
-      "start": 1575.96,
-      "end": 1582.65,
-      "section_id": "connect-the-profile-to-dowi-843001",
-      "block_index": 5,
-      "text_start": 307,
-      "text_end": 438,
-      "text": "Any implementation mapping should be checked against the authoritative complete instruction and subsequent implementation guidance."
-    },
-    {
-      "start": 1586.28,
-      "end": 1588.44,
+      "start": 1560.63,
+      "end": 1562.79,
       "section_id": "illustrative-scenario-distributed-maintenance-support",
       "block_index": 0,
       "text_start": 0,
@@ -2576,8 +2540,8 @@
       "text": "The following scenario is illustrative."
     },
     {
-      "start": 1588.44,
-      "end": 1592.05,
+      "start": 1562.79,
+      "end": 1566.4,
       "section_id": "illustrative-scenario-distributed-maintenance-support",
       "block_index": 0,
       "text_start": 40,
@@ -2585,8 +2549,8 @@
       "text": "It describes proposed behavior, not a demonstrated result."
     },
     {
-      "start": 1593.7,
-      "end": 1603.24,
+      "start": 1568.05,
+      "end": 1577.59,
       "section_id": "assigned-objective",
       "block_index": 0,
       "text_start": 0,
@@ -2594,8 +2558,8 @@
       "text": "A distributed maintenance organization assigns a software service the objective of reducing the time from a supply disruption to an approved parts-reallocation recommendation."
     },
     {
-      "start": 1603.24,
-      "end": 1606.52,
+      "start": 1577.59,
+      "end": 1580.87,
       "section_id": "assigned-objective",
       "block_index": 0,
       "text_start": 176,
@@ -2603,8 +2567,8 @@
       "text": "The service may recommend changes to priority and routing."
     },
     {
-      "start": 1606.52,
-      "end": 1610.76,
+      "start": 1580.87,
+      "end": 1585.11,
       "section_id": "assigned-objective",
       "block_index": 0,
       "text_start": 235,
@@ -2612,8 +2576,8 @@
       "text": "A designated logistics officer retains authority to approve the reallocation."
     },
     {
-      "start": 1610.76,
-      "end": 1622.5,
+      "start": 1585.11,
+      "end": 1596.85,
       "section_id": "assigned-objective",
       "block_index": 1,
       "text_start": 0,
@@ -2621,8 +2585,8 @@
       "text": "The Work Unit defines the mission outcome, data sources, permitted recommendation actions, response-time objective, inventory protections, acceptance criteria, and the evidence required for each release."
     },
     {
-      "start": 1622.5,
-      "end": 1627.76,
+      "start": 1596.85,
+      "end": 1602.11,
       "section_id": "assigned-objective",
       "block_index": 1,
       "text_start": 204,
@@ -2630,8 +2594,8 @@
       "text": "The Authority to Iterate covers changes to the recommendation service and its approved interfaces."
     },
     {
-      "start": 1627.76,
-      "end": 1635.43,
+      "start": 1602.11,
+      "end": 1609.78,
       "section_id": "assigned-objective",
       "block_index": 1,
       "text_start": 303,
@@ -2639,8 +2603,8 @@
       "text": "It does not authorize the service to change the mission objective, approve a transfer, access a new data source, or lower the acceptance threshold."
     },
     {
-      "start": 1637.86,
-      "end": 1648.8,
+      "start": 1612.21,
+      "end": 1623.15,
       "section_id": "first-evaluated-capability",
       "block_index": 0,
       "text_start": 0,
@@ -2648,8 +2612,8 @@
       "text": "The autonomous engineering system traces the objective to the recommendation logic, inventory interfaces, data-freshness assumptions, latency requirements, test suite, and operator workflow."
     },
     {
-      "start": 1648.8,
-      "end": 1655.4,
+      "start": 1623.15,
+      "end": 1629.75,
       "section_id": "first-evaluated-capability",
       "block_index": 0,
       "text_start": 191,
@@ -2657,8 +2621,8 @@
       "text": "It develops several candidate approaches and selects one that improves recommendation speed while preserving human approval."
     },
     {
-      "start": 1655.4,
-      "end": 1662.76,
+      "start": 1629.75,
+      "end": 1637.11,
       "section_id": "first-evaluated-capability",
       "block_index": 1,
       "text_start": 0,
@@ -2666,8 +2630,8 @@
       "text": "ACP assigns implementation, test generation, documentation, and evidence-assembly Work Units to approved people and agents."
     },
     {
-      "start": 1662.76,
-      "end": 1671.26,
+      "start": 1637.11,
+      "end": 1645.61,
       "section_id": "first-evaluated-capability",
       "block_index": 1,
       "text_start": 124,
@@ -2675,8 +2639,8 @@
       "text": "Independently controlled test services evaluate functional behavior, integration, security, performance, and the required mission-support scenarios."
     },
     {
-      "start": 1671.26,
-      "end": 1674.66,
+      "start": 1645.61,
+      "end": 1649.01,
       "section_id": "first-evaluated-capability",
       "block_index": 1,
       "text_start": 273,
@@ -2684,8 +2648,8 @@
       "text": "CAF links the results to the exact release candidate."
     },
     {
-      "start": 1674.66,
-      "end": 1682.16,
+      "start": 1649.01,
+      "end": 1656.51,
       "section_id": "first-evaluated-capability",
       "block_index": 1,
       "text_start": 327,
@@ -2693,8 +2657,8 @@
       "text": "The Software Release Evidence Profile identifies limitations, including the assumption that inventory updates arrive within a defined interval."
     },
     {
-      "start": 1682.16,
-      "end": 1685.96,
+      "start": 1656.51,
+      "end": 1660.31,
       "section_id": "first-evaluated-capability",
       "block_index": 2,
       "text_start": 0,
@@ -2702,8 +2666,8 @@
       "text": "The accepting authority approves a bounded deployment to two sites."
     },
     {
-      "start": 1685.96,
-      "end": 1688.22,
+      "start": 1660.31,
+      "end": 1662.57,
       "section_id": "first-evaluated-capability",
       "block_index": 2,
       "text_start": 68,
@@ -2711,8 +2675,8 @@
       "text": "Deployment is not proof of success."
     },
     {
-      "start": 1688.22,
-      "end": 1690.71,
+      "start": 1662.57,
+      "end": 1665.06,
       "section_id": "first-evaluated-capability",
       "block_index": 2,
       "text_start": 104,
@@ -2720,8 +2684,8 @@
       "text": "It is the beginning of operational observation."
     },
     {
-      "start": 1692.56,
-      "end": 1695.14,
+      "start": 1666.91,
+      "end": 1669.49,
       "section_id": "changed-conditions",
       "block_index": 0,
       "text_start": 0,
@@ -2729,8 +2693,8 @@
       "text": "During an exercise, communications become intermittent."
     },
     {
-      "start": 1695.14,
-      "end": 1698.48,
+      "start": 1669.49,
+      "end": 1672.83,
       "section_id": "changed-conditions",
       "block_index": 0,
       "text_start": 56,
@@ -2738,8 +2702,8 @@
       "text": "Inventory updates arrive late and out of order."
     },
     {
-      "start": 1698.48,
-      "end": 1705.12,
+      "start": 1672.83,
+      "end": 1679.47,
       "section_id": "changed-conditions",
       "block_index": 0,
       "text_start": 104,
@@ -2747,8 +2711,8 @@
       "text": "The service produces recommendations quickly, but some are based on stale inventory and would create duplicate allocations if approved."
     },
     {
-      "start": 1705.12,
-      "end": 1708.3,
+      "start": 1679.47,
+      "end": 1682.65,
       "section_id": "changed-conditions",
       "block_index": 1,
       "text_start": 0,
@@ -2756,8 +2720,8 @@
       "text": "The stimulus router makes three separate decisions."
     },
     {
-      "start": 1708.3,
-      "end": 1711.42,
+      "start": 1682.65,
+      "end": 1685.77,
       "section_id": "changed-conditions",
       "block_index": 2,
       "text_start": 0,
@@ -2765,8 +2729,8 @@
       "text": "First, it invokes the approved degraded mode."
     },
     {
-      "start": 1711.42,
-      "end": 1714.56,
+      "start": 1685.77,
+      "end": 1688.91,
       "section_id": "changed-conditions",
       "block_index": 2,
       "text_start": 46,
@@ -2774,8 +2738,8 @@
       "text": "Recommendations with stale data are held for human review."
     },
     {
-      "start": 1714.56,
-      "end": 1718.78,
+      "start": 1688.91,
+      "end": 1693.13,
       "section_id": "changed-conditions",
       "block_index": 2,
       "text_start": 105,
@@ -2783,8 +2747,8 @@
       "text": "That is an immediate operational response inside the existing envelope."
     },
     {
-      "start": 1718.78,
-      "end": 1721.16,
+      "start": 1693.13,
+      "end": 1695.51,
       "section_id": "changed-conditions",
       "block_index": 3,
       "text_start": 0,
@@ -2792,8 +2756,8 @@
       "text": "Second, it opens an investigation."
     },
     {
-      "start": 1721.16,
-      "end": 1728.22,
+      "start": 1695.51,
+      "end": 1702.57,
       "section_id": "changed-conditions",
       "block_index": 3,
       "text_start": 35,
@@ -2801,8 +2765,8 @@
       "text": "The system preserves telemetry, affected recommendations, data timestamps, interface behavior, and operator corrections."
     },
     {
-      "start": 1728.22,
-      "end": 1732.38,
+      "start": 1702.57,
+      "end": 1706.73,
       "section_id": "changed-conditions",
       "block_index": 3,
       "text_start": 156,
@@ -2810,8 +2774,8 @@
       "text": "The producing service does not declare the cause or approve its own change."
     },
     {
-      "start": 1732.38,
-      "end": 1739.16,
+      "start": 1706.73,
+      "end": 1713.51,
       "section_id": "changed-conditions",
       "block_index": 4,
       "text_start": 0,
@@ -2819,8 +2783,8 @@
       "text": "Third, the investigation establishes that the original data-freshness assumption no longer holds under the observed condition."
     },
     {
-      "start": 1739.16,
-      "end": 1742.43,
+      "start": 1713.51,
+      "end": 1716.78,
       "section_id": "changed-conditions",
       "block_index": 4,
       "text_start": 127,
@@ -2828,8 +2792,8 @@
       "text": "That evidence justifies a capability-change Work Unit."
     },
     {
-      "start": 1745.16,
-      "end": 1753.16,
+      "start": 1719.51,
+      "end": 1727.51,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 0,
       "text_start": 0,
@@ -2837,8 +2801,8 @@
       "text": "The engineering system identifies the affected requirements, interface assumptions, reconciliation logic, tests, and operating procedures."
     },
     {
-      "start": 1753.16,
-      "end": 1754.69,
+      "start": 1727.51,
+      "end": 1729.04,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 0,
       "text_start": 139,
@@ -2846,8 +2810,8 @@
       "text": "It develops three candidates:"
     },
     {
-      "start": 1755.78,
-      "end": 1759.6,
+      "start": 1730.13,
+      "end": 1733.95,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 1,
       "text_start": 0,
@@ -2855,8 +2819,8 @@
       "text": "reject all recommendations when connectivity degrades;"
     },
     {
-      "start": 1759.6,
-      "end": 1765.66,
+      "start": 1733.95,
+      "end": 1740.01,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 2,
       "text_start": 0,
@@ -2864,8 +2828,8 @@
       "text": "use a local queue with explicit staleness labels and require manual reconciliation; or"
     },
     {
-      "start": 1765.66,
-      "end": 1769.36,
+      "start": 1740.01,
+      "end": 1743.71,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 3,
       "text_start": 0,
@@ -2873,8 +2837,8 @@
       "text": "add distributed conflict detection and automatic reconciliation."
     },
     {
-      "start": 1769.36,
-      "end": 1773.44,
+      "start": 1743.71,
+      "end": 1747.79,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 4,
       "text_start": 0,
@@ -2882,8 +2846,8 @@
       "text": "The first candidate is fast and safe but provides little mission value."
     },
     {
-      "start": 1773.44,
-      "end": 1781.08,
+      "start": 1747.79,
+      "end": 1755.43,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 4,
       "text_start": 72,
@@ -2891,8 +2855,8 @@
       "text": "The third may provide greater value but requires new permissions, more integration work, and a larger change to the approved operating model."
     },
     {
-      "start": 1781.08,
-      "end": 1785.99,
+      "start": 1755.43,
+      "end": 1760.34,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 4,
       "text_start": 214,
@@ -2900,8 +2864,8 @@
       "text": "The second candidate fits the current Authority to Iterate and can be evaluated quickly."
     },
     {
-      "start": 1785.99,
-      "end": 1792.15,
+      "start": 1760.34,
+      "end": 1766.5,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 5,
       "text_start": 0,
@@ -2909,8 +2873,8 @@
       "text": "ACP governs the implementation work and prevents the agents from adding the new permissions required by the third candidate."
     },
     {
-      "start": 1792.15,
-      "end": 1803.73,
+      "start": 1766.5,
+      "end": 1778.08,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 5,
       "text_start": 125,
@@ -2918,8 +2882,8 @@
       "text": "Separately controlled tests replay the observed outage, introduce out-of-order updates, exercise conflict cases, and verify that the system holds recommendations when its confidence conditions are not met."
     },
     {
-      "start": 1803.73,
-      "end": 1811.87,
+      "start": 1778.08,
+      "end": 1786.22,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 5,
       "text_start": 331,
@@ -2927,8 +2891,8 @@
       "text": "The release profile records the exact delta, evidence, known limitations, rollback path, and the conditions under which the tests remain valid."
     },
     {
-      "start": 1811.87,
-      "end": 1815.97,
+      "start": 1786.22,
+      "end": 1790.32,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 6,
       "text_start": 0,
@@ -2936,8 +2900,8 @@
       "text": "The accepting authority approves a canary deployment at one site."
     },
     {
-      "start": 1815.97,
-      "end": 1824.53,
+      "start": 1790.32,
+      "end": 1798.88,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 6,
       "text_start": 66,
@@ -2945,8 +2909,8 @@
       "text": "Operational feedback shows that duplicate recommendations fall, response time remains acceptable, and operators can understand why a recommendation was held."
     },
     {
-      "start": 1824.53,
-      "end": 1829.65,
+      "start": 1798.88,
+      "end": 1804.0,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 6,
       "text_start": 224,
@@ -2954,8 +2918,8 @@
       "text": "It also shows that manual reconciliation creates a new workload during longer outages."
     },
     {
-      "start": 1829.65,
-      "end": 1832.87,
+      "start": 1804.0,
+      "end": 1807.22,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 7,
       "text_start": 0,
@@ -2963,8 +2927,8 @@
       "text": "That result becomes input to the next engineering decision."
     },
     {
-      "start": 1832.87,
-      "end": 1835.87,
+      "start": 1807.22,
+      "end": 1810.22,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 7,
       "text_start": 60,
@@ -2972,8 +2936,8 @@
       "text": "It does not prove that the third candidate should be fielded."
     },
     {
-      "start": 1835.87,
-      "end": 1844.59,
+      "start": 1810.22,
+      "end": 1818.94,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 7,
       "text_start": 122,
@@ -2981,8 +2945,8 @@
       "text": "It establishes where the second candidate helped, where it imposed burden, and which additional evidence would be needed to justify a larger architectural change."
     },
     {
-      "start": 1844.59,
-      "end": 1845.82,
+      "start": 1818.94,
+      "end": 1820.17,
       "section_id": "develop-and-evaluate-an-improvement",
       "block_index": 8,
       "text_start": 0,
@@ -2990,8 +2954,8 @@
       "text": "The cycle continues."
     },
     {
-      "start": 1849.51,
-      "end": 1853.63,
+      "start": 1823.86,
+      "end": 1827.98,
       "section_id": "what-this-architecture-does-not-solve-automatically",
       "block_index": 0,
       "text_start": 0,
@@ -2999,8 +2963,8 @@
       "text": "Autonomous Mission Engineering does not remove the hard parts of mission engineering."
     },
     {
-      "start": 1853.63,
-      "end": 1855.42,
+      "start": 1827.98,
+      "end": 1829.77,
       "section_id": "what-this-architecture-does-not-solve-automatically",
       "block_index": 0,
       "text_start": 86,
@@ -3008,8 +2972,8 @@
       "text": "It makes them harder to hide."
     },
     {
-      "start": 1857.41,
-      "end": 1864.7,
+      "start": 1831.76,
+      "end": 1839.05,
       "section_id": "threats-to-the-learning-loop",
       "block_index": 0,
       "text_start": 0,
@@ -3017,8 +2981,8 @@
       "text": "The same feedback and automation that make repeated improvement possible create attack and failure paths that must be designed explicitly."
     },
     {
-      "start": 1864.7,
-      "end": 1868.06,
+      "start": 1839.05,
+      "end": 1842.41,
       "section_id": "threats-to-the-learning-loop",
       "block_index": 3,
       "text_start": 0,
@@ -3026,8 +2990,8 @@
       "text": "Poisoned feedback or compromised telemetry"
     },
     {
-      "start": 1868.06,
-      "end": 1878.52,
+      "start": 1842.41,
+      "end": 1852.87,
       "section_id": "threats-to-the-learning-loop",
       "block_index": 4,
       "text_start": 0,
@@ -3035,8 +2999,8 @@
       "text": "Preserve source identity and provenance; compare independent observations; quarantine suspicious inputs; prevent a single untrusted signal from authorizing a change."
     },
     {
-      "start": 1878.52,
-      "end": 1881.04,
+      "start": 1852.87,
+      "end": 1855.39,
       "section_id": "threats-to-the-learning-loop",
       "block_index": 5,
       "text_start": 0,
@@ -3044,8 +3008,8 @@
       "text": "Malicious or compromised dependencies"
     },
     {
-      "start": 1881.04,
-      "end": 1888.8,
+      "start": 1855.39,
+      "end": 1863.15,
       "section_id": "threats-to-the-learning-loop",
       "block_index": 6,
       "text_start": 0,
@@ -3053,8 +3017,8 @@
       "text": "Require trusted sources, composition evidence, provenance, attestations, isolation, and policy-enforced promotion."
     },
     {
-      "start": 1888.8,
-      "end": 1890.4,
+      "start": 1863.15,
+      "end": 1864.75,
       "section_id": "threats-to-the-learning-loop",
       "block_index": 7,
       "text_start": 0,
@@ -3062,8 +3026,8 @@
       "text": "Evaluator capture"
     },
     {
-      "start": 1890.4,
-      "end": 1900.42,
+      "start": 1864.75,
+      "end": 1874.77,
       "section_id": "threats-to-the-learning-loop",
       "block_index": 8,
       "text_start": 0,
@@ -3071,8 +3035,8 @@
       "text": "Separate producer and evaluator identities, protected tests, evidence ownership, and acceptance authority; prevent the producer from changing the threshold it must satisfy."
     },
     {
-      "start": 1900.42,
-      "end": 1901.56,
+      "start": 1874.77,
+      "end": 1875.91,
       "section_id": "threats-to-the-learning-loop",
       "block_index": 9,
       "text_start": 0,
@@ -3080,8 +3044,8 @@
       "text": "Permission drift"
     },
     {
-      "start": 1901.56,
-      "end": 1911.22,
+      "start": 1875.91,
+      "end": 1885.57,
       "section_id": "threats-to-the-learning-loop",
       "block_index": 10,
       "text_start": 0,
@@ -3089,8 +3053,8 @@
       "text": "Continuously compare effective permissions to the approved envelope; suspend work when identity, delegation, tool, data, or environment scope changes."
     },
     {
-      "start": 1911.22,
-      "end": 1912.5,
+      "start": 1885.57,
+      "end": 1886.85,
       "section_id": "threats-to-the-learning-loop",
       "block_index": 11,
       "text_start": 0,
@@ -3098,8 +3062,8 @@
       "text": "Unsafe rollback"
     },
     {
-      "start": 1912.5,
-      "end": 1921.54,
+      "start": 1886.85,
+      "end": 1895.89,
       "section_id": "threats-to-the-learning-loop",
       "block_index": 12,
       "text_start": 0,
@@ -3107,8 +3071,8 @@
       "text": "Test rollback as an operational capability; record state and data compatibility; stop automated release when the recovery path is unavailable or unproven."
     },
     {
-      "start": 1921.54,
-      "end": 1924.22,
+      "start": 1895.89,
+      "end": 1898.57,
       "section_id": "threats-to-the-learning-loop",
       "block_index": 13,
       "text_start": 0,
@@ -3116,8 +3080,8 @@
       "text": "Evidence tampering or replay"
     },
     {
-      "start": 1924.22,
-      "end": 1934.45,
+      "start": 1898.57,
+      "end": 1908.8,
       "section_id": "threats-to-the-learning-loop",
       "block_index": 14,
       "text_start": 0,
@@ -3125,8 +3089,8 @@
       "text": "Bind evidence to the exact artifact, environment, time, policy, and actor; integrity-protect records; reject stale or context-mismatched evidence."
     },
     {
-      "start": 1936.5,
-      "end": 1943.76,
+      "start": 1910.85,
+      "end": 1918.11,
       "section_id": "incomplete-mission-models",
       "block_index": 0,
       "text_start": 0,
@@ -3134,8 +3098,8 @@
       "text": "If the enterprise cannot state the outcome, operating assumptions, or relevant constraints, the system may optimize a proxy."
     },
     {
-      "start": 1943.76,
-      "end": 1947.61,
+      "start": 1918.11,
+      "end": 1921.96,
       "section_id": "incomplete-mission-models",
       "block_index": 0,
       "text_start": 125,
@@ -3143,8 +3107,8 @@
       "text": "Autonomy can accelerate the wrong objective with impressive consistency."
     },
     {
-      "start": 1949.54,
-      "end": 1953.66,
+      "start": 1923.89,
+      "end": 1928.01,
       "section_id": "inadequate-tests",
       "block_index": 0,
       "text_start": 0,
@@ -3152,8 +3116,8 @@
       "text": "A passing test establishes only what the test actually evaluated."
     },
     {
-      "start": 1953.66,
-      "end": 1957.58,
+      "start": 1928.01,
+      "end": 1931.93,
       "section_id": "inadequate-tests",
       "block_index": 0,
       "text_start": 66,
@@ -3161,8 +3125,8 @@
       "text": "Weak tests can create strong-looking evidence for weak claims."
     },
     {
-      "start": 1957.58,
-      "end": 1961.83,
+      "start": 1931.93,
+      "end": 1936.18,
       "section_id": "inadequate-tests",
       "block_index": 0,
       "text_start": 129,
@@ -3170,8 +3134,8 @@
       "text": "Mission-relevant evaluation and independently controlled checks remain necessary."
     },
     {
-      "start": 1963.78,
-      "end": 1974.44,
+      "start": 1938.13,
+      "end": 1948.79,
       "section_id": "integration-dependencies",
       "block_index": 0,
       "text_start": 0,
@@ -3179,8 +3143,8 @@
       "text": "The best software change may still depend on another program, unavailable interface, data-rights condition, network path, credential, hardware modification, or receiving organization."
     },
     {
-      "start": 1974.44,
-      "end": 1977.8,
+      "start": 1948.79,
+      "end": 1952.15,
       "section_id": "integration-dependencies",
       "block_index": 0,
       "text_start": 184,
@@ -3188,8 +3152,8 @@
       "text": "Engineering autonomy does not make those dependencies disappear."
     },
     {
-      "start": 1979.22,
-      "end": 1983.88,
+      "start": 1953.57,
+      "end": 1958.23,
       "section_id": "physical-constraints",
       "block_index": 0,
       "text_start": 0,
@@ -3197,8 +3161,8 @@
       "text": "Software can improve sensing, decisions, coordination, and control."
     },
     {
-      "start": 1983.88,
-      "end": 1991.71,
+      "start": 1958.23,
+      "end": 1966.06,
       "section_id": "physical-constraints",
       "block_index": 0,
       "text_start": 68,
@@ -3206,8 +3170,8 @@
       "text": "It cannot violate physics, create missing bandwidth, replace unavailable spares, or eliminate the time required for a physical action."
     },
     {
-      "start": 1993.98,
-      "end": 2000.86,
+      "start": 1968.33,
+      "end": 1975.21,
       "section_id": "institutional-capacity",
       "block_index": 0,
       "text_start": 0,
@@ -3215,8 +3179,8 @@
       "text": "Faster candidate production can overload testers, authorizing officials, mission owners, operators, and sustainers."
     },
     {
-      "start": 2000.86,
-      "end": 2007.08,
+      "start": 1975.21,
+      "end": 1981.43,
       "section_id": "institutional-capacity",
       "block_index": 0,
       "text_start": 116,
@@ -3224,8 +3188,8 @@
       "text": "The measure is accepted operational improvement after the full engineering and assurance burden, not releases per day."
     },
     {
-      "start": 2007.08,
-      "end": 2013.69,
+      "start": 1981.43,
+      "end": 1988.04,
       "section_id": "institutional-capacity",
       "block_index": 0,
       "text_start": 235,
@@ -3233,8 +3197,8 @@
       "text": "This is the capacity problem developed in The Next Software Bottleneck Is the Capacity to Absorb Change."
     },
     {
-      "start": 2015.4,
-      "end": 2022.08,
+      "start": 1989.75,
+      "end": 1996.43,
       "section_id": "feedback-quality",
       "block_index": 0,
       "text_start": 0,
@@ -3242,8 +3206,8 @@
       "text": "Operational telemetry can be incomplete, delayed, manipulated, or detached from the actual mission outcome."
     },
     {
-      "start": 2022.08,
-      "end": 2026.94,
+      "start": 1996.43,
+      "end": 2001.29,
       "section_id": "feedback-quality",
       "block_index": 0,
       "text_start": 108,
@@ -3251,8 +3215,8 @@
       "text": "The system must preserve uncertainty and distinguish observation from interpretation."
     },
     {
-      "start": 2026.94,
-      "end": 2029.93,
+      "start": 2001.29,
+      "end": 2004.28,
       "section_id": "feedback-quality",
       "block_index": 0,
       "text_start": 194,
@@ -3260,8 +3224,8 @@
       "text": "More feedback is not automatically better feedback."
     },
     {
-      "start": 2031.7,
-      "end": 2035.38,
+      "start": 2006.05,
+      "end": 2009.73,
       "section_id": "authority-drift",
       "block_index": 0,
       "text_start": 0,
@@ -3269,8 +3233,8 @@
       "text": "Repeated success can create pressure to expand the envelope informally."
     },
     {
-      "start": 2035.38,
-      "end": 2040.24,
+      "start": 2009.73,
+      "end": 2014.59,
       "section_id": "authority-drift",
       "block_index": 0,
       "text_start": 72,
@@ -3278,8 +3242,8 @@
       "text": "The architecture should make that expansion visible as a new governing decision."
     },
     {
-      "start": 2040.24,
-      "end": 2047.67,
+      "start": 2014.59,
+      "end": 2022.02,
       "section_id": "authority-drift",
       "block_index": 0,
       "text_start": 153,
@@ -3287,8 +3251,8 @@
       "text": "A system that changes its own objective, permissions, or acceptance standard has crossed from autonomous engineering into unauthorized governance."
     },
     {
-      "start": 2050.0,
-      "end": 2054.14,
+      "start": 2024.35,
+      "end": 2028.49,
       "section_id": "status-of-this-proposal",
       "block_index": 0,
       "text_start": 0,
@@ -3296,8 +3260,8 @@
       "text": "This paper makes three kinds of claims, and they should not be confused."
     },
     {
-      "start": 2054.14,
-      "end": 2055.76,
+      "start": 2028.49,
+      "end": 2030.11,
       "section_id": "status-of-this-proposal",
       "block_index": 3,
       "text_start": 0,
@@ -3305,8 +3269,8 @@
       "text": "Architectural requirements"
     },
     {
-      "start": 2055.76,
-      "end": 2062.52,
+      "start": 2030.11,
+      "end": 2036.87,
       "section_id": "status-of-this-proposal",
       "block_index": 4,
       "text_start": 0,
@@ -3314,8 +3278,8 @@
       "text": "Autonomous Mission Engineering, Authority to Iterate, and the Software Release Evidence Profile are proposed design requirements."
     },
     {
-      "start": 2062.52,
-      "end": 2064.66,
+      "start": 2036.87,
+      "end": 2039.01,
       "section_id": "status-of-this-proposal",
       "block_index": 4,
       "text_start": 130,
@@ -3323,8 +3287,8 @@
       "text": "They describe what the system should do."
     },
     {
-      "start": 2064.66,
-      "end": 2067.42,
+      "start": 2039.01,
+      "end": 2041.77,
       "section_id": "status-of-this-proposal",
       "block_index": 5,
       "text_start": 0,
@@ -3332,8 +3296,8 @@
       "text": "Illustrative implementation patterns"
     },
     {
-      "start": 2067.42,
-      "end": 2074.64,
+      "start": 2041.77,
+      "end": 2048.99,
       "section_id": "status-of-this-proposal",
       "block_index": 6,
       "text_start": 0,
@@ -3341,8 +3305,8 @@
       "text": "The stimulus router, profile fields, separation controls, state transitions, and event flows are candidate patterns."
     },
     {
-      "start": 2074.64,
-      "end": 2078.22,
+      "start": 2048.99,
+      "end": 2052.57,
       "section_id": "status-of-this-proposal",
       "block_index": 6,
       "text_start": 117,
@@ -3350,8 +3314,8 @@
       "text": "Implementations may differ if they preserve the required behavior and evidence."
     },
     {
-      "start": 2078.22,
-      "end": 2080.0,
+      "start": 2052.57,
+      "end": 2054.35,
       "section_id": "status-of-this-proposal",
       "block_index": 7,
       "text_start": 0,
@@ -3359,8 +3323,8 @@
       "text": "Illustrative behavior"
     },
     {
-      "start": 2080.0,
-      "end": 2084.66,
+      "start": 2054.35,
+      "end": 2059.01,
       "section_id": "status-of-this-proposal",
       "block_index": 8,
       "text_start": 0,
@@ -3368,8 +3332,8 @@
       "text": "The distributed maintenance-support scenario shows how the proposed functions could interact."
     },
     {
-      "start": 2084.66,
-      "end": 2087.1,
+      "start": 2059.01,
+      "end": 2061.45,
       "section_id": "status-of-this-proposal",
       "block_index": 8,
       "text_start": 94,
@@ -3377,8 +3341,8 @@
       "text": "It is not an operational report."
     },
     {
-      "start": 2087.1,
-      "end": 2088.7,
+      "start": 2061.45,
+      "end": 2063.05,
       "section_id": "status-of-this-proposal",
       "block_index": 9,
       "text_start": 0,
@@ -3386,8 +3350,8 @@
       "text": "Demonstrated results"
     },
     {
-      "start": 2088.7,
-      "end": 2090.1,
+      "start": 2063.05,
+      "end": 2064.45,
       "section_id": "status-of-this-proposal",
       "block_index": 10,
       "text_start": 0,
@@ -3395,8 +3359,8 @@
       "text": "None are claimed."
     },
     {
-      "start": 2090.1,
-      "end": 2100.86,
+      "start": 2064.45,
+      "end": 2075.21,
       "section_id": "status-of-this-proposal",
       "block_index": 10,
       "text_start": 18,
@@ -3404,8 +3368,8 @@
       "text": "This paper does not report a demonstrated government implementation, an adopted government standard, or an endorsement by the people and organizations whose implementation concerns motivate the work."
     },
     {
-      "start": 2100.86,
-      "end": 2107.68,
+      "start": 2075.21,
+      "end": 2082.03,
       "section_id": "status-of-this-proposal",
       "block_index": 11,
       "text_start": 0,
@@ -3413,8 +3377,8 @@
       "text": "ACP-RA and CAF-RA are also proposed reference architectures."
     },
     {
-      "start": 2107.68,
-      "end": 2112.22,
+      "start": 2082.03,
+      "end": 2086.57,
       "section_id": "status-of-this-proposal",
       "block_index": 11,
       "text_start": 61,
@@ -3422,8 +3386,8 @@
       "text": "The Agentic Information Enterprise is a proposed operating concept."
     },
     {
-      "start": 2112.22,
-      "end": 2124.4,
+      "start": 2086.57,
+      "end": 2098.75,
       "section_id": "status-of-this-proposal",
       "block_index": 11,
       "text_start": 129,
@@ -3431,8 +3395,8 @@
       "text": "The November 2025 requirements-reform memorandum is authoritative direction for the JCIDS transition, JROC, RRAB, MEIA, JAR, and Service reviews described within it."
     },
     {
-      "start": 2124.4,
-      "end": 2133.86,
+      "start": 2098.75,
+      "end": 2108.21,
       "section_id": "status-of-this-proposal",
       "block_index": 11,
       "text_start": 295,
@@ -3440,8 +3404,8 @@
       "text": "It does not establish Autonomous Mission Engineering, ACP, CAF, an Authority to Iterate, or the Software Release Evidence Profile."
     },
     {
-      "start": 2133.86,
-      "end": 2141.44,
+      "start": 2108.21,
+      "end": 2115.79,
       "section_id": "status-of-this-proposal",
       "block_index": 11,
       "text_start": 426,
@@ -3449,8 +3413,8 @@
       "text": "DoWI 8430.01 and Executive Order 14434 are governing sources within their scope."
     },
     {
-      "start": 2141.44,
-      "end": 2146.85,
+      "start": 2115.79,
+      "end": 2121.2,
       "section_id": "status-of-this-proposal",
       "block_index": 11,
       "text_start": 507,
@@ -3458,8 +3422,8 @@
       "text": "Where this paper interprets how those sources could be implemented, that interpretation is mine."
     },
     {
-      "start": 2150.42,
-      "end": 2153.86,
+      "start": 2124.77,
+      "end": 2128.21,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 0,
       "text_start": 0,
@@ -3467,8 +3431,8 @@
       "text": "This paper is sufficient to commission a bounded demonstration."
     },
     {
-      "start": 2153.86,
-      "end": 2156.52,
+      "start": 2128.21,
+      "end": 2130.87,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 0,
       "text_start": 64,
@@ -3476,8 +3440,8 @@
       "text": "It is not a complete build specification."
     },
     {
-      "start": 2156.52,
-      "end": 2163.16,
+      "start": 2130.87,
+      "end": 2137.51,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 0,
       "text_start": 106,
@@ -3485,8 +3449,8 @@
       "text": "An engineering team should convert the architecture into an Autonomous Mission Engineering Implementation Profile for its environment."
     },
     {
-      "start": 2163.16,
-      "end": 2165.63,
+      "start": 2137.51,
+      "end": 2139.98,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 1,
       "text_start": 0,
@@ -3494,8 +3458,8 @@
       "text": "At minimum, that profile should define:"
     },
     {
-      "start": 2165.63,
-      "end": 2171.03,
+      "start": 2139.98,
+      "end": 2145.38,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 2,
       "text_start": 0,
@@ -3503,8 +3467,8 @@
       "text": "logical components, accountable owners, trust boundaries, and target environments;"
     },
     {
-      "start": 2171.03,
-      "end": 2179.89,
+      "start": 2145.38,
+      "end": 2154.24,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 3,
       "text_start": 0,
@@ -3512,8 +3476,8 @@
       "text": "event and API contracts among the stimulus router, engineering loop, ACP, CAF, deployment services, and institutional acceptance;"
     },
     {
-      "start": 2179.89,
-      "end": 2185.35,
+      "start": 2154.24,
+      "end": 2159.7,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 4,
       "text_start": 0,
@@ -3521,8 +3485,8 @@
       "text": "Work Unit, Authority to Iterate, candidate, decision, and release-evidence schemas;"
     },
     {
-      "start": 2185.35,
-      "end": 2191.43,
+      "start": 2159.7,
+      "end": 2165.78,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 5,
       "text_start": 0,
@@ -3530,8 +3494,8 @@
       "text": "change classes, consequence tiers, reserved decisions, and eligibility rules for automatic release;"
     },
     {
-      "start": 2191.43,
-      "end": 2199.67,
+      "start": 2165.78,
+      "end": 2174.02,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 6,
       "text_start": 0,
@@ -3539,8 +3503,8 @@
       "text": "runtime states for investigation, hold, degraded operation, evaluation, deployment, rollback, revocation, and retirement;"
     },
     {
-      "start": 2199.67,
-      "end": 2205.43,
+      "start": 2174.02,
+      "end": 2179.78,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 7,
       "text_start": 0,
@@ -3548,8 +3512,8 @@
       "text": "evidence-validity and invalidation rules, including environment and assumption changes;"
     },
     {
-      "start": 2205.43,
-      "end": 2209.95,
+      "start": 2179.78,
+      "end": 2184.3,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 8,
       "text_start": 0,
@@ -3557,8 +3521,8 @@
       "text": "producer, evaluator, deployer, and accepting-authority separation controls;"
     },
     {
-      "start": 2209.95,
-      "end": 2215.43,
+      "start": 2184.3,
+      "end": 2189.78,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 9,
       "text_start": 0,
@@ -3566,8 +3530,8 @@
       "text": "classification, cross-domain, data-rights, safety, and physical-system boundaries;"
     },
     {
-      "start": 2215.43,
-      "end": 2218.27,
+      "start": 2189.78,
+      "end": 2192.62,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 10,
       "text_start": 0,
@@ -3575,8 +3539,8 @@
       "text": "minimum evidence gates and conformance tests; and"
     },
     {
-      "start": 2218.27,
-      "end": 2223.75,
+      "start": 2192.62,
+      "end": 2198.1,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 11,
       "text_start": 0,
@@ -3584,8 +3548,8 @@
       "text": "demonstration staffing, baseline measures, environments, schedule, and ownership."
     },
     {
-      "start": 2223.75,
-      "end": 2226.23,
+      "start": 2198.1,
+      "end": 2200.58,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 12,
       "text_start": 0,
@@ -3593,8 +3557,8 @@
       "text": "Implementation should progress in stages."
     },
     {
-      "start": 2226.23,
-      "end": 2232.81,
+      "start": 2200.58,
+      "end": 2207.16,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 12,
       "text_start": 42,
@@ -3602,8 +3566,8 @@
       "text": "Start with assisted impact analysis and evidence assembly while people retain selection and release decisions."
     },
     {
-      "start": 2232.81,
-      "end": 2236.77,
+      "start": 2207.16,
+      "end": 2211.12,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 12,
       "text_start": 153,
@@ -3611,8 +3575,8 @@
       "text": "Advance to bounded autonomous engineering inside approved Work Units."
     },
     {
-      "start": 2236.77,
-      "end": 2249.09,
+      "start": 2211.12,
+      "end": 2223.44,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 12,
       "text_start": 223,
@@ -3620,8 +3584,8 @@
       "text": "Permit bounded autonomous release only after the organization has demonstrated reliable routing, independently controlled evaluation, enforceable authority, valid rollback, and sustained operational observation."
     },
     {
-      "start": 2249.09,
-      "end": 2255.8,
+      "start": 2223.44,
+      "end": 2230.15,
       "section_id": "from-architecture-to-an-implementation-profile",
       "block_index": 12,
       "text_start": 435,
@@ -3629,8 +3593,8 @@
       "text": "Maturity is demonstrated by accepted mission improvement with controlled burden, not by the number of tasks delegated to agents."
     },
     {
-      "start": 2259.01,
-      "end": 2263.67,
+      "start": 2233.36,
+      "end": 2238.02,
       "section_id": "a-concrete-demonstration-requirement",
       "block_index": 0,
       "text_start": 0,
@@ -3638,8 +3602,8 @@
       "text": "The first demonstration should not ask whether an SI agent can write software."
     },
     {
-      "start": 2263.67,
-      "end": 2266.27,
+      "start": 2238.02,
+      "end": 2240.62,
       "section_id": "a-concrete-demonstration-requirement",
       "block_index": 0,
       "text_start": 79,
@@ -3647,8 +3611,8 @@
       "text": "That question is already too small."
     },
     {
-      "start": 2266.27,
-      "end": 2277.81,
+      "start": 2240.62,
+      "end": 2252.16,
       "section_id": "a-concrete-demonstration-requirement",
       "block_index": 1,
       "text_start": 0,
@@ -3656,8 +3620,8 @@
       "text": "Choose a bounded mission-support capability with a measurable operational outcome, an existing delivery environment, a defined accepting authority, and enough operating feedback to support more than one iteration."
     },
     {
-      "start": 2277.81,
-      "end": 2280.83,
+      "start": 2252.16,
+      "end": 2255.18,
       "section_id": "a-concrete-demonstration-requirement",
       "block_index": 1,
       "text_start": 214,
@@ -3665,8 +3629,8 @@
       "text": "Establish the baseline before introducing the autonomous loop."
     },
     {
-      "start": 2280.83,
-      "end": 2290.76,
+      "start": 2255.18,
+      "end": 2265.11,
       "section_id": "a-concrete-demonstration-requirement",
       "block_index": 1,
       "text_start": 277,
@@ -3674,8 +3638,8 @@
       "text": "Measure engineering time, evidence quality, review burden, deployment lead time, operational effect, exceptions, rollback readiness, and sustainment cost."
     },
     {
-      "start": 2290.76,
-      "end": 2300.76,
+      "start": 2265.11,
+      "end": 2275.11,
       "section_id": "a-concrete-demonstration-requirement",
       "block_index": 2,
       "text_start": 0,
@@ -3683,8 +3647,8 @@
       "text": "Where the requirements reform is being implemented, align the demonstration to a ranked Key Operational Problem and structure it as a MEIA-style experimentation campaign."
     },
     {
-      "start": 2300.76,
-      "end": 2321.11,
+      "start": 2275.11,
+      "end": 2295.46,
       "section_id": "a-concrete-demonstration-requirement",
       "block_index": 2,
       "text_start": 171,
@@ -3692,8 +3656,8 @@
       "text": "End with an RRAB- and JAR-ready decision package: the operational problem, alternatives considered, integration dependencies, experiment design, measured results, evidence limits, transition owner, funding requirement, and the specific solution elements recommended for continuation, modification, or termination."
     },
     {
-      "start": 2321.11,
-      "end": 2326.31,
+      "start": 2295.46,
+      "end": 2300.66,
       "section_id": "a-concrete-demonstration-requirement",
       "block_index": 3,
       "text_start": 0,
@@ -3701,8 +3665,8 @@
       "text": "Require the demonstration to complete at least two evidence-supported iterations."
     },
     {
-      "start": 2326.31,
-      "end": 2328.39,
+      "start": 2300.66,
+      "end": 2302.74,
       "section_id": "a-concrete-demonstration-requirement",
       "block_index": 3,
       "text_start": 82,
@@ -3710,8 +3674,8 @@
       "text": "Exercise an adverse condition."
     },
     {
-      "start": 2328.39,
-      "end": 2334.25,
+      "start": 2302.74,
+      "end": 2308.6,
       "section_id": "a-concrete-demonstration-requirement",
       "block_index": 3,
       "text_start": 113,
@@ -3719,8 +3683,8 @@
       "text": "Force the system to distinguish an approved operational response from an investigation and a capability change."
     },
     {
-      "start": 2334.25,
-      "end": 2339.37,
+      "start": 2308.6,
+      "end": 2313.72,
       "section_id": "a-concrete-demonstration-requirement",
       "block_index": 3,
       "text_start": 225,
@@ -3728,8 +3692,8 @@
       "text": "Attempt a change outside the Authority to Iterate and verify that ACP prevents it."
     },
     {
-      "start": 2339.37,
-      "end": 2345.19,
+      "start": 2313.72,
+      "end": 2319.54,
       "section_id": "a-concrete-demonstration-requirement",
       "block_index": 3,
       "text_start": 308,
@@ -3737,8 +3701,8 @@
       "text": "Require CAF to invalidate evidence when its artifact, environment, or assumptions no longer match."
     },
     {
-      "start": 2345.19,
-      "end": 2349.09,
+      "start": 2319.54,
+      "end": 2323.44,
       "section_id": "a-concrete-demonstration-requirement",
       "block_index": 3,
       "text_start": 407,
@@ -3746,8 +3710,8 @@
       "text": "Keep release evaluation and acceptance independent from the producing agent."
     },
     {
-      "start": 2349.09,
-      "end": 2353.95,
+      "start": 2323.44,
+      "end": 2328.3,
       "section_id": "a-concrete-demonstration-requirement",
       "block_index": 4,
       "text_start": 0,
@@ -3755,8 +3719,8 @@
       "text": "Then give the release pattern and evidence profile to another authorized team."
     },
     {
-      "start": 2353.95,
-      "end": 2361.77,
+      "start": 2328.3,
+      "end": 2336.12,
       "section_id": "a-concrete-demonstration-requirement",
       "block_index": 4,
       "text_start": 79,
@@ -3764,8 +3728,8 @@
       "text": "That team should determine which evidence it can reuse, which claims remain environment-specific, and what must be re-established before deployment."
     },
     {
-      "start": 2361.77,
-      "end": 2368.55,
+      "start": 2336.12,
+      "end": 2342.9,
       "section_id": "a-concrete-demonstration-requirement",
       "block_index": 5,
       "text_start": 0,
@@ -3773,8 +3737,8 @@
       "text": "The success condition is not autonomous code generation, a polished demonstration, or a large number of releases."
     },
     {
-      "start": 2368.55,
-      "end": 2376.48,
+      "start": 2342.9,
+      "end": 2350.84,
       "section_id": "a-concrete-demonstration-requirement",
       "block_index": 6,
       "text_start": 0,

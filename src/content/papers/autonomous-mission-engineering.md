@@ -5,7 +5,7 @@ date: 2026-12-17T09:00:00-05:00
 status: published
 pdfPath: /papers/autonomous-mission-engineering.pdf
 narrationPath: /audio/writing/autonomous-mission-engineering-narration.m4a
-narrationDurationSeconds: 2376.48
+narrationDurationSeconds: 2350.84
 narrationCuesPath: /narration/writing/autonomous-mission-engineering.json
 tags:
   - autonomous-mission-engineering
@@ -316,8 +316,6 @@ It also directs platforms and factories to produce and share machine-readable ev
 Those requirements support the profile's common core. They do not establish this proposed profile, prescribe its schema, or make evidence automatically sufficient for release. Shared evidence can reduce redundant reconstruction. It does not displace mission-specific judgment, operational testing, or an accountable decision.
 
 Section 3.6 identifies requirements concerning human responsibility and accountability, protection of government data, security validation of SI-generated code, approved SI applications and environments, reliable SI, component transparency, training, and design and implementation with SI. Its historical subsection titles use the earlier terms, including **“Security Validation of AI-Generated Code”** and **“AI Component Transparency.”** Those source titles are preserved here. [Executive Order 14434](https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/) directs the executive branch to use **Super Intelligence** and **SI** in current non-statutory documents while preserving historical documents.
-
-There is a source limitation. The PDF text extraction available during this review exposed the Section 3.6 titles but not the complete operative subsection text. I therefore use those titles to identify the relevant policy areas and do not claim specific Section 3.6 obligations beyond text I could verify. Any implementation mapping should be checked against the authoritative complete instruction and subsequent implementation guidance.
 
 ## Illustrative Scenario: Distributed Maintenance Support
 

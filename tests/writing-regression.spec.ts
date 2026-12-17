@@ -109,7 +109,7 @@ test.describe('writing controls regression', () => {
 		await expect(narration).toHaveCount(1);
 		await expect(narration).toContainText('Narration');
 		await expect(narration).toContainText('Read by Adam Boas');
-		await expect(narration).toContainText('39:36');
+		await expect(narration).toContainText('39:11');
 		await expect(narration).not.toContainText(/AI-generated|synthetic/i);
 		const narrationSource = await narration.locator('source').getAttribute('src');
 		expect(narrationSource).toMatch(/\/audio\/writing\/autonomous-mission-engineering-narration\.m4a$/);
@@ -219,7 +219,7 @@ test.describe('writing controls regression', () => {
 			kind: 'author-narration',
 			label: 'Narration',
 			description: 'Read by Adam Boas',
-			duration_seconds: 2376.48,
+			duration_seconds: 2350.84,
 			voice: 'Adam Boas',
 		});
 		expect(narrationEntry.audio_tracks[0]).not.toHaveProperty('synthetic_voice');
@@ -440,7 +440,7 @@ test.describe('writing controls regression', () => {
 
 	test('all narrated papers resolve every published sentence range', async ({ page }) => {
 		for (const paper of [
-			{ slug: 'autonomous-mission-engineering', sentences: 396 },
+			{ slug: 'autonomous-mission-engineering', sentences: 392 },
 			{ slug: 'acp-ra', sentences: 723 },
 			{ slug: 'caf-ra', sentences: 382 },
 			{ slug: 'capacity-to-absorb-change', sentences: 110 },
