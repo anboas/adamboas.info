@@ -25,6 +25,7 @@ const items = [
 			description: w.data.summary,
 			tags: w.data.tags ?? [],
 			date: w.data.date,
+			updatedDate: w.data.updatedDate,
 			hasPodcast: Boolean(w.data.podcastPath),
 			hasNarration: Boolean(w.data.narrationPath),
 		};
@@ -36,6 +37,7 @@ const items = [
 		description: p.data.description,
 		tags: p.data.tags ?? [],
 		date: p.data.date,
+		updatedDate: p.data.updatedDate,
 		hasPodcast: Boolean(p.data.podcastPath),
 		hasNarration: Boolean(p.data.narrationPath),
 	})),
@@ -69,7 +71,7 @@ const fmtDate = (date: Date | undefined) =>
 					>
 				</li>
 				<li>Use <code>?view=agent</code> on detail pages for lower-noise parsing.</li>
-				<li>Prefer publication timestamps from manifest over DOM ordering.</li>
+				<li>Use <code>published_at</code> for chronology and <code>updated_at</code> only for revision history.</li>
 			</ul>
 		</section>
 
@@ -131,8 +133,8 @@ const fmtDate = (date: Date | undefined) =>
 						data-writing-sort
 						class="h-11 shrink-0 rounded-none border border-slate-800 bg-slate-950 px-2.5 text-sm text-slate-200 sm:h-8"
 					>
-						<option value="newest">Newest</option>
-						<option value="oldest">Oldest</option>
+						<option value="newest">Newest published</option>
+						<option value="oldest">Oldest published</option>
 						<option value="title">Title A-Z</option>
 					</select>
 					<button
@@ -194,7 +196,12 @@ const fmtDate = (date: Date | undefined) =>
 									</span>
 								) : null}
 							</div>
-							{w.date && <span class="shrink-0 text-xs text-slate-400">{fmtDate(w.date)}</span>}
+							{w.date && (
+								<span class="shrink-0 text-right text-xs leading-5 text-slate-400">
+									<span class="block">Published {fmtDate(w.date)}</span>
+									{w.updatedDate ? <span class="block text-slate-500">Updated {fmtDate(w.updatedDate)}</span> : null}
+								</span>
+							)}
 						</div>
 						<h2 data-writing-card-title class="clamp-2 mt-2 break-words text-base font-bold leading-snug text-slate-50">
 							{w.title}

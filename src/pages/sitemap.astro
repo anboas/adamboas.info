@@ -11,6 +11,7 @@ type WritingItem = {
 	title: string;
 	type: 'paper' | 'memo' | 'note';
 	date: Date | null;
+	updatedDate: Date | null;
 	pageHref: string;
 	pdfHref: string | null;
 	pdfMetaText: string | null;
@@ -33,6 +34,7 @@ const writing = await Promise.all(
 				title: w.data.title,
 				type: w.data.type,
 				date: w.data.date ?? null,
+				updatedDate: w.data.updatedDate ?? null,
 				pageHref: `/writing/${w.id.split('/').pop()}/`,
 				pdfHref: w.data.pdfPath ?? null,
 				pdfMetaText: formatPdfMeta(meta),
@@ -49,6 +51,7 @@ const papers = await Promise.all(
 				title: p.data.title,
 				type: 'paper' as const,
 				date: p.data.date ?? null,
+				updatedDate: p.data.updatedDate ?? null,
 				pageHref: `/writing/${p.id}/`,
 				pdfHref: p.data.pdfPath ?? null,
 				pdfMetaText: formatPdfMeta(meta),
@@ -188,7 +191,10 @@ const resumePdfMetaText = [formatPdfMeta(await getPdfMeta(resumePdfPath)), `Clea
 										>
 											{item.type}
 										</span>
-										{item.date && <span class="type-date">{item.date.toISOString().slice(0, 10)}</span>}
+										{item.date && <span class="type-date">Published {item.date.toISOString().slice(0, 10)}</span>}
+										{item.updatedDate && (
+											<span class="type-date">Updated {item.updatedDate.toISOString().slice(0, 10)}</span>
+										)}
 									</div>
 								</div>
 								<div class="flex shrink-0 flex-wrap items-center gap-3 text-sm">

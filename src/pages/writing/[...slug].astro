@@ -204,7 +204,7 @@ if (kind === 'paper') {
 	currentDescriptionForSchema = paper.data.description ?? '';
 	currentTagsForSchema = paper.data.tags ?? [];
 	currentPublishedIso = toIsoIfDate(paper.data.date);
-	currentModifiedIso = currentPublishedIso;
+	currentModifiedIso = toIsoIfDate(paper.data.updatedDate) ?? currentPublishedIso;
 	currentAdditionalSchemaType = 'Report';
 	const paperTextSource = paperGeneratedHtml ? stripHtml(paperGeneratedHtml) : String(paper.body ?? '');
 	currentReadMinutes = estimateReadMinutes(paperTextSource);
@@ -224,7 +224,7 @@ if (kind === 'paper') {
 	currentDescriptionForSchema = writingItem.data.summary ?? '';
 	currentTagsForSchema = writingItem.data.tags ?? [];
 	currentPublishedIso = toIsoIfDate(writingItem.data.date);
-	currentModifiedIso = currentPublishedIso;
+	currentModifiedIso = toIsoIfDate(writingItem.data.updatedDate) ?? currentPublishedIso;
 	currentAdditionalSchemaType = null;
 	if (writingItem.data.type === 'memo' || writingItem.data.type === 'note') {
 		const artifactKind = writingItem.data.type === 'memo' ? 'memos' : 'notes';
@@ -254,7 +254,12 @@ const audioObjects = currentAudioTracks.map((track) => ({
 }));
 ---
 
-<SiteLayout title={title} description={description} image={pageImage}>
+<SiteLayout
+	title={title}
+	description={description}
+	image={pageImage}
+	article={{ publishedTime: currentPublishedIso, modifiedTime: currentModifiedIso }}
+>
 	<StickyBrowseBar active="writing" />
 	<script
 		type="application/ld+json"
@@ -369,8 +374,15 @@ const audioObjects = currentAudioTracks.map((track) => ({
 								<h1 class="text-2xl font-semibold text-slate-50">{paper.data.title}</h1>
 								{paper.data.description && <p class="mt-2 text-slate-300">{paper.data.description}</p>}
 								{paper.data.date && (
-									<div class="mt-2 flex flex-wrap items-center gap-2 text-sm text-slate-400">
-										<span>{formatReadableDate(paper.data.date)}</span>
+									<div class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-400">
+										<span data-writing-published>
+											Published <time datetime={currentPublishedIso}>{formatReadableDate(paper.data.date)}</time>
+										</span>
+										{paper.data.updatedDate ? (
+											<span data-writing-updated>
+												Updated <time datetime={currentModifiedIso}>{formatReadableDate(paper.data.updatedDate)}</time>
+											</span>
+										) : null}
 										{currentReadMinutes ? <span>· {currentReadMinutes} min read</span> : null}
 										<PageViewsChip pathname={withBase(`/writing/${paper.id}/`)} />
 									</div>
@@ -533,8 +545,16 @@ const audioObjects = currentAudioTracks.map((track) => ({
 								<h1 class="text-2xl font-semibold text-slate-50">{writingItem.data.title}</h1>
 								{writingItem.data.summary && <p class="mt-2 text-slate-300">{writingItem.data.summary}</p>}
 								{writingItem.data.date && (
-									<div class="mt-2 flex flex-wrap items-center gap-2 text-sm text-slate-400">
-										<span>{formatReadableDate(writingItem.data.date)}</span>
+									<div class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-400">
+										<span data-writing-published>
+											Published <time datetime={currentPublishedIso}>{formatReadableDate(writingItem.data.date)}</time>
+										</span>
+										{writingItem.data.updatedDate ? (
+											<span data-writing-updated>
+												Updated{' '}
+												<time datetime={currentModifiedIso}>{formatReadableDate(writingItem.data.updatedDate)}</time>
+											</span>
+										) : null}
 										{currentReadMinutes ? <span>· {currentReadMinutes} min read</span> : null}
 										<PageViewsChip pathname={withBase(`/writing/${writingItem.id.split('/').pop()}/`)} />
 									</div>

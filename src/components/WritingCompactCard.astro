@@ -10,6 +10,7 @@ type Item = {
 	hasPodcast?: boolean;
 	hasNarration?: boolean;
 	date?: Date;
+	updatedDate?: Date;
 };
 
 const { item, showTopicCount = true } = Astro.props as { item: Item; showTopicCount?: boolean };
@@ -17,6 +18,9 @@ const href = withBase(`/writing/${item.slug}/`);
 const tagCount = item.tags?.length ?? 0;
 const dateLabel = item.date
 	? item.date.toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })
+	: null;
+const updatedDateLabel = item.updatedDate
+	? item.updatedDate.toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })
 	: null;
 ---
 
@@ -49,7 +53,14 @@ const dateLabel = item.date
 				) : null
 			}
 		</div>
-		{dateLabel ? <span class="shrink-0 text-[11px] text-slate-500">{dateLabel}</span> : null}
+		{
+			dateLabel ? (
+				<span class="shrink-0 text-right text-[11px] leading-4 text-slate-500">
+					<span class="block">Published {dateLabel}</span>
+					{updatedDateLabel ? <span class="block">Updated {updatedDateLabel}</span> : null}
+				</span>
+			) : null
+		}
 	</div>
 	<h3 data-writing-card-title class="clamp-2 mt-2 break-words text-sm font-bold leading-snug text-slate-50">
 		{item.title}

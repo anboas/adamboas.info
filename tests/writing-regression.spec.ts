@@ -96,6 +96,17 @@ test.describe('writing controls regression', () => {
 		await expect(page.locator('h1')).toHaveText(
 			'Autonomous Mission Engineering: Turning Intent and Feedback Into Capability',
 		);
+		await expect(page.locator('[data-writing-published]')).toHaveText('Published Dec 8, 2026');
+		await expect(page.locator('[data-writing-updated]')).toHaveText('Updated Dec 17, 2026');
+		await expect(page.locator('meta[property="og:type"]')).toHaveAttribute('content', 'article');
+		await expect(page.locator('meta[property="article:published_time"]')).toHaveAttribute(
+			'content',
+			'2026-12-08T22:00:00.000Z',
+		);
+		await expect(page.locator('meta[property="article:modified_time"]')).toHaveAttribute(
+			'content',
+			'2026-12-17T14:00:00.000Z',
+		);
 		await expect(page.locator('#route-the-stimulus-before-changing-the-capability')).toBeVisible();
 		await expect(page.locator('#use-requirements-reform-as-the-institutional-entry-point')).toBeVisible();
 		await expect(page.locator('#use-requirements-reform-as-the-institutional-entry-point')).toContainText(
@@ -136,6 +147,32 @@ test.describe('writing controls regression', () => {
 			() => document.documentElement.scrollWidth - document.documentElement.clientWidth,
 		);
 		expect(overflow).toBeLessThanOrEqual(1);
+
+		const articleSchema = (await page.locator('script[type="application/ld+json"]').allTextContents())
+			.map((value) => JSON.parse(value))
+			.find((value) => value['@type'] === 'Article');
+		expect(articleSchema.datePublished).toBe('2026-12-08T22:00:00.000Z');
+		expect(articleSchema.dateModified).toBe('2026-12-17T14:00:00.000Z');
+
+		const manifestResponse = await page.request.get(`${BASE}/writing/manifest.json`);
+		expect(manifestResponse.ok()).toBeTruthy();
+		const manifest = await manifestResponse.json();
+		expect(manifest.schema_version).toBe('1.5');
+		const manifestEntry = manifest.entries.find(
+			(entry: { id: string }) => entry.id === 'autonomous-mission-engineering',
+		);
+		expect(manifestEntry.published_at).toBe('2026-12-08T22:00:00.000Z');
+		expect(manifestEntry.updated_at).toBe('2026-12-17T14:00:00.000Z');
+		const publishedTimes = manifest.entries.map((entry: { published_at: string }) => Date.parse(entry.published_at));
+		expect(publishedTimes).toEqual([...publishedTimes].sort((a, b) => b - a));
+
+		const rssResponse = await page.request.get(`${BASE}/rss.xml`);
+		expect(rssResponse.ok()).toBeTruthy();
+		const rss = await rssResponse.text();
+		const ameItem = rss
+			.match(/<item>[\s\S]*?<\/item>/g)
+			?.find((item) => item.includes('<title>Autonomous Mission Engineering:'));
+		expect(ameItem).toContain('<pubDate>Tue, 08 Dec 2026 22:00:00 GMT</pubDate>');
 	});
 
 	test('Autonomous Mission Engineering router heading stays inside its card', async ({ page }) => {
@@ -200,7 +237,7 @@ test.describe('writing controls regression', () => {
 		const manifestResponse = await page.request.get(`${BASE}/writing/manifest.json`);
 		expect(manifestResponse.ok()).toBeTruthy();
 		const manifest = await manifestResponse.json();
-		expect(manifest.schema_version).toBe('1.4');
+		expect(manifest.schema_version).toBe('1.5');
 		const narrationEntry = manifest.entries.find(
 			(entry: { id: string }) => entry.id === 'autonomous-mission-engineering',
 		);

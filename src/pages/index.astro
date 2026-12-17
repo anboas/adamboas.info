@@ -34,6 +34,7 @@ const homepageWriting = [
 		hasPodcast: Boolean(w.data.podcastPath),
 		hasNarration: Boolean(w.data.narrationPath),
 		date: w.data.date,
+		updatedDate: w.data.updatedDate,
 	})),
 	...papers.map((p) => ({
 		slug: p.id,
@@ -44,6 +45,7 @@ const homepageWriting = [
 		hasPodcast: Boolean(p.data.podcastPath),
 		hasNarration: Boolean(p.data.narrationPath),
 		date: p.data.date,
+		updatedDate: p.data.updatedDate,
 	})),
 ]
 	.filter((x) => !!x.slug)

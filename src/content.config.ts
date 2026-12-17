@@ -22,6 +22,7 @@ const writing = defineCollection({
 			.object({
 				title: z.string(),
 				date: z.coerce.date(),
+				updatedDate: z.coerce.date().optional(),
 				summary: z.string().optional(),
 				status: z.enum(['draft', 'published']).default('published'),
 				type: z.enum(['note', 'memo']),
@@ -34,6 +35,11 @@ const writing = defineCollection({
 				tags: z.array(z.string()).default([]),
 			})
 			.superRefine((data, ctx) => {
+				if (data.updatedDate && data.updatedDate < data.date)
+					ctx.addIssue({
+						code: z.ZodIssueCode.custom,
+						message: 'updatedDate must be on or after the publication date',
+					});
 				if (data.status === 'published') {
 					if (!data.summary || !data.summary.trim())
 						ctx.addIssue({ code: z.ZodIssueCode.custom, message: 'published writing must have summary' });
@@ -52,6 +58,7 @@ const papers = defineCollection({
 				title: z.string(),
 				description: z.string().optional(),
 				date: z.coerce.date().optional(),
+				updatedDate: z.coerce.date().optional(),
 				status: z.enum(['draft', 'published']).default('published'),
 				pdfPath: z.string().optional(), // e.g. /papers/agentic-force-creation.pdf
 				podcastPath: z.string().optional(), // e.g. /audio/writing/example-podcast.m4a
@@ -62,6 +69,11 @@ const papers = defineCollection({
 				tags: z.array(z.string()).default([]),
 			})
 			.superRefine((data, ctx) => {
+				if (data.date && data.updatedDate && data.updatedDate < data.date)
+					ctx.addIssue({
+						code: z.ZodIssueCode.custom,
+						message: 'updatedDate must be on or after the publication date',
+					});
 				if (data.status === 'published') {
 					if (!data.description || !data.description.trim())
 						ctx.addIssue({ code: z.ZodIssueCode.custom, message: 'published papers must have description' });

@@ -39,6 +39,7 @@ const items = [
 			title: w.data.title,
 			description: w.data.summary,
 			date: w.data.date,
+			updatedDate: w.data.updatedDate,
 		})),
 	...papers
 		.filter((p) => (p.data.tags ?? []).some((entry) => tagAliases.has(entry) || slugifyTag(entry) === slug))
@@ -48,6 +49,7 @@ const items = [
 			title: p.data.title,
 			description: p.data.description,
 			date: p.data.date,
+			updatedDate: p.data.updatedDate,
 		})),
 ].sort((a, b) => (b.date?.valueOf?.() ?? 0) - (a.date?.valueOf?.() ?? 0));
 
@@ -97,7 +99,12 @@ const fmtDate = (date: Date | undefined) =>
 							</div>
 							{w.description && <p class="mt-2 text-sm text-slate-300">{w.description}</p>}
 						</div>
-						{w.date && <span class="shrink-0 text-xs text-slate-400">{fmtDate(w.date)}</span>}
+						{w.date && (
+							<span class="shrink-0 text-right text-xs leading-5 text-slate-400">
+								<span class="block">Published {fmtDate(w.date)}</span>
+								{w.updatedDate ? <span class="block text-slate-500">Updated {fmtDate(w.updatedDate)}</span> : null}
+							</span>
+						)}
 					</div>
 				</a>
 			))

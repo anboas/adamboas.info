@@ -41,7 +41,12 @@ const checks = [
 		validate: validateChanges,
 	},
 	{ path: '/changes.jsonl', type: 'jsonl', minLines: 1, validate: validateChangesJsonl },
-	{ path: '/writing/manifest.json', type: 'json', requiredKeys: ['schema_version', 'entries', 'count'] },
+	{
+		path: '/writing/manifest.json',
+		type: 'json',
+		requiredKeys: ['schema_version', 'entries', 'count'],
+		validate: validateWritingManifest,
+	},
 	{
 		path: '/courses/manifest.json',
 		type: 'json',
@@ -400,6 +405,29 @@ function validateWritingSurface(data) {
 	assertAbsUrl(data.primary_manifest, '/writing/agent.json primary_manifest');
 	assertHasEndpointWithPath(data.related_endpoints, '/changes.jsonl', '/writing/agent.json related_endpoints');
 	assert(data.crawl_hints?.refresh_hint === 'daily', '/writing/agent.json refresh_hint should be daily');
+	assert(
+		data.crawl_hints?.ordering_semantics === 'published_at',
+		'/writing/agent.json ordering_semantics must use published_at',
+	);
+}
+
+function validateWritingManifest(data) {
+	assert(data.schema_version === '1.5', '/writing/manifest.json schema_version must be 1.5');
+	assert(Array.isArray(data.entries), '/writing/manifest.json entries must be an array');
+	assert(data.entries.length === data.count, '/writing/manifest.json count must match entries');
+	let previousPublished = Number.POSITIVE_INFINITY;
+	for (const entry of data.entries) {
+		const published = Date.parse(entry.published_at);
+		assert(Number.isFinite(published), `/writing/manifest.json invalid published_at for ${entry.id}`);
+		assert(published <= previousPublished, '/writing/manifest.json must be ordered by published_at descending');
+		previousPublished = published;
+		assert('updated_at' in entry, `/writing/manifest.json missing updated_at for ${entry.id}`);
+		if (entry.updated_at !== null) {
+			const updated = Date.parse(entry.updated_at);
+			assert(Number.isFinite(updated), `/writing/manifest.json invalid updated_at for ${entry.id}`);
+			assert(updated >= published, `/writing/manifest.json updated_at precedes published_at for ${entry.id}`);
+		}
+	}
 }
 
 function validateCourseManifest(data) {

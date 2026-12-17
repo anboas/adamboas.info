@@ -28,6 +28,18 @@ function asArray(x) {
 	return [];
 }
 
+function checkDateOrder(file, data) {
+	if (data.updatedDate === undefined) return;
+	if (!isValidDate(data.updatedDate)) {
+		fail(`${file}: invalid updatedDate`);
+		return;
+	}
+	if (!isValidDate(data.date)) return;
+	const published = new Date(data.date).valueOf();
+	const updated = new Date(data.updatedDate).valueOf();
+	if (updated < published) fail(`${file}: updatedDate must be on or after date`);
+}
+
 function checkCommon(file, data) {
 	if (!isNonEmptyString(data.title)) fail(`${file}: missing/empty title`);
 	if (!data.status) fail(`${file}: missing status`);
@@ -38,6 +50,7 @@ function checkCommon(file, data) {
 
 function checkWriting(file, data) {
 	checkCommon(file, data);
+	checkDateOrder(file, data);
 	if (!['note', 'memo'].includes(data.type)) fail(`${file}: writing.type must be note|memo`);
 	if (!isValidDate(data.date)) fail(`${file}: missing/invalid date`);
 	if (data.status === 'published' && !isNonEmptyString(data.summary))
@@ -50,6 +63,7 @@ function checkWriting(file, data) {
 
 function checkPaper(file, data) {
 	checkCommon(file, data);
+	checkDateOrder(file, data);
 	// papers allow optional date in schema, but require it when published for SEO.
 	if (data.status === 'published' && !isValidDate(data.date)) fail(`${file}: published papers must have date`);
 	if (data.status === 'published' && !isNonEmptyString(data.description))

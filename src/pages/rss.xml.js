@@ -24,9 +24,10 @@ export async function GET(context) {
 		.map((p) => ({
 			title: p.data.title,
 			description: p.data.description ?? '',
-			pubDate: p.data.date ?? new Date(),
+			pubDate: p.data.date,
 			link: `${new URL(`writing/${p.id}/`, context.site).toString()}`,
-		}));
+		}))
+		.filter((item) => item.pubDate);
 
 	const items = [...writingItems, ...paperItems].sort((a, b) => b.pubDate.valueOf() - a.pubDate.valueOf());
 

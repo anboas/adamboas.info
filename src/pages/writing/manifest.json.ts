@@ -52,6 +52,7 @@ export const GET: APIRoute = async () => {
 				summary: w.data.summary,
 				tags: w.data.tags ?? [],
 				published_at: isoDate(w.data.date),
+				updated_at: isoDate(w.data.updatedDate),
 				url: absoluteUrl(`/writing/${slug}/`),
 				og_image: absoluteUrl(`/og/writing/${slug}.png`),
 				...audioMetadata(w.data),
@@ -68,6 +69,7 @@ export const GET: APIRoute = async () => {
 			summary: p.data.description,
 			tags: p.data.tags ?? [],
 			published_at: isoDate(p.data.date),
+			updated_at: isoDate(p.data.updatedDate),
 			url: absoluteUrl(`/writing/${p.id}/`),
 			og_image: absoluteUrl(`/og/writing/${p.id}.png`),
 			...audioMetadata(p.data),
@@ -81,7 +83,7 @@ export const GET: APIRoute = async () => {
 	});
 
 	const payload = {
-		schema_version: '1.4',
+		schema_version: '1.5',
 		generated_at: new Date().toISOString(),
 		count: entries.length,
 		entries,

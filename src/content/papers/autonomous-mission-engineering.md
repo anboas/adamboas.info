@@ -1,7 +1,8 @@
 ---
 title: "Autonomous Mission Engineering: Turning Intent and Feedback Into Capability"
 description: "A proposed architecture for continuously translating mission intent and operational feedback into evidence-supported software capability within established authority."
-date: 2026-12-17T09:00:00-05:00
+date: 2026-12-08T17:00:00-05:00
+updatedDate: 2026-12-17T09:00:00-05:00
 status: published
 pdfPath: /papers/autonomous-mission-engineering.pdf
 narrationPath: /audio/writing/autonomous-mission-engineering-narration.m4a

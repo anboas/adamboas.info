@@ -20,6 +20,8 @@ export const GET: APIRoute = () => {
 			refresh_hint: 'daily',
 			prefer_manifest_ordering: true,
 			prefer_canonical: true,
+			ordering_semantics: 'published_at',
+			revision_semantics: 'updated_at does not change publication ordering',
 		},
 	};
 
