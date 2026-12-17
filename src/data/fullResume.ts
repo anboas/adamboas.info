@@ -28,14 +28,14 @@ export const fullResumeProfile = {
 };
 
 export const fullResumeSummary = [
-	'Senior solutions architect and acting emerging markets lead who connects enterprise direction, business-unit plans, customer access, technical differentiation, investment choices, and delivery capacity into executable defense growth priorities.',
+	'Director of Technical Strategy who connects enterprise direction, business-unit plans, customer access, technical differentiation, investment choices, and delivery capacity into executable defense growth priorities.',
 	'Operates across the full growth lifecycle: market and account development, opportunity qualification, technical capture, solution architecture, acquisition pathways, mission transition, and business-development integration.',
 ];
 
 export const fullResumeExperience: FullResumeRole[] = [
 	{
 		company: 'Sabre Systems',
-		title: 'Senior Solutions Architect and Acting Emerging Markets Lead',
+		title: 'Director of Technical Strategy',
 		period: '2026 - present',
 		summary:
 			'Shape growth priorities across enterprise and business-unit portfolios, connecting market development, customer and partner engagement, technical capture, solution architecture, investment planning, acquisition pathways, and mission transition across defense markets.',

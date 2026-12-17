@@ -21,7 +21,7 @@ export const experience: ExperienceItem[] = [
 	{
 		slug: 'sabre-systems-solutions-architect-2026',
 		company: 'Sabre Systems',
-		title: 'Senior Solutions Architect and Acting Emerging Markets Lead',
+		title: 'Director of Technical Strategy',
 		period: '2026 - present',
 		summary:
 			'Shape enterprise and business-unit growth priorities across emerging defense markets by connecting customer and partner development, opportunity qualification, technical capture, solution architecture, investment planning, acquisition pathways, and mission transition to executable delivery.',

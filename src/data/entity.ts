@@ -2,7 +2,7 @@ export const PERSON_NAME = 'Adam Boas';
 export const PERSON_ID = 'https://www.adamboas.com/#person';
 export const PERSON_HOME_URL = 'https://www.adamboas.com/';
 export const PERSON_PROFILE_URL = 'https://www.adamboas.com/profile/';
-export const PERSON_JOB_TITLE = 'Defense Technology Strategist & Solutions Architect';
+export const PERSON_JOB_TITLE = 'Director of Technical Strategy';
 
 export const PERSON_DESCRIPTION =
 	'I connect policy, mission engineering, software, data, AI, acquisition, and delivery systems to move mission capability from strategic intent to operational use.';

@@ -4,6 +4,9 @@ const BASE = process.env.SITE_BASE || 'http://127.0.0.1:4321';
 
 test.describe('career state', () => {
 	test('profile and experience show Sabre current role and ended KBR stint', async ({ page }) => {
+		await page.goto(`${BASE}/`, { waitUntil: 'domcontentloaded' });
+		await expect(page.getByText('Director of Technical Strategy', { exact: true }).first()).toBeVisible();
+
 		await page.goto(`${BASE}/profile/`, { waitUntil: 'domcontentloaded' });
 
 		const structuredData = await page.evaluate(() =>
@@ -16,7 +19,7 @@ test.describe('career state', () => {
 			}),
 		);
 		const personSchema = structuredData.find(
-			(item): item is { worksFor?: { name?: string } } =>
+			(item): item is { jobTitle?: string; worksFor?: { name?: string } } =>
 				typeof item === 'object' && item !== null && '@type' in item && item['@type'] === 'Person',
 		);
 		const experienceSchema = structuredData.find(
@@ -24,14 +27,12 @@ test.describe('career state', () => {
 				typeof item === 'object' && item !== null && 'name' in item && item.name === 'Adam Boas Experience',
 		);
 
+		expect(personSchema?.jobTitle).toBe('Director of Technical Strategy');
 		expect(personSchema?.worksFor?.name).toBe('Sabre Systems');
-		expect(experienceSchema?.itemListElement?.[0]?.name).toBe(
-			'Sabre Systems — Senior Solutions Architect and Acting Emerging Markets Lead',
-		);
+		expect(experienceSchema?.itemListElement?.[0]?.name).toBe('Sabre Systems — Director of Technical Strategy');
 		await expect(
 			page.locator('p').filter({
-				hasText:
-					'Sabre Systems Senior Solutions Architect and Acting Emerging Markets Lead, shaping enterprise and business-unit growth priorities',
+				hasText: 'Sabre Systems Director of Technical Strategy, shaping enterprise and business-unit growth priorities',
 			}),
 		).toBeVisible();
 		await expect(page.getByRole('cell', { name: 'Sabre Systems' })).toBeVisible();
@@ -47,9 +48,14 @@ test.describe('career state', () => {
 			waitUntil: 'domcontentloaded',
 		});
 		await expect(page.getByRole('heading', { name: 'Sabre Systems' })).toBeVisible();
-		await expect(
-			page.locator('p').filter({ hasText: /^Senior Solutions Architect and Acting Emerging Markets Lead$/ }),
-		).toBeVisible();
+		await expect(page.locator('p').filter({ hasText: /^Director of Technical Strategy$/ })).toBeVisible();
 		await expect(page.getByText('Senior Technical Strategist / Solutions Architect')).toHaveCount(0);
+
+		await page.goto(`${BASE}/full/`, { waitUntil: 'domcontentloaded' });
+		const currentFullRole = page.locator('.resume-role').first().getByRole('heading', { level: 3 });
+		await expect(currentFullRole).toContainText('Sabre Systems');
+		await expect(currentFullRole).toContainText('Director of Technical Strategy');
+		await expect(page.getByText(/Director of Technical Strategy who connects enterprise direction/)).toBeVisible();
+		await expect(page.getByText('Senior Solutions Architect and Acting Emerging Markets Lead')).toHaveCount(0);
 	});
 });
