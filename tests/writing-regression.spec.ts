@@ -97,7 +97,7 @@ test.describe('writing controls regression', () => {
 			'Autonomous Mission Engineering: Turning Intent and Feedback Into Capability',
 		);
 		await expect(page.locator('[data-writing-published]')).toHaveText('Published Dec 8, 2026');
-		await expect(page.locator('[data-writing-updated]')).toHaveText('Updated Dec 17, 2026');
+		await expect(page.locator('[data-writing-updated]')).toHaveText('Updated Dec 18, 2026');
 		await expect(page.locator('meta[property="og:type"]')).toHaveAttribute('content', 'article');
 		await expect(page.locator('meta[property="article:published_time"]')).toHaveAttribute(
 			'content',
@@ -105,7 +105,7 @@ test.describe('writing controls regression', () => {
 		);
 		await expect(page.locator('meta[property="article:modified_time"]')).toHaveAttribute(
 			'content',
-			'2026-12-17T14:00:00.000Z',
+			'2026-12-18T14:00:00.000Z',
 		);
 		await expect(page.locator('#route-the-stimulus-before-changing-the-capability')).toBeVisible();
 		await expect(page.locator('#use-requirements-reform-as-the-institutional-entry-point')).toBeVisible();
@@ -120,7 +120,7 @@ test.describe('writing controls regression', () => {
 		await expect(narration).toHaveCount(1);
 		await expect(narration).toContainText('Narration');
 		await expect(narration).toContainText('Read by Adam Boas');
-		await expect(narration).toContainText('39:11');
+		await expect(narration).toContainText('39:19');
 		await expect(narration).not.toContainText(/AI-generated|synthetic/i);
 		const narrationSource = await narration.locator('source').getAttribute('src');
 		expect(narrationSource).toMatch(/\/audio\/writing\/autonomous-mission-engineering-narration\.m4a$/);
@@ -152,7 +152,7 @@ test.describe('writing controls regression', () => {
 			.map((value) => JSON.parse(value))
 			.find((value) => value['@type'] === 'Article');
 		expect(articleSchema.datePublished).toBe('2026-12-08T22:00:00.000Z');
-		expect(articleSchema.dateModified).toBe('2026-12-17T14:00:00.000Z');
+		expect(articleSchema.dateModified).toBe('2026-12-18T14:00:00.000Z');
 
 		const manifestResponse = await page.request.get(`${BASE}/writing/manifest.json`);
 		expect(manifestResponse.ok()).toBeTruthy();
@@ -162,7 +162,7 @@ test.describe('writing controls regression', () => {
 			(entry: { id: string }) => entry.id === 'autonomous-mission-engineering',
 		);
 		expect(manifestEntry.published_at).toBe('2026-12-08T22:00:00.000Z');
-		expect(manifestEntry.updated_at).toBe('2026-12-17T14:00:00.000Z');
+		expect(manifestEntry.updated_at).toBe('2026-12-18T14:00:00.000Z');
 		const publishedTimes = manifest.entries.map((entry: { published_at: string }) => Date.parse(entry.published_at));
 		expect(publishedTimes).toEqual([...publishedTimes].sort((a, b) => b - a));
 
@@ -256,7 +256,7 @@ test.describe('writing controls regression', () => {
 			kind: 'author-narration',
 			label: 'Narration',
 			description: 'Read by Adam Boas',
-			duration_seconds: 2350.84,
+			duration_seconds: 2358.52,
 			voice: 'Adam Boas',
 		});
 		expect(narrationEntry.audio_tracks[0]).not.toHaveProperty('synthetic_voice');
@@ -477,7 +477,7 @@ test.describe('writing controls regression', () => {
 
 	test('all narrated papers resolve every published sentence range', async ({ page }) => {
 		for (const paper of [
-			{ slug: 'autonomous-mission-engineering', sentences: 392 },
+			{ slug: 'autonomous-mission-engineering', sentences: 386 },
 			{ slug: 'acp-ra', sentences: 723 },
 			{ slug: 'caf-ra', sentences: 382 },
 			{ slug: 'capacity-to-absorb-change', sentences: 110 },

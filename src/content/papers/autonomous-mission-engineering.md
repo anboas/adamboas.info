@@ -2,11 +2,11 @@
 title: "Autonomous Mission Engineering: Turning Intent and Feedback Into Capability"
 description: "A proposed architecture for continuously translating mission intent and operational feedback into evidence-supported software capability within established authority."
 date: 2026-12-08T17:00:00-05:00
-updatedDate: 2026-12-17T09:00:00-05:00
+updatedDate: 2026-12-18T09:00:00-05:00
 status: published
 pdfPath: /papers/autonomous-mission-engineering.pdf
 narrationPath: /audio/writing/autonomous-mission-engineering-narration.m4a
-narrationDurationSeconds: 2350.84
+narrationDurationSeconds: 2358.52
 narrationCuesPath: /narration/writing/autonomous-mission-engineering.json
 tags:
   - autonomous-mission-engineering
@@ -23,15 +23,15 @@ tags:
 
 The defense software enterprise has spent years improving its ability to deliver code. The harder problem is now becoming visible: **how does the enterprise continuously turn mission intent and operational feedback into improved capability at the tempo the mission demands?**
 
-At the Summit, I heard Allan Dianic identify the need for industry to **“enable patterns of rapid deployment.”** That is my recollection, not a transcript or an institutional commitment. The observation points to a larger engineering requirement. Rapid deployment is valuable only when the enterprise can determine what should change, produce the right change, establish that the change remains supported, place it into operation under legitimate authority, and learn from the result.
+At the Summit, I heard Allan Dianic identify the need for industry to **“enable patterns of rapid deployment.”** That is my recollection, not a transcript or institutional commitment. Rapid deployment matters only when the enterprise can decide what should change, produce it, establish that it remains supported, field it under legitimate authority, and learn from the result.
 
-Super Intelligence can materially expand that capacity. It can interpret objectives, maintain engineering context, analyze observations, develop alternatives, implement candidate changes, generate evidence, and retain learning across iterations. But faster production alone does not create mission capability. Autonomous engineering, governed execution, independent assurance, institutional acceptance, and operational feedback have to function as one system.
+Current agents can assist narrow parts of that cycle. More capable SI may eventually carry more of it. In either case, faster production alone does not create mission capability. Autonomous engineering, governed execution, independent assurance, institutional acceptance, and operational feedback have to function as one system.
 
 I call that proposed system **Autonomous Mission Engineering**.
 
 Autonomous Mission Engineering is the technical pillar that **turns intent and operational feedback into capability, autonomously**. It begins with an assigned mission outcome and an established authority to iterate. It maintains traceability through the engineering baseline, interprets operational observations, develops and compares candidate responses, assigns work to people and agents, produces release evidence, supports deployment and acceptance decisions, observes results, and adapts again.
 
-That proposal now has a direct policy context. On November 7, 2025, the Deputy Secretary of War directed the disestablishment of JCIDS, reoriented the JROC around ranked Joint Force Key Operational Problems, and directed creation of a Requirements and Resourcing Alignment Board, a Mission Engineering and Integration Activity, and a Joint Acceleration Reserve. The MEIA is specifically charged to engage industry early, conduct mission engineering, integrate capabilities, and run structured and iterative experimentation campaigns. The memorandum does not establish Autonomous Mission Engineering or endorse this architecture. It creates an institutional path that this proposed technical operating model is designed to support. [Department of War, *Reforming the Joint Requirements Process to Accelerate Fielding of Warfighting Capabilities*](https://media.defense.gov/2025/nov/10/2003819442/-1/-1/1/reforming-the-joint-requirements-process-to-accelerate-fielding-of-warfighting-capabilities.pdf).
+That proposal now has a direct policy context. On November 7, 2025, the Deputy Secretary of War directed the disestablishment of JCIDS, reoriented the JROC around ranked Joint Force Key Operational Problems, and directed creation of the RRAB, MEIA, and Joint Acceleration Reserve. MEIA is charged to engage industry early, conduct mission engineering, integrate capabilities, and run iterative experiments. The memorandum creates an institutional path for this proposed operating model; it does not establish or endorse the architecture. [Department of War, *Reforming the Joint Requirements Process to Accelerate Fielding of Warfighting Capabilities*](https://media.defense.gov/2025/nov/10/2003819442/-1/-1/1/reforming-the-joint-requirements-process-to-accelerate-fielding-of-warfighting-capabilities.pdf).
 
 The central claim is straightforward:
 
@@ -53,9 +53,7 @@ The existing body of work already defines several institutional and technical fu
 | **[Agentic Information Enterprise](https://www.adamboas.com/writing/agentic-information-enterprise/)** | Supplies institutional ownership, Work Unit assignment, human acceptance, workforce controls, and capacity measurement. |
 | **Authority to Iterate** | Defines the conditions under which repeated change may proceed, including scope, required evidence, reserved decisions, escalation, suspension, and expiration. |
 
-These are not five competing platforms. They are five functions in one operating system.
-
-Autonomous Mission Engineering is responsible for the engineering work. ACP constrains how the work may be performed. CAF evaluates and preserves the evidence used to make consequential decisions. The agentic information enterprise determines who owns the work, who accepts it, and whether the added machinery creates net capacity. Authority to Iterate establishes which changes may proceed repeatedly and which changes require a new accountable decision.
+These are functions in one operating system. Autonomous Mission Engineering performs the engineering work. ACP constrains actors and actions. CAF evaluates and preserves decision evidence. The agentic information enterprise assigns ownership and acceptance and measures whether the machinery creates net capacity. Authority to Iterate defines which changes may proceed repeatedly and which require a new accountable decision.
 
 This separation is essential. A producing agent should not be able to expand its own permissions, redefine the objective, lower the acceptance standard, declare its evidence sufficient, approve its own release, or silently enlarge the change envelope. Autonomy belongs inside the engineering cycle. Authority remains externally established and revocable.
 
@@ -73,7 +71,7 @@ The November 2025 requirements-reform memorandum changes the institutional terra
 
 This reform supplies an institutional demand signal, campaign structure, and resourcing path. The detailed technical operating model is outside the memorandum's scope. It does not specify how candidate solutions maintain mission-to-release traceability, how people and agents receive bounded authority, how evidence is assembled and invalidated, how evaluation remains independent from production, or how operational feedback becomes the next engineering decision. Those are the gaps this paper addresses.
 
-In a MEIA campaign, a ranked Key Operational Problem can become the assigned mission outcome. The campaign charter can establish the Authority to Iterate. Service and industry contributions can enter as bounded candidate solutions. Autonomous Mission Engineering can maintain the technical thread and execute the iteration cycle; ACP can constrain actors and actions; CAF can preserve and evaluate the evidence; and accountable officials can decide what is accepted, fielded, proposed for RRAB action, or recommended for JAR funding. Every element after the first sentence remains a proposed implementation pattern, not a claim about how the Department has implemented the reform.
+In a MEIA campaign, a ranked Key Operational Problem can become the assigned mission outcome and the campaign charter can establish the Authority to Iterate. Service and industry contributions can enter as bounded candidates against a government-controlled integration baseline with contract-defined interface, provenance, test, and conformance evidence. Vendors need not expose proprietary internals beyond what the government requires to integrate, evaluate, operate, and sustain the capability. Autonomous Mission Engineering can execute the cycle; ACP can constrain actors and actions; CAF can evaluate evidence; and accountable officials can decide what is accepted, fielded, proposed for RRAB action, or recommended for JAR funding. This remains a proposed implementation pattern, not a claim about current Department implementation.
 
 ## Autonomy Is the Engineering Cycle
 
@@ -98,7 +96,7 @@ The engineering system therefore needs an explicit technical thread:
 
 **mission outcome → operating constraints → requirements → architecture → interfaces → software, models, and data → tests → release → deployment → operational observations**
 
-The thread does not have to be perfect before work begins. Real mission models are incomplete. Requirements change. Interfaces are poorly documented. Tests may cover the software more completely than they cover the mission. The requirement is not omniscience. The requirement is to make the current claim, its evidence, its assumptions, and its uncertainty inspectable enough to support the next decision.
+The thread is not true merely because it is internally consistent. It is a set of contestable claims linked to sources, assumptions, evidence, and uncertainty. Requirements change, interfaces are poorly documented, and tests may cover the software more completely than the mission. An agent may maintain or summarize those links, but it cannot convert ambiguity into evidence. Contradictions remain visible and block the affected decision until independently resolved.
 
 When an observation arrives, the system should be able to ask:
 
@@ -143,16 +141,17 @@ Traditional approval systems often treat every release as a separate event. Full
 
 Authority to Iterate is a bounded grant to repeat a class of engineering changes under specified conditions. At a minimum, it should define:
 
-- the mission objective and technical scope;
-- the release targets and environments;
+- the mission objective, technical scope, release targets, and environments;
 - the permitted classes of change;
 - the identities, tools, models, repositories, and data sources that may be used;
 - the required evidence and acceptance criteria;
-- consequence thresholds and prohibited effects;
-- reserved human decisions;
-- escalation and exception paths;
-- suspension, revocation, and expiration conditions; and
-- the observations that require reassessment of the envelope itself.
+- consequence thresholds, prohibited effects, and reserved human decisions;
+- the accountable owner, accepting authority, and responsibility for incidents, rollback, remediation, and notification;
+- the interface, data, and intellectual-property rights needed to integrate, evaluate, operate, and sustain the capability;
+- escalation, exception, suspension, revocation, and expiration conditions; and
+- the observations that require reassessment of the envelope.
+
+Authority to Iterate does not create legal authority, reallocate contractual liability, or compel proprietary disclosure. Those conditions must be established through campaign charters, solicitations, contracts, test and security authorities, and acceptance design.
 
 The authority can support meaningful autonomy. An agent team may investigate a defect, develop alternatives, modify an approved component, run required tests, assemble a release candidate, and request deployment without seeking a new decision at every internal step.
 
@@ -174,7 +173,7 @@ The technical thread should answer five questions:
 4. **What evidence supports the claim?** Tests, analyses, provenance, observations, and limitations linked to the evaluated artifact and environment.
 5. **What happened after deployment?** The observed operational result, exceptions, operator intervention, unintended consequences, and retained learning.
 
-This thread lets the system perform impact analysis in both directions. A changed mission constraint can identify affected requirements and components. A failed test or operational observation can identify the mission claims that may no longer be supported.
+This thread lets the system perform impact analysis in both directions. A changed mission constraint can identify affected requirements and components. A failed test or operational observation can identify the mission claims that may no longer be supported. Invalidation must propagate: when an upstream claim, interface, model, data condition, or environment changes, dependent claims and reused evidence remain untrusted until re-established.
 
 The thread should include software, models, data, prompts, tool definitions, policy bundles, infrastructure, and test assets when they influence behavior. An SI-produced change can be technically correct in isolation and still fail because a data distribution shifted, an interface contract changed, a model version behaved differently, a physical dependency was unavailable, or an operator could not absorb the new workflow.
 
@@ -221,7 +220,7 @@ CAF already describes evidence-first releases. ACP provides substantial identity
 
 I propose a **Software Release Evidence Profile**.
 
-The profile is not a new government standard. It is a proposed, portable release record with a common core and mission-specific extensions. Its purpose is to make the evidence for a release inspectable, reusable where conditions remain valid, and explicit about what has not been established.
+The profile is not a new government standard, and it does not make its contents true. It is a proposed, portable release record that makes each claim, its provenance, applicability, independence, contradictions, and unresolved limits inspectable. Evidence remains reusable only while its stated conditions remain valid.
 
 ### Common Core
 
@@ -316,7 +315,7 @@ It also directs platforms and factories to produce and share machine-readable ev
 
 Those requirements support the profile's common core. They do not establish this proposed profile, prescribe its schema, or make evidence automatically sufficient for release. Shared evidence can reduce redundant reconstruction. It does not displace mission-specific judgment, operational testing, or an accountable decision.
 
-Section 3.6 identifies requirements concerning human responsibility and accountability, protection of government data, security validation of SI-generated code, approved SI applications and environments, reliable SI, component transparency, training, and design and implementation with SI. Its historical subsection titles use the earlier terms, including **“Security Validation of AI-Generated Code”** and **“AI Component Transparency.”** Those source titles are preserved here. [Executive Order 14434](https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/) directs the executive branch to use **Super Intelligence** and **SI** in current non-statutory documents while preserving historical documents.
+Section 3.6 addresses human accountability, government data, validation of SI-generated code, approved SI environments, reliable SI, transparency, training, and implementation. Its historical subsection titles retain the earlier term AI. [Executive Order 14434](https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/) directs current non-statutory documents to use **Super Intelligence** and **SI** while preserving historical source titles.
 
 ## Illustrative Scenario: Distributed Maintenance Support
 
@@ -393,7 +392,7 @@ A passing test establishes only what the test actually evaluated. Weak tests can
 
 ### Integration Dependencies
 
-The best software change may still depend on another program, unavailable interface, data-rights condition, network path, credential, hardware modification, or receiving organization. Engineering autonomy does not make those dependencies disappear.
+The best software change may still depend on another program, unavailable interface, data-rights condition, network path, credential, hardware modification, or receiving organization. Multi-provider campaigns should test candidates against one controlled integration baseline. Coupled changes should be sequenced or evaluated as an explicit bundle; otherwise evidence for one candidate can conceal interaction effects.
 
 ### Physical Constraints
 
@@ -401,11 +400,11 @@ Software can improve sensing, decisions, coordination, and control. It cannot vi
 
 ### Institutional Capacity
 
-Faster candidate production can overload testers, authorizing officials, mission owners, operators, and sustainers. The measure is accepted operational improvement after the full engineering and assurance burden, not releases per day. This is the capacity problem developed in [_The Next Software Bottleneck Is the Capacity to Absorb Change_](https://www.adamboas.com/writing/capacity-to-absorb-change/).
+Whether the loop creates net capacity is a hypothesis, not a premise. Measure accepted mission improvement against human review, assurance, integration, operator, and sustainment burden. Faster production that merely moves work downstream has failed. This is the capacity problem developed in [_The Next Software Bottleneck Is the Capacity to Absorb Change_](https://www.adamboas.com/writing/capacity-to-absorb-change/).
 
 ### Feedback Quality
 
-Operational telemetry can be incomplete, delayed, manipulated, or detached from the actual mission outcome. The system must preserve uncertainty and distinguish observation from interpretation. More feedback is not automatically better feedback.
+Operational telemetry can be incomplete, delayed, manipulated, or detached from the actual mission outcome. The system must preserve uncertainty and distinguish observation, interpretation, and accepted claim. More feedback is not automatically better feedback.
 
 ### Authority Drift
 
@@ -422,7 +421,7 @@ This paper makes three kinds of claims, and they should not be confused.
 | **Illustrative behavior** | The distributed maintenance-support scenario shows how the proposed functions could interact. It is not an operational report. |
 | **Demonstrated results** | None are claimed. This paper does not report a demonstrated government implementation, an adopted government standard, or an endorsement by the people and organizations whose implementation concerns motivate the work. |
 
-ACP-RA and CAF-RA are also proposed reference architectures. The Agentic Information Enterprise is a proposed operating concept. The November 2025 requirements-reform memorandum is authoritative for its directed changes to JCIDS, the JROC, RRAB, MEIA, JAR, and Military Department requirements reviews. It does not establish Autonomous Mission Engineering, ACP, CAF, Authority to Iterate, or the Software Release Evidence Profile. DoWI 8430.01 and Executive Order 14434 are also governing sources within their scope. Where this paper interprets how those sources could be implemented, that interpretation is mine.
+ACP-RA, CAF-RA, the Agentic Information Enterprise, Autonomous Mission Engineering, Authority to Iterate, and the Software Release Evidence Profile are proposals. The requirements-reform memorandum, DoWI 8430.01, and Executive Order 14434 are authoritative within their scope. Where this paper interprets their implementation, that interpretation is mine.
 
 ## From Architecture to an Implementation Profile
 
@@ -431,23 +430,21 @@ This paper is sufficient to commission a bounded demonstration. It is not a comp
 At minimum, that profile should define:
 
 - logical components, accountable owners, trust boundaries, and target environments;
-- event and API contracts among the stimulus router, engineering loop, ACP, CAF, deployment services, and institutional acceptance;
-- Work Unit, Authority to Iterate, candidate, decision, and release-evidence schemas;
-- change classes, consequence tiers, reserved decisions, and eligibility rules for automatic release;
-- runtime states for investigation, hold, degraded operation, evaluation, deployment, rollback, revocation, and retirement;
-- evidence-validity and invalidation rules, including environment and assumption changes;
+- event and API contracts among the router, engineering loop, ACP, CAF, deployment, and acceptance;
+- Work Unit, Authority to Iterate, candidate, decision, and evidence schemas;
+- change classes, consequence tiers, reserved decisions, automatic-release rules, and runtime states;
+- evidence-validity and transitive-invalidation rules;
 - producer, evaluator, deployer, and accepting-authority separation controls;
-- classification, cross-domain, data-rights, safety, and physical-system boundaries;
-- minimum evidence gates and conformance tests; and
-- demonstration staffing, baseline measures, environments, schedule, and ownership.
+- classification, cross-domain, data-rights, interface, safety, and physical-system boundaries;
+- evidence gates, conformance tests, staffing, baseline measures, schedule, and ownership.
 
-Implementation should progress in stages. Start with assisted impact analysis and evidence assembly while people retain selection and release decisions. Advance to bounded autonomous engineering inside approved Work Units. Permit bounded autonomous release only after the organization has demonstrated reliable routing, independently controlled evaluation, enforceable authority, valid rollback, and sustained operational observation. Maturity is demonstrated by accepted mission improvement with controlled burden, not by the number of tasks delegated to agents.
+Implementation should progress in stages. Today, start with assisted impact analysis and evidence assembly while people retain selection and release decisions. Advance to bounded autonomous engineering inside approved Work Units. Permit bounded autonomous release only after the organization has demonstrated reliable routing, independently controlled evaluation, enforceable authority, valid rollback, and sustained operational observation. Maturity is demonstrated by accepted mission improvement with controlled burden, not by the number of tasks delegated to agents.
 
 ## A Concrete Demonstration Requirement
 
 The first demonstration should not ask whether an SI agent can write software. That question is already too small.
 
-Choose a bounded mission-support capability with a measurable operational outcome, an existing delivery environment, a defined accepting authority, and enough operating feedback to support more than one iteration. Establish the baseline before introducing the autonomous loop. Measure engineering time, evidence quality, review burden, deployment lead time, operational effect, exceptions, rollback readiness, and sustainment cost.
+Choose a bounded mission-support capability with a measurable operational outcome, an existing delivery environment, a defined accepting authority, and enough operating feedback to support more than one iteration. Establish the baseline and a comparison case before introducing the autonomous loop. Measure mission effect, cycle and deployment lead time, total human labor across engineering, assurance, acceptance, operations, and sustainment, evidence defects and contradictions, exceptions, recovery performance, and cost. Report null and adverse results. Define failure thresholds before the trial for unresolved contradictions, excessive review burden, unsafe interactions, missed stop conditions, and unavailable recovery.
 
 Where the requirements reform is being implemented, align the demonstration to a ranked Key Operational Problem and structure it as a MEIA-style experimentation campaign. End with an RRAB- and JAR-ready decision package: the operational problem, alternatives considered, integration dependencies, experiment design, measured results, evidence limits, transition owner, funding requirement, and the specific solution elements recommended for continuation, modification, or termination.
 
@@ -455,6 +452,4 @@ Require the demonstration to complete at least two evidence-supported iterations
 
 Then give the release pattern and evidence profile to another authorized team. That team should determine which evidence it can reuse, which claims remain environment-specific, and what must be re-established before deployment.
 
-The success condition is not autonomous code generation, a polished demonstration, or a large number of releases.
-
-**Show repeated, evidence-supported improvement in operational capability within established authority, and show that another team can reuse the deployment pattern.**
+The success condition is repeated, evidence-supported mission improvement within established authority, reusable by another team, without transferring equal or greater burden to review, integration, operations, or recovery.
