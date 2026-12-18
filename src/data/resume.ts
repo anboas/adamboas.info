@@ -37,7 +37,7 @@ export const experience: ExperienceItem[] = [
 	{
 		slug: 'booz-allen-solutions-architect-2024',
 		company: 'Booz Allen Hamilton',
-		title: 'Solutions Architect',
+		title: 'Senior Solutions Architect',
 		period: '2024 - 2025',
 		summary:
 			'Supporting DoD CIO for the Information Enterprise in 2024, drafted the original policy statements that became DoWI 8430.01, Accelerated Mission Software, effective September 8, 2026. Co-led the AI for Software Development Lifecycle working group and coordinated software modernization, software platforms, cloud, DevSecOps, acquisition, and enterprise-governance stakeholders.',

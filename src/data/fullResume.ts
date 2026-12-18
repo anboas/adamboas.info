@@ -93,7 +93,7 @@ export const fullResumeExperience: FullResumeRole[] = [
 	},
 	{
 		company: 'Booz Allen Hamilton',
-		title: 'Solutions Architect',
+		title: 'Senior Solutions Architect',
 		period: '2024 - 2025',
 		summary:
 			'Supported DoD CIO Information Enterprise across Department-level software modernization policy, AI4SDLC governance, software platforms and factories, cloud, DevSecOps, acquisition coordination, and market growth support.',

@@ -43,6 +43,7 @@ test.describe('career state', () => {
 		await expect(page.getByRole('cell', { name: 'Sabre Systems' })).toBeVisible();
 		await expect(page.getByRole('cell', { name: '2026 - present' })).toBeVisible();
 		await expect(page.getByRole('cell', { name: '2025 - 2026' }).first()).toBeVisible();
+		await expect(page.getByRole('cell', { name: 'Senior Solutions Architect' })).toBeVisible();
 
 		await page.goto(`${BASE}/experience/`, { waitUntil: 'domcontentloaded' });
 		await expect(page.getByRole('cell', { name: 'Sabre Systems' })).toBeVisible();
@@ -65,6 +66,9 @@ test.describe('career state', () => {
 			page.getByText(/drafted the original policy statements that became DoWI 8430\.01/).first(),
 		).toBeVisible();
 		await expect(page.getByText(/effective September 8, 2026/)).toBeVisible();
+		await expect(
+			page.locator('.resume-role').filter({ hasText: 'Booz Allen Hamilton' }).filter({ hasText: '2024 - 2025' }),
+		).toContainText('Senior Solutions Architect');
 		await expect(page.getByText(/forthcoming DoD Instruction on Modern Software Development/)).toHaveCount(0);
 		await expect(page.getByText('Senior Solutions Architect and Acting Emerging Markets Lead')).toHaveCount(0);
 	});
